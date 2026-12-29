@@ -1,0 +1,17 @@
+{
+ "_id": "IjOPe7H6R3YK1FDv",
+ "name": "Libro de salmos",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-libro-de-salmos.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "rol": "El exorcista",
+  "descripcion": ""
+ },
+ "_key": "!items!IjOPe7H6R3YK1FDv",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

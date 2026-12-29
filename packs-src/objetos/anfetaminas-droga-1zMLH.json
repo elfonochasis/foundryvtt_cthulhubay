@@ -1,0 +1,17 @@
+{
+ "_id": "1zMLHLYeVI1ptQgj",
+ "name": "Anfetaminas (droga)",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-anfetaminas-drog.svg",
+ "system": {
+  "historia": "Planeta Desconocido",
+  "rol": "La cara de la compañía",
+  "descripcion": ""
+ },
+ "_key": "!items!1zMLHLYeVI1ptQgj",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

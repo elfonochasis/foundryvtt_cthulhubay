@@ -1,0 +1,17 @@
+{
+ "_id": "Kl1HMnDppiu3ZJ72",
+ "name": "Hoja del amanuense",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-hoja-del-amanuen.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "rol": "El amanuense",
+  "descripcion": ""
+ },
+ "_key": "!items!Kl1HMnDppiu3ZJ72",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

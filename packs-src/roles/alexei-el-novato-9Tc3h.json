@@ -1,0 +1,44 @@
+{
+ "_id": "9Tc3hJEuUDVQN4rO",
+ "name": "Alexei el novato",
+ "type": "rol",
+ "img": "systems/cthulhubay/assets/iconos/rol-novato.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>Ruso, ortodoxo. Hijo de un militar de carrera, nunca te gustó la guerra. Te criaste en una granja de caballos, amas a los animales y tienes una relación especial con ellos.</p>",
+  "preguntas": [
+   {
+    "texto": "¿Qué te fascina de [elige otro PJ]?",
+    "efecto": "Una vez por Historia, haz un Chequeo de investigación con Ventaja cuando estéis juntos.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "investigacion",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   },
+   {
+    "texto": "Últimamente has tenido una pesadilla recurrente que te perturba el sueño. En ella, te encuentras atrapado en una aldea envuelta en niebla y sin poder escapar. ¿De qué maneras te recuerda la aldea que tienes delante a la de tu pesadilla?",
+    "efecto": "Puedes perder un Tamaño de físico por falta de sueño para encontrar una Pista en tus sueños.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "",
+    "ambito": "fisico",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": "perder"
+   }
+  ],
+  "objetos": [
+   "Crucifijo de madera",
+   "Látigo"
+  ]
+ },
+ "_key": "!items!9Tc3hJEuUDVQN4rO",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

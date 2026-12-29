@@ -1,0 +1,26 @@
+{
+ "_id": "s6q9dWWZRgWh7KQ7",
+ "name": "Musko, el capitán de la unidad",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-musko.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>Sueco y católico. Robusto y bajo de estatura, con un bigote pulcramente recortado, compensa su baja estatura con su porte autoritario. Le desagradan los no católicos, pero suele disimularlo a menos que se encuentre en situaciones estresantes. Detesta que lo interroguen en público y siempre quiere tener la última palabra.</p>",
+  "cita": "Nuestras respectivas naciones esperan lo mejor de nosotros, y por lo tanto espero que cada uno de ustedes priorice la disciplina. Hay buenas razones por las que me han puesto a cargo de esta expedición, y preferiría no verme obligado a recordárselas."
+ },
+ "prototypeToken": {
+  "name": "Musko, el capitán de la unidad",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-musko.svg"
+  }
+ },
+ "_key": "!actors!s6q9dWWZRgWh7KQ7",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

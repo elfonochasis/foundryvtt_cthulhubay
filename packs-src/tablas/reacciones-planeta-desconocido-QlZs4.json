@@ -1,0 +1,180 @@
+{
+ "_id": "QlZs4L97cbLXTorg",
+ "name": "Reacciones: Planeta Desconocido",
+ "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+ "description": "",
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "ownership": {
+  "default": 0
+ },
+ "_key": "!tables!QlZs4L97cbLXTorg",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ },
+ "results": [
+  {
+   "_id": "RVjaaojJOEMCeHs2",
+   "type": "text",
+   "name": "",
+   "description": "La pared a tu lado se derrumba y podría enterrarte. Haz un Chequeo de físico para evitarlo.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "sort": 1000,
+   "flags": {},
+   "_key": "!tables.results!QlZs4L97cbLXTorg.RVjaaojJOEMCeHs2"
+  },
+  {
+   "_id": "fNu9LjkQUNS6mVcl",
+   "type": "text",
+   "name": "",
+   "description": "Tu traje espacial está dañado. Haz un Chequeo de autocontrol obligatorio si quieres repararlo.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "sort": 2000,
+   "flags": {},
+   "_key": "!tables.results!QlZs4L97cbLXTorg.fNu9LjkQUNS6mVcl"
+  },
+  {
+   "_id": "pNeMmTkHS84YekhX",
+   "type": "text",
+   "name": "",
+   "description": "Estabas seguro de que tus niveles de oxígeno eran altos, pero ahora te das cuenta de que estás peligrosamente cerca de quedarte sin oxígeno. Haz un Chequeo de autocontrol obligatorio para encontrar una solución.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "sort": 3000,
+   "flags": {},
+   "_key": "!tables.results!QlZs4L97cbLXTorg.pNeMmTkHS84YekhX"
+  },
+  {
+   "_id": "u4yfvuII3pLyTPBC",
+   "type": "text",
+   "name": "",
+   "description": "Se levanta un viento fuerte de repente. Haz un Chequeo de físico para evitar separarte de los demás.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "sort": 4000,
+   "flags": {},
+   "_key": "!tables.results!QlZs4L97cbLXTorg.u4yfvuII3pLyTPBC"
+  },
+  {
+   "_id": "jp4rxUQ3AVf3wE1v",
+   "type": "text",
+   "name": "",
+   "description": "Los pasos se acercan cada vez más, aunque no puedes distinguir con exactitud de dónde vienen; la acústica del lugar oculta su origen. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "sort": 5000,
+   "flags": {},
+   "_key": "!tables.results!QlZs4L97cbLXTorg.jp4rxUQ3AVf3wE1v"
+  },
+  {
+   "_id": "jdodHwk66DzIN6GX",
+   "type": "text",
+   "name": "",
+   "description": "Crees ver algo moviéndose a lo lejos, cerca de las montañas. Podría ser solo un espejismo o un fenómeno atmosférico. ¿Te preocupa? Si es así, ¿haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "sort": 6000,
+   "flags": {},
+   "_key": "!tables.results!QlZs4L97cbLXTorg.jdodHwk66DzIN6GX"
+  },
+  {
+   "_id": "70pLmx3oIJfrPrak",
+   "type": "text",
+   "name": "",
+   "description": "El sonido se expande hasta entrelazarse con tu esencia más profunda y aniquilar tu ser. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "sort": 7000,
+   "flags": {},
+   "_key": "!tables.results!QlZs4L97cbLXTorg.70pLmx3oIJfrPrak"
+  },
+  {
+   "_id": "RNqrvrFzxAaoVhAa",
+   "type": "text",
+   "name": "",
+   "description": "Hay un temblor muy breve pero fuerte en la tierra, y el suelo bajo tus pies se hunde de repente. Haz un Chequeo de físico para evitar caer en el abismo.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "sort": 8000,
+   "flags": {},
+   "_key": "!tables.results!QlZs4L97cbLXTorg.RNqrvrFzxAaoVhAa"
+  },
+  {
+   "_id": "ndVFxJTQHo0NtEe2",
+   "type": "text",
+   "name": "",
+   "description": "Sucumbes a una fiebre extraña que te daña físicamente, pero sobre todo psicológicamente. Haz un Chequeo de autocontrol obligatorio.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "sort": 9000,
+   "flags": {},
+   "_key": "!tables.results!QlZs4L97cbLXTorg.ndVFxJTQHo0NtEe2"
+  },
+  {
+   "_id": "HKjSpGSRE7HOnjEj",
+   "type": "text",
+   "name": "",
+   "description": "Algo reacciona inesperadamente, tomándote completamente por sorpresa. Haz un Chequeo de físico con Desventaja.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "sort": 10000,
+   "flags": {},
+   "_key": "!tables.results!QlZs4L97cbLXTorg.HKjSpGSRE7HOnjEj"
+  }
+ ]
+}

@@ -1,0 +1,858 @@
+{
+ "_id": "AMKfoL702veat288",
+ "name": "La Estela en el Hielo",
+ "type": "historia",
+ "img": "systems/cthulhubay/assets/manual/historia-estela.webp",
+ "system": {
+  "autor": "Jack Gentile",
+  "cita": "Había visto docenas de espejismos polares durante las semanas anteriores, algunos de ellos tan extraños y fantásticamente vívidos como el presente; pero éste tenía una cualidad totalmente novedosa y oscura de simbolismo amenazante [...].",
+  "citaFuente": "En las montañas de la locura - H.P. Lovecraft",
+  "introduccion": "Esta Historia te llevará a las gélidas tierras de Groenlandia para investigar una misteriosa estela y unas enigmáticas desapariciones.",
+  "advertencias": "Congelación, parto, racismo, colonialismo, violencia animal",
+  "sugerencias": "Vientos helados, aguas oscuras, sonidos de cetáceos, el frío de la noche, olor a alcohol, silencios infinitos",
+  "porque": "Todos los PJs son personas comunes que, lamentablemente, se ven envueltos en los acontecimientos y están allí como miembros de la expedición científica o como parte de la tripulación del barco.",
+  "preguntas": [
+   "¿Cuál es el origen de la estela?",
+   "¿Qué pasó con los nativos desaparecidos?",
+   "¿Por qué los cetáceos se comportan de forma anormal?"
+  ],
+  "trasfondo": "<p>Entre las décadas de 1920 y 1930, la Universidad Miskatonic emprendió varias expediciones al hielo del Círculo Polar Ártico en busca de indicios de civilizaciones antiguas, pero con poco éxito. Formas parte de una nueva expedición, organizada cuando la universidad se enteró del descubrimiento de una extraña estela en el hielo de la costa de Groenlandia y de la desaparición de algunos inuit (ninguno de los cuales ha sido hallado aún) que vivían en la zona.</p><p>Esta Historia se inspira en la aventura de La Llamada de Cthulhu™ ‘El Rastro de Tsathogghua’.</p>",
+  "primeraEscena": "<p>Es principios de junio, época en la que el hielo empieza a derretirse y se puede empezar a navegar. Tras un largo viaje desde la costa de Massachusetts hasta Groenlandia, por fin podréis ver el increíble hallazgo. Una gran estela negra, aproximadamente del tamaño de la pared de un pequeño edificio, se puede ver a través de la pared de hielo del iceberg en el que se encuentra. Un grupo de inuit viene a su encuentro en kayaks, surcando las oscuras aguas. El Profesor Curtis les da la bienvenida a bordo y todos pueden escuchar la increíble historia que uno de ellos empieza a contar (ver Nasak).</p>",
+  "contexto": "",
+  "notaPistas": "Cada ubicación contiene un máximo de 5 Pistas. El Profesor Matt Curtis, Olaf Gulfson, Kunik la chamanesa y Anna Soderstrom tienen al menos una Pista cada uno.",
+  "pnjs": [
+   "Compendium.cthulhubay.pnjs.Actor.zAGlZx2eNDMLQyCS",
+   "Compendium.cthulhubay.pnjs.Actor.cTG3kEshQi4XxwxB",
+   "Compendium.cthulhubay.pnjs.Actor.eMzytkMNwa9BaqpH",
+   "Compendium.cthulhubay.pnjs.Actor.2YwEo3QiEYVfhLen",
+   "Compendium.cthulhubay.pnjs.Actor.C2iM7HdtaVlPC0eE",
+   "Compendium.cthulhubay.pnjs.Actor.UwcgaOuQ6FJdaeLq",
+   "Compendium.cthulhubay.pnjs.Actor.QjEtGMcGaV4POlxm"
+  ],
+  "tablas": {
+   "heridas": [],
+   "conmocion": []
+  }
+ },
+ "_key": "!actors!AMKfoL702veat288",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ },
+ "items": [
+  {
+   "_id": "piQsCtX5lhmTCyvb",
+   "name": "Jeroglíficos de origen desconocido",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Qué aspecto tienen?",
+    "opciones": [
+     "Las marcas no te recuerdan a nada que pueda atribuirse a la mano humana. Lo único que se te ocurre es que deben ser obra de alguna remota civilización cósmica.",
+     "En su mayoría, te recuerdan a antiguas runas vikingas, pero su estructura es extraña e inquietante, como mínimo.",
+     "Te recuerdan a algún tipo de escritura cuneiforme, similar a los de las civilizaciones mesopotámicas, pero si ese fuera el caso, habría que reescribir los libros de historia."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 1000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.piQsCtX5lhmTCyvb"
+  },
+  {
+   "_id": "6AHlQAuNffgbzAwg",
+   "name": "Una carta de la Universidad Miskatonic, dirigida a Curtis, pidiéndole que mantenga la confidencialidad de cualquier hallazgo y autorizándolo a hacerlo por cualquier medio necesario",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Por qué?",
+    "opciones": [
+     "...hay demasiadas personas en altos cargos involucradas ahora mismo como para divulgar con seguridad noticias sobre estos hallazgos, y si nuestras teorías resultaran correctas... Dios nos ayude.",
+     "...de ser así, estos descubrimientos cambiarían la historia de la humanidad y, por lo tanto, deben mantenerse en absoluto secreto y dentro de nuestro círculo.",
+     "…es esencial que no se revele nada, ya que las mentes débiles podrían malinterpretar el verdadero significado de estos hallazgos y sucumbir a la exaltación masiva antes de tiempo."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 2000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.6AHlQAuNffgbzAwg"
+  },
+  {
+   "_id": "WWmavUe6rcGTypPu",
+   "name": "Planes para excavar una mina de azufre",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Dónde se encuentra?",
+    "opciones": [
+     "En un antiguo cementerio inuit, sagrado e inviolable.",
+     "Sobre las ruinas de una aldea vikinga abandonada.",
+     "En una zona recién descubierta en las Tierras Interiores, que las leyendas locales consideran con miedo y sospecha."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 3000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.WWmavUe6rcGTypPu"
+  },
+  {
+   "_id": "vhuJFYNUeejDX9q5",
+   "name": "Una espada vikinga",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Qué tiene de especial?",
+    "opciones": [
+     "A pesar de ser claramente de fabricación vikinga, la hoja luce brillante y afilada, y no hay rastros de óxido en su superficie. Es imposible que sea falsa.",
+     "Está cubierta de grabados que recuerdan a antiguas runas vikingas, pero están parcialmente borrados y la pronunciación de lo poco que se puede descifrar podría ser ‘…tagn…ghua’.",
+     "La hoja está manchada de sangre fresca, como si hubiera sido usada recientemente."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 4000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.vhuJFYNUeejDX9q5"
+  },
+  {
+   "_id": "lNJ10ck3yEkafeZE",
+   "name": "Un mensaje telegráfico a la universidad insinuando problemas con los nativos",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Qué pasó?",
+    "opciones": [
+     "Nos vimos obligados a recurrir a la violencia para apaciguar su ira cuando se enteraron y salieron a las calles.",
+     "Se les oyó cantar en la noche como si estuvieran poseídos, pero no pudimos encontrar el origen de esos horribles cánticos y se negaron a dar explicaciones.",
+     "Hemos obtenido la titularidad legal de las tierras nativas y ahora podemos proceder."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 5000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.lNJ10ck3yEkafeZE"
+  },
+  {
+   "_id": "06RBaYHz0mEXTRwL",
+   "name": "Hay pinturas rupestres que representan a seres humanos cazando… criaturas",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿A qué os recuerdan las criaturas?",
+    "opciones": [
+     "Parecen grandes osos, pero una horrible protuberancia en forma de cuerno se extiende desde sus hocicos y algunos parecen tener seis patas, pero es imposible determinar si esto se debe simplemente a la perspectiva.",
+     "Parece que son cetáceos de diferentes tamaños, habitantes de los mares prehistóricos.",
+     "Cefalópodos, seres con innumerables apéndices similares a tentáculos que se extienden desde todas partes de sus cuerpos gruesos y bulbosos. Algunos incluso parecen tener piernas humanas muy básicas."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 6000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.06RBaYHz0mEXTRwL"
+  },
+  {
+   "_id": "4So6EDq3pJZ2wqZ2",
+   "name": "Ruidos agudos en la noche",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Cómo suenan?",
+    "opciones": [
+     "Te recuerdan al grito de algún animal, similar a un rugido, aunque distorsionado e inquietante, pero ningún animal debería producir tales sonidos.",
+     "Escuchando con más atención, notas que suenan como voces humanas distorsionadas por el viento. Hay algo hipnótico en ellos, como una canción de cuna extraña e indescifrable.",
+     "Tictacs continuos, como los que emiten algunos cetáceos, que se repiten en una cacofonía inquietante."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 7000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.4So6EDq3pJZ2wqZ2"
+  },
+  {
+   "_id": "N69HrRaKS4ZROiQ6",
+   "name": "Huellas de barro",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Qué pudo haberlas hecho?",
+    "opciones": [
+     "Pies con botas, dejando huellas inciertas y arrastradas.",
+     "Zarpas, quizás las de un oso o un felino grande, aunque las huellas son extremadamente grandes.",
+     "Un rastro extraño y errático dejado por aletas que se arrastran por el suelo."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 8000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.N69HrRaKS4ZROiQ6"
+  },
+  {
+   "_id": "aiENIzFbVQPItOoC",
+   "name": "Una silueta grande y borrosa",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿A qué te recuerda?",
+    "opciones": [
+     "La silueta se asemeja a la de un oso de pie sobre las patas traseras, con su contorno anormal extendiéndose hacia algo invisible.",
+     "Una forma gruesa y globular con apéndices espeluznantes parecidos a tentáculos.",
+     "Un grupo de personas que se agitan erráticamente y luego se amontonan unas sobre otras, como en medio de una orgía blasfema."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 9000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.aiENIzFbVQPItOoC"
+  },
+  {
+   "_id": "ETlE0bpOdNxJd2Rh",
+   "name": "Un cántico en un idioma desconocido",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Cómo suena?",
+    "opciones": [
+     "Suena como un idioma nórdico, quizás danés, noruego o algo más antiguo, aunque se pronuncia de una forma completamente antinatural.",
+     "Las pocas palabras que reconoces pertenecen a una mezcla sin sentido de idiomas.",
+     "Los sonidos son guturales, algo que el aparato vocal humano no puede producir."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 10000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.ETlE0bpOdNxJd2Rh"
+  },
+  {
+   "_id": "WpfvoTC16EA2CenR",
+   "name": "Un cadáver mutilado",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Qué tiene de peculiar la forma en que fue asesinado?",
+    "opciones": [
+     "Las extremidades mutiladas han sido reensambladas meticulosamente, tanto que a primera vista parecía simplemente una persona tendida en el suelo.",
+     "Las partes del cuerpo están esparcidas en un radio de varios metros: es un baño de sangre.",
+     "Las extremidades muestran las profundas marcas de dientes afilados."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 11000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.WpfvoTC16EA2CenR"
+  },
+  {
+   "_id": "OWB57wefsVA78OmZ",
+   "name": "Una botella llena de un extraño líquido color ámbar",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿A qué huele?",
+    "opciones": [
+     "Nada que hayas olido antes, tal vez una mezcla de tierra y azufre.",
+     "Metálico, similar al olor de la sangre.",
+     "El hedor repugnante recuerda a pescado podrido."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 12000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.OWB57wefsVA78OmZ"
+  },
+  {
+   "_id": "KJBdElOs4gurUBWh",
+   "name": "Una carta de amor en danés, sin remitente ni destinatario",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Qué dice?",
+    "opciones": [
+     "‘…Si no regreso de esta gélida pesadilla, no me olvides, mi amor, y reza por mi alma. Lo que he hecho y presenciado me asegura un lugar en el peor de los infiernos.’",
+     "‘…Por fin ha llegado el momento, mi amor, como mencioné en una carta anterior, he completado la tarea que me fue encomendada y ahora por fin puedo regresar a casa.’",
+     "‘…todas sus palabras, todas las promesas que me hicieron se han roto y ahora no sé si alguna vez volveré a casa, pero te aseguro, mi amor, que me llevaré a la tumba a esos malditos conmigo.’"
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 13000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.KJBdElOs4gurUBWh"
+  },
+  {
+   "_id": "6KEI1QWiRINRJrlI",
+   "name": "Orcas muertas, varadas",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Qué tienen de peculiar?",
+    "opciones": [
+     "Una de ellas estaba claramente preñada, pero no hay rastro de las crías. Es fácil pensar que la otra se dejó morir por el dolor insoportable.",
+     "Ambas muestran profundas heridas infligidas por arpones primitivos.",
+     "Extraños crecimientos bulbosos cubren los cuerpos de los dos animales, haciéndolos casi irreconocibles."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 14000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.6KEI1QWiRINRJrlI"
+  },
+  {
+   "_id": "Mvd0NQBbpdfXwtKB",
+   "name": "Un documento con el nombre de uno de los PNJs (elige uno entre los PNJs)",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿De qué se trata?",
+    "opciones": [
+     "Es una orden de arresto contra [nombre del PNJ] emitida por la policía estadounidense, que data de hace unos meses.",
+     "[El PNJ] está en la nómina de una empresa minera.",
+     "Es un certificado que declara que [nombre del PNJ] falleció dos años antes."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 15000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.Mvd0NQBbpdfXwtKB"
+  },
+  {
+   "_id": "bsqt3DuCWGsY7dYh",
+   "name": "Restos de un barco vikingo",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Qué aspecto tiene?",
+    "opciones": [
+     "Parece haberse hundido debido a daños en el casco, como si hubiera sido embestido, pero es difícil determinar la causa.",
+     "La tripulación yace en el barco, pero sus cuerpos no están descompuestos como cabría esperar, e incluso sus armas parecen estar en muy buen estado, como si estuvieran listas para la batalla.",
+     "Hay marcas extrañas pintadas en el casco; probablemente runas, pero son tan extrañas que es difícil rastrearlas hasta algún alfabeto rúnico conocido."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 16000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.bsqt3DuCWGsY7dYh"
+  },
+  {
+   "_id": "ZQxV4T9XWP3xFjQT",
+   "name": "Uno de los nativos muestra signos de una enfermedad bastante inusual",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Cómo se comporta?",
+    "opciones": [
+     "Es propenso a arrebatos desenfrenados, dirigidos a personas que confunde con desconocidos.",
+     "Lleva días en estado catatónico, sin responder a ningún estímulo, salvo a sonidos muy fuertes.",
+     "Habla en un idioma desconocido, gutural y cacofónico, del que solo se distinguen unas pocas sílabas: ‘mglw’nafh’."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 17000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.ZQxV4T9XWP3xFjQT"
+  },
+  {
+   "_id": "FZM5kaBV3YD4aHpn",
+   "name": "Una momia",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Qué aspecto tiene?",
+    "opciones": [
+     "Es claramente humana, aunque el proceso de momificación debe haberla encogido considerablemente.",
+     "Es un horrible collage de partes de animales y partes humanas (decide cuáles a medida que se desarrolla la historia, probablemente aletas, tentáculos o piernas).",
+     "Nada que hayas visto antes. Extraños apéndices con forma de tentáculo se ramifican de su cuerpo cilíndrico, pero el resto del cadáver está tan deteriorado que no se puede distinguir."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 18000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.FZM5kaBV3YD4aHpn"
+  },
+  {
+   "_id": "DQq90dztr2RHTMla",
+   "name": "El feto de un cetáceo",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Qué tiene de anormal?",
+    "opciones": [
+     "Es demasiado grande, el hocico está terriblemente sobredesarrollado e incluso las aletas son desproporcionadas en comparación con el cuerpo.",
+     "Está cubierto de runas, trazadas con una sustancia similar a la brea; no puedes traducirlas, pero emanan un aura blasfema.",
+     "No está realmente muerto; de repente vuelve a la vida, emitiendo gritos muy similares a los de un niño."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 19000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.DQq90dztr2RHTMla"
+  },
+  {
+   "_id": "uukdVg8AGjteQDoa",
+   "name": "Bloques de piedra negra",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "pregunta": "¿Cómo te sientes al mirarlos?",
+    "opciones": [
+     "Los ángulos y superficies no pertenecen a ningún tipo de geometría estudiada por humanos; algunos dirían que no es euclídea.",
+     "Atraen con fuerza a quienes los observan, quienes sienten una presión interna que los lleva a acercarse descuidadamente.",
+     "Te pierdes en una visión de un pasado antiguo, sintiéndote parte de él. Hombres armados con hachas descienden de barcos primitivos, mientras extrañas figuras antropomórficas los esperan en la distancia."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 20000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.uukdVg8AGjteQDoa"
+  },
+  {
+   "_id": "yDqOrQmN44ZIVqdi",
+   "name": "La persona se encuentra visiblemente alterada y se…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "texto": "La persona se encuentra visiblemente alterada y se acerca agresivamente, gritándote en su idioma e intentando golpearte torpemente. Haz un Chequeo de físico para evitar el golpe.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 21000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.yDqOrQmN44ZIVqdi"
+  },
+  {
+   "_id": "AXgUWsE4h3Ki2c29",
+   "name": "El cielo se oscurece rápidamente, quizás demasiado rápido…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "texto": "El cielo se oscurece rápidamente, quizás demasiado rápido, y el viento te azota con fuertes ráfagas. Las olas se elevan, rompiendo violentamente sobre todo. Haz un Chequeo de físico para evitar separarte de los demás.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 22000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.AXgUWsE4h3Ki2c29"
+  },
+  {
+   "_id": "b4l9ac0eposF2aTR",
+   "name": "Los cetáceos se vuelven repentinamente violentos, rodeando el…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "texto": "Los cetáceos se vuelven repentinamente violentos, rodeando el barco y golpeándolo. Haz un Chequeo de físico para evitar perder el equilibrio y caer al agua.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 23000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.b4l9ac0eposF2aTR"
+  },
+  {
+   "_id": "1t8Mri3Cxe5x1dnL",
+   "name": "Un repentino dolor de cabeza seguido de náuseas…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "texto": "Un repentino dolor de cabeza seguido de náuseas intensas casi te impide pensar con claridad. Tropiezas y vomitas, cayendo al suelo. Haz un Chequeo de físico para mantenerte consciente.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 24000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.1t8Mri3Cxe5x1dnL"
+  },
+  {
+   "_id": "ixVZjPXB7oZYc2Sy",
+   "name": "La temperatura baja repentinamente y el frío se…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "texto": "La temperatura baja repentinamente y el frío se vuelve tan intenso que ya no sientes los dedos, que empiezan a ennegrecerse por la congelación. Haz un Chequeo de físico para evitar daños graves.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 25000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.ixVZjPXB7oZYc2Sy"
+  },
+  {
+   "_id": "A4gv7JLhEkJ2Mxek",
+   "name": "Algo/alguien te ha estado siguiendo durante horas; sientes…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "texto": "Algo/alguien te ha estado siguiendo durante horas; sientes su presencia, aún distante pero constante. Crees oír los jadeos de la criatura y hueles un fuerte aroma salado que trae el viento. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 26000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.A4gv7JLhEkJ2Mxek"
+  },
+  {
+   "_id": "NWx3MmdDFWY8VxBE",
+   "name": "Tu mente se queda en blanco, eres incapaz…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "texto": "Tu mente se queda en blanco, eres incapaz de concentrarte, te cuesta reconocer a tus compañeros y no eres plenamente consciente de tus acciones, así que empiezas a moverte con incertidumbre. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 27000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.NWx3MmdDFWY8VxBE"
+  },
+  {
+   "_id": "dglhIZXnaWYFAyO6",
+   "name": "Oyes pasos detrás de ti, pero cuando te…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "texto": "Oyes pasos detrás de ti, pero cuando te das la vuelta no hay nadie. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 28000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.dglhIZXnaWYFAyO6"
+  },
+  {
+   "_id": "ZsKehtKKiYlzfV3L",
+   "name": "Te das la vuelta y no hay nadie…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "texto": "Te das la vuelta y no hay nadie. Estás perdido, pero lo que realmente te preocupa es la extraña sensación de abandono que se adentra en tu alma. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 29000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.ZsKehtKKiYlzfV3L"
+  },
+  {
+   "_id": "YxB5uW3lUaAt8t1P",
+   "name": "Un objeto comienza a brillar, y no puedes…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "texto": "[Un objeto] comienza a brillar, y no puedes saber si la mente te está jugando una mala pasada, confundida por el entorno hostil y la fatiga. ¿Hacer un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 30000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.YxB5uW3lUaAt8t1P"
+  },
+  {
+   "_id": "wb1NmmfPND9Sqc3b",
+   "name": "El iceberg donde se encuentra la estela",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-iceberg-donde-se-e.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "descripcion": "<p>Es una pared de hielo flotante de casi treinta metros de altura. La estela, negra, se puede ver a través del hielo. Solo se puede acceder a ella en botes salvavidas o en los kayaks de los nativos, y hay que escalarla para examinarla.</p>"
+   },
+   "sort": 31000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.wb1NmmfPND9Sqc3b"
+  },
+  {
+   "_id": "OGySnn6dyzDIANG2",
+   "name": "El pueblo de Godthab (Nuuk)",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-pueblo-de-godthab.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "descripcion": "<p>Ubicado a pocos días en barco del fiordo donde se encuentra la estela. Es un pueblo de chozas de madera, habitado principalmente por inuit y algunos escandinavos (unas 2000 personas en total). Algunos lugares destacados del pueblo son:</p><ul><li>Las oficinas del gobierno danés: el edificio más grande del pueblo. En el interior hay varias oficinas, incluyendo el registro civil, el servicio postal y un telégrafo.</li><li>El emporio: vende diversos artículos de uso diario, como herramientas, alimentos y ropa.</li><li>Oficinas de la Gaceta de Godthab: en un espacio de poco más de una habitación se encuentran los escritorios de solo dos empleados y algunos equipos de impresión, así como un archivo de todos los números anteriores.</li><li>La escuela: hay muy pocas clases, algunas para escandinavos y otras para nativos. Solo hay dos maestros.</li><li>La iglesia: un edificio de madera pintado de rojo, donde el pastor protestante local dirige diversos ritos y trabaja para difundir su fe entre los nativos con la ayuda de algunos voluntarios.</li><li>Ruinas de un asentamiento vikingo: no muy lejos de la aldea, a unas dos horas a pie, se encuentran las tristes ruinas de este asentamiento vikingo, parcialmente excavado por una expedición arqueológica anterior.</li></ul>"
+   },
+   "sort": 32000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.OGySnn6dyzDIANG2"
+  },
+  {
+   "_id": "RTdA128cuCIt7oQD",
+   "name": "Las Tierras Interiores",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-tierras-interiores.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "descripcion": "<p>Incluye las tierras más allá de la aldea, que se extienden hacia el interior helado. Si los PJs se adentran en estas tierras baldías, visitarán lugares increíbles y se enfrentarán a desafíos realmente abrumadores:</p><ul><li>El muro helado: una pared montañosa cuya cima está constantemente envuelta en niebla y cuyas laderas están perpetuamente congeladas.</li><li>La ventisca: no es un lugar real, sino un acontecimiento (también puedes usarlo como reacción si los PJs se quedan demasiado tiempo en las Tierras Interiores). El viento arrecia y la nieve empieza a arremolinarse violentamente, bloqueando la visión a más de unos pocos pasos... pero quizás haya alguna Pista en este entorno hostil.</li><li>La cueva: podría ser un barranco natural o un campamento minero abandonado... quién sabe qué terribles secretos esconde.</li></ul>"
+   },
+   "sort": 33000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.RTdA128cuCIt7oQD"
+  },
+  {
+   "_id": "lWKaLL4EF7dTO5Dd",
+   "name": "El arqueólogo",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-arqueologo.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "descripcion": "<p>Eres el experto en antigüedades e historia enviado por la Universidad Miskatonic para estudiar el descubrimiento.</p>",
+    "preguntas": [
+     {
+      "texto": "Ya has estado en Godthab, en una expedición anterior, y tienes un contacto en el lugar. ¿Quién es?",
+      "efecto": "Una vez por Historia, tira con Ventaja al buscar una Pista hablando con esa persona.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "ventaja",
+      "ambito": "voz",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     },
+     {
+      "texto": "¿Qué desacuerdo tuviste con el profesor Curtis sobre la expedición?",
+      "efecto": "Tira con Desventaja al buscar una Pista hablando con el Profesor Curtis.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "desventaja",
+      "ambito": "voz",
+      "unaVez": false,
+      "epilogo": false,
+      "accion": ""
+     }
+    ],
+    "objetos": [
+     "Un amuleto con forma de estrella encontrado en una expedición anterior al ártico",
+     "Unos pergaminos indescifrables llamados ‘Los Pergaminos de Pnom’"
+    ]
+   },
+   "sort": 34000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.lWKaLL4EF7dTO5Dd"
+  },
+  {
+   "_id": "xefO2fYMGSSbkceg",
+   "name": "El geólogo",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-geologo.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "descripcion": "<p>Eres un experto en los fenómenos geológicos que moldearon estos lugares a lo largo de los siglos.</p>",
+    "preguntas": [
+     {
+      "texto": "¿Dónde aprendiste danés?",
+      "efecto": "Una vez por Historia, tira con Ventaja al buscar una Pista hablando con alguien que hable danés.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "ventaja",
+      "ambito": "voz",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     },
+     {
+      "texto": "Durante excavaciones anteriores, resultaste gravemente herido. ¿Qué ocurrió?",
+      "efecto": "De repente, el dolor se intensifica: una vez por Historia, tira con Desventaja en un Chequeo de físico.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "desventaja",
+      "ambito": "fisico",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     }
+    ],
+    "objetos": [
+     "Una brújula",
+     "Una piedra con extrañas propiedades magnéticas encontrada durante una expedición anterior"
+    ]
+   },
+   "sort": 35000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.xefO2fYMGSSbkceg"
+  },
+  {
+   "_id": "3feYuXmeLxeZnKmw",
+   "name": "El médico",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-medico.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "descripcion": "<p>Eres el médico y anatomopatólogo del barco y tu tarea es examinar cualquier cadáver que encuentres.</p>",
+    "preguntas": [
+     {
+      "texto": "¿En qué circunstancias conseguiste estudiar los hábitos y la fisiología de los cetáceos?",
+      "efecto": "Una vez por Historia, tira con Ventaja al buscar una Pista examinando cetáceos.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "ventaja",
+      "ambito": "linternas",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     },
+     {
+      "texto": "A veces te dan miedo los espacios abiertos. ¿Por qué?",
+      "efecto": "Una vez por Historia, tira con Desventaja en un Chequeo de autocontrol si estás al aire libre.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "desventaja",
+      "ambito": "autocontrol",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     }
+    ],
+    "objetos": [
+     "Barbitúricos",
+     "Pistola"
+    ]
+   },
+   "sort": 36000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.3feYuXmeLxeZnKmw"
+  },
+  {
+   "_id": "hfA9rwNKLbW5VHIn",
+   "name": "El guía nativo",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-guia.svg",
+   "system": {
+    "historia": "La Estela en el Hielo",
+    "descripcion": "<p>Estás a bordo del Aventura como intérprete y guía de la expedición.</p>",
+    "preguntas": [
+     {
+      "texto": "Una vez te viste atrapado en una extraña tormenta mientras estabas en el hielo. ¿Cómo sobreviviste?",
+      "efecto": "Una vez por Historia, tira con Ventaja al buscar una Pista en las Tierras Interiores.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "ventaja",
+      "ambito": "investigacion",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     },
+     {
+      "texto": "¿Qué problema has tenido en el pasado con los inuit de Godthab?",
+      "efecto": "Una vez por Historia, tira con Desventaja al buscar una Pista hablando con ellos.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "desventaja",
+      "ambito": "voz",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     }
+    ],
+    "objetos": [
+     "Ulu adornado (cuchillo inuit)",
+     "Flauta de hueso"
+    ]
+   },
+   "sort": 37000,
+   "flags": {},
+   "_key": "!actors.items!AMKfoL702veat288.hfA9rwNKLbW5VHIn"
+  }
+ ]
+}

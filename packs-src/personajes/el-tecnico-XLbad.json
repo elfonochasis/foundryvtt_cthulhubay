@@ -1,0 +1,62 @@
+{
+ "_id": "XLbadsenqmM1uLwT",
+ "name": "El técnico",
+ "type": "investigador",
+ "img": "systems/cthulhubay/assets/iconos/rol-tecnico.svg",
+ "system": {
+  "historia": "Planeta Desconocido",
+  "rol": {
+   "nombre": "El técnico",
+   "descripcion": "<p>Estás a cargo del sistema de comunicaciones y del mantenimiento de la nave.</p>",
+   "marcado": false
+  },
+  "objeto": {
+   "nombre": "",
+   "marcado": false,
+   "perdido": false,
+   "opciones": [
+    "Alijo secreto de [objeto]",
+    "Kit tecnológico"
+   ]
+  },
+  "preguntas": [
+   {
+    "texto": "¿Qué fallo ha estado experimentando la IA últimamente?",
+    "efecto": "Si la IA no funciona, puedes hacer un Chequeo de físico para repararla temporalmente y aun así obtener una Pista, tirando con Ventaja.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "fisico",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": "pista"
+   },
+   {
+    "texto": "No confías en uno de los otros PJs. ¿Por qué? ¿Quién?",
+    "efecto": "Durante el Epílogo, puedes hacer que ese PJ haga uno de sus dos Chequeos con Desventaja.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "",
+    "ambito": "",
+    "unaVez": false,
+    "epilogo": true,
+    "accion": "sabotaje"
+   }
+  ]
+ },
+ "prototypeToken": {
+  "name": "El técnico",
+  "actorLink": true,
+  "disposition": 1,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/rol-tecnico.svg"
+  }
+ },
+ "_key": "!actors!XLbadsenqmM1uLwT",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "_id": "7BoG1YYaEUjq1oCv",
+ "name": "El abad: Padre Sebastiano",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-abad.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "descripcion": "<p>Un hombre de principios morales estrictos, poco querido por la comunidad; todos creen que guarda secretos. Alto, esquelético, con nariz aguileña. Autoritario.</p>",
+  "cita": "Ante la voluntad de Dios, nuestros deseos pasan a un segundo plano y debemos allanarnos."
+ },
+ "prototypeToken": {
+  "name": "El abad: Padre Sebastiano",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-abad.svg"
+  }
+ },
+ "_key": "!actors!7BoG1YYaEUjq1oCv",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

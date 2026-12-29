@@ -1,0 +1,17 @@
+{
+ "_id": "PwqZ5CnI625zBWSh",
+ "name": "Ulu adornado (cuchillo inuit)",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-ulu-adornado-cuc.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "rol": "El guía nativo",
+  "descripcion": ""
+ },
+ "_key": "!items!PwqZ5CnI625zBWSh",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

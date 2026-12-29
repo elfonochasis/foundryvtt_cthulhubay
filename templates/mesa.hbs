@@ -1,0 +1,75 @@
+<div class="cb-pagina">
+  <header class="cb-mesa-cab">
+    <div class="cb-mesa-reloj">{{{cbReloj m.reloj}}}{{#if dj}}<div class="cb-pasos"><button type="button" class="cb-mini" data-action="reloj" data-n="-1" aria-label="Retroceder el reloj"><i class="fa-solid fa-minus"></i></button><button type="button" class="cb-mini" data-action="reloj" data-n="1" aria-label="Avanzar el reloj"><i class="fa-solid fa-plus"></i></button></div>{{/if}}</div>
+    <div>
+      <h1>{{#if m.nombre}}{{m.nombre}}{{else}}Sin Historia activa{{/if}}</h1>
+      <p class="cb-pie">{{#if lleno}}El Reloj del Abismo se ha completado.{{else}}El Reloj del Abismo marca {{m.reloj}} de 4.{{/if}}{{#if tension}} Las Pistas se buscan con Desventaja.{{/if}}</p>
+      {{#if dj}}<div class="cb-botones"><button type="button" data-action="historia">{{#if m.historia}}Abrir la Historia{{else}}Elegir una Historia{{/if}}</button><button type="button" data-action="nuevaSesion" data-tooltip="Cada PJ puede volver a marcar su Objeto">Nueva sesión</button></div>{{/if}}
+    </div>
+    <div class="cb-fondo" data-tooltip="Fondo común de Puntos de Recuperación"><b>{{m.pr}}</b><span>PR</span>{{#if dj}}<div class="cb-pasos"><button type="button" class="cb-mini" data-action="pr" data-n="-1" aria-label="Quitar un PR"><i class="fa-solid fa-minus"></i></button><button type="button" class="cb-mini" data-action="pr" data-n="1" aria-label="Añadir un PR"><i class="fa-solid fa-plus"></i></button></div>{{/if}}</div>
+  </header>
+
+  {{#if epilogo}}
+  <section class="cb-epilogo">
+    <h2>El Epílogo</h2>
+    <p>{{#if epilogo.exito}}Vuestras suposiciones eran correctas. Podéis intervenir para detener lo que está sucediendo o huir en el último momento posible.{{else}}Ya es tarde: queda una oportunidad de escapar por los pelos, pero no de cambiar el curso de las cosas.{{/if}}</p>
+    {{#if epilogo.exito}}<div class="cb-botones">{{#if dj}}<button type="button" data-action="decision" data-v="detener" aria-pressed="{{eq epilogo.decision "detener"}}">Intervienen</button><button type="button" data-action="decision" data-v="huir" aria-pressed="{{eq epilogo.decision "huir"}}">Huyen</button>{{else if epilogo.decision}}<p><b>{{#if (eq epilogo.decision "huir")}}Habéis decidido huir.{{else}}Habéis decidido intervenir.{{/if}}</b></p>{{/if}}</div>{{/if}}
+    <ol class="cb-turnos">{{#each epilogo.filas}}<li class="{{#if turno}}turno{{/if}}"><img src="{{img}}" alt="" width="44" height="44"><b>{{nombre}}</b><div class="cb-botones">{{#each chequeos}}{{#if hecho}}<span class="cb-sello {{#if exito}}si{{/if}}">{{nombre}}: {{#if exito}}éxito{{else}}fracaso{{/if}}</span>{{else}}<button type="button" data-action="epilogo" data-actor="{{../id}}" data-r="{{k}}" {{disabled (not puede)}}>{{nombre}} {{#if dado}}d{{dado}}{{else}}0{{/if}}</button>{{/if}}{{/each}}</div></li>{{/each}}</ol>
+    {{#if dj}}<button type="button" class="cb-enlace" data-action="reabrir">Volver a la investigación</button>{{/if}}
+  </section>
+  {{/if}}
+
+  {{#if (or m.pendiente.pistas pagos.length)}}
+  <section class="cb-pendiente">
+    <h2>Vais por el camino equivocado</h2>
+    {{#if m.pendiente.pistas}}<p>Eliminad {{#if (eq m.pendiente.pistas 1)}}una Pista{{else}}{{m.pendiente.pistas}} Pistas{{/if}} de la hoja.</p>{{/if}}
+    {{#each pagos}}<p><b>{{nombre}}</b> reduce un Recurso:</p><div class="cb-botones">{{#each recursos}}<button type="button" data-action="pagar" data-actor="{{../id}}" data-r="{{r}}" {{disabled (not ../mio)}}>{{nombre}} d{{dado}}</button>{{/each}}</div>{{/each}}
+  </section>
+  {{/if}}
+
+  <section class="cb-registro">
+    <h2 class="cb-banda">Hoja de Pistas</h2>
+    {{#if dj}}<div class="cb-botones"><button type="button" data-action="darPista">Entregar una Pista</button><button type="button" data-action="reaccion">Activar Reacción</button><button type="button" data-action="borrarPista">Eliminar una sin descubrir</button></div>{{/if}}
+    <ol>
+      {{#each pistas}}
+      <li class="{{#if tachada}}tachada{{/if}} {{#if usada}}usada{{/if}}">
+        <b class="cb-num">{{n}}</b>
+        <div class="cb-pista-cuerpo"><p><b>{{nombre}}</b>{{#if texto}} {{texto}}{{/if}}</p>
+          <input type="text" data-nota="{{id}}" value="{{notas}}" placeholder="Detalles" aria-label="Detalles de la Pista {{n}}">
+          <p class="cb-pie">{{#if deNombre}}{{deNombre}}{{/if}}{{#if soloNombre}} Solo la conoce {{soloNombre}}.{{/if}}{{#if puedeSolo}}<button type="button" class="cb-enlace" data-action="solo" data-id="{{id}}">{{#if soloDe}}Compartirla{{else}}Solo la conoce este PJ{{/if}}</button>{{/if}}{{#if @root.dj}}<button type="button" class="cb-enlace" data-action="tachar" data-id="{{id}}">{{#if tachada}}Destachar{{else}}Tachar{{/if}}</button><button type="button" class="cb-enlace" data-action="quitar" data-id="{{id}}">Quitar</button>{{/if}}</p>
+        </div>
+        {{#if eliminable}}<button type="button" data-action="eliminar" data-id="{{id}}">Eliminar</button>{{/if}}
+        {{#unless tachada}}<button type="button" class="cb-casilla" data-action="usar" data-id="{{id}}" aria-pressed="{{usada}}" data-tooltip="Encaja en la explicación: suma 1 al Valor de Investigación"><span class="cb-oculto">La Pista {{n}} encaja en la explicación</span></button>{{/unless}}
+      </li>
+      {{/each}}
+      {{#each huecos}}<li class="hueco" aria-hidden="true"><b class="cb-num">{{this}}</b><div></div></li>{{/each}}
+    </ol>
+  </section>
+
+  <section>
+    <h2>Preguntas de la Historia</h2>
+    {{#each preguntas}}<label class="cb-area"><span>{{texto}}</span><textarea rows="3" data-conclusion="{{i}}" placeholder="Vuestra explicación">{{respuesta}}</textarea></label>{{else}}<p class="cb-vacio">Aparecen al activar una Historia.</p>{{/each}}
+  </section>
+
+  {{#if investigacion}}
+  <section class="cb-desentranar">
+    <div class="cb-vi"><b>{{vi}}</b><span>Valor de Investigación</span></div>
+    <div><p>{{#if lleno}}El reloj está completo: no hace falta tirar. Las conclusiones serán correctas, pero ya es tarde.{{else}}Marca las Pistas que encajan en vuestra explicación. Con 1d20 hay que sacar menos de {{vi}}: {{probabilidad}} %.{{/if}}</p>
+    <button type="button" class="principal" data-action="desentranar" {{disabled (not puede)}}>Desentrañar el misterio</button>
+    {{#unless puede}}<p class="cb-pie">Hacen falta 5 Pistas o que el Reloj del Abismo esté peligrosamente lleno.</p>{{/unless}}</div>
+  </section>
+  {{/if}}
+
+  <section>
+    <h2>PJs</h2>
+    <ul class="cb-elenco">{{#each reparto}}<li><button type="button" data-action="abrirPJ" data-actor="{{id}}"><img src="{{img}}" alt="" width="52" height="52"><span><b>{{nombre}}</b><small>{{rol}}{{#if marcas}} (gastado: {{marcas}}){{/if}}</small></span></button><div class="cb-minis">{{#each recursos}}<span class="cb-mini-dado {{#unless dado}}cero{{/unless}}" data-tooltip="{{nombre}}"><small>{{nombre}}</small><b>{{#if dado}}d{{dado}}{{else}}0{{/if}}</b></span>{{/each}}</div></li>{{else}}<li class="cb-vacio">Crea un actor «Investigador» por jugador o arrastra uno del compendio «PJs».</li>{{/each}}</ul>
+  </section>
+
+  {{#if dj}}
+  <section class="cb-opciones-dj">
+    <h2>Opciones del DJ</h2>
+    <label class="cb-check"><input type="checkbox" data-action="opcion" data-k="tension" {{checked m.tension}}><span>Aumenta la tensión<small>Con el segundo cuadrante o la décima Pista, todos los Chequeos de investigación son con Desventaja (pág. 18).</small></span></label>
+    <label class="cb-check"><input type="checkbox" data-action="opcion" data-k="unaSesion" {{checked m.unaSesion}}><span>Completar la Historia en una sola sesión<small>Se puede Desentrañar con cualquier número de Pistas y, si falla la tirada, se pasa al Epílogo como si el reloj se hubiera completado (pág. 12).</small></span></label>
+  </section>
+  {{/if}}
+</div>

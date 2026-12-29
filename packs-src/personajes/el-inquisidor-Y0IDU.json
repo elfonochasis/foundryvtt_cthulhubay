@@ -1,0 +1,62 @@
+{
+ "_id": "Y0IDU8162K2sGnAl",
+ "name": "El inquisidor",
+ "type": "investigador",
+ "img": "systems/cthulhubay/assets/iconos/rol-inquisidor.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "rol": {
+   "nombre": "El inquisidor",
+   "descripcion": "<p>Eres un experto en los comportamientos y subterfugios de los hombres, sus formas de mentir y las maneras de arrancarles la ‘verdad’.</p>",
+   "marcado": false
+  },
+  "objeto": {
+   "nombre": "",
+   "marcado": false,
+   "perdido": false,
+   "opciones": [
+    "Instrumentos de tortura",
+    "Sello de la diócesis"
+   ]
+  },
+  "preguntas": [
+   {
+    "texto": "Uno de los PNJs monjes te teme especialmente, ¿por qué?",
+    "efecto": "Una vez por Historia, puedes ‘extorsionar’ una Pista a ese monje que tira por Físico en lugar de Voz.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "",
+    "ambito": "fisico",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": "pista"
+   },
+   {
+    "texto": "Hace un tiempo interrogaste a un hombre acusado de herejía que habló de extrañas ceremonias que se celebraban en el monasterio. ¿Qué te dijo?",
+    "efecto": "Cuando quieras, durante la Historia, puedes hacer un Chequeo de autocontrol con Desventaja para encontrar una Pista relacionando las palabras de ese hombre con tu investigación.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "desventaja",
+    "ambito": "autocontrol",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": "pista"
+   }
+  ]
+ },
+ "prototypeToken": {
+  "name": "El inquisidor",
+  "actorLink": true,
+  "disposition": 1,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/rol-inquisidor.svg"
+  }
+ },
+ "_key": "!actors!Y0IDU8162K2sGnAl",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

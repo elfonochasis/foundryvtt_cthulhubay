@@ -1,0 +1,26 @@
+{
+ "_id": "QjEtGMcGaV4POlxm",
+ "name": "Anna Soderstrom",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-anna-soderstrom.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "descripcion": "<p>Editora del pequeño periódico local. De mediana edad. Decidida. Capaz. Puede que tenga bastante información sobre los sucesos de Godthab.</p>",
+  "cita": "Llevo muchos años trabajando aquí, ¡pero es la primera vez que ocurre una serie de acontecimientos como esta!"
+ },
+ "prototypeToken": {
+  "name": "Anna Soderstrom",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-anna-soderstrom.svg"
+  }
+ },
+ "_key": "!actors!QjEtGMcGaV4POlxm",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

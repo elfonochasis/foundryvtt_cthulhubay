@@ -1,0 +1,44 @@
+{
+ "_id": "OKPmAkFAl8SEDiTV",
+ "name": "El médico herbolario",
+ "type": "rol",
+ "img": "systems/cthulhubay/assets/iconos/rol-herbolario.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "descripcion": "<p>Eres un experto en plantas y medicina que incluso conoce remedios prohibidos de origen no cristiano.</p>",
+  "preguntas": [
+   {
+    "texto": "¿A qué monje PNJ has salvado de una muerte segura en el pasado usando tus habilidades? ¿Qué enfermedad específica padecía?",
+    "efecto": "Una vez por relato, tira con Ventaja al buscar una Pista hablando con ese monje.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "voz",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   },
+   {
+    "texto": "En un antiguo libro llamado ‘Thesaurus Chemicus’, aprendiste sobre prácticas curativas ‘prohibidas’. ¿Cuáles son?",
+    "efecto": "Puedes perder un Tamaño de Autocontrol para que uno de los otros PJs recupere un Tamaño de Físico.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "",
+    "ambito": "",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": "sanar"
+   }
+  ],
+  "objetos": [
+   "Cilicio",
+   "Hierbas psicoactivas"
+  ]
+ },
+ "_key": "!items!OKPmAkFAl8SEDiTV",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

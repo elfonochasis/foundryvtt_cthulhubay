@@ -1,0 +1,44 @@
+{
+ "_id": "vGCOTQ1iynbATFTQ",
+ "name": "El exorcista",
+ "type": "rol",
+ "img": "systems/cthulhubay/assets/iconos/rol-exorcista.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "descripcion": "<p>Tienes un vasto conocimiento del diablo y sus múltiples formas, sus engaños y sus tentaciones. Tus estudios se adentraron en el mundo de lo oculto.</p>",
+  "preguntas": [
+   {
+    "texto": "¿Qué suceso inexplicable has presenciado durante alguno de tus exorcismos?",
+    "efecto": "Recupera un Tamaño de Autocontrol con 2 PR en lugar de 3 relatando, durante una Escena de Recuperación, cómo gestionaste la situación.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "",
+    "ambito": "",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": "recuperar"
+   },
+   {
+    "texto": "En cuanto entras al Monasterio, notas las claras señales de la presencia del ‘Diablo’. ¿Cuáles son estas señales?",
+    "efecto": "Una vez por Historia, puedes llevar a cabo un exorcismo y encontrar una Pista tirando con Ventaja en Autocontrol en lugar de Voz.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "autocontrol",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": "pista"
+   }
+  ],
+  "objetos": [
+   "Crucifijo de plata ornamentado",
+   "Libro de salmos"
+  ]
+ },
+ "_key": "!items!vGCOTQ1iynbATFTQ",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

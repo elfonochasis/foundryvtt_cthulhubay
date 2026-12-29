@@ -1,0 +1,62 @@
+{
+ "_id": "FSNgyBsi50B476cI",
+ "name": "El geólogo",
+ "type": "investigador",
+ "img": "systems/cthulhubay/assets/iconos/rol-geologo.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "rol": {
+   "nombre": "El geólogo",
+   "descripcion": "<p>Eres un experto en los fenómenos geológicos que moldearon estos lugares a lo largo de los siglos.</p>",
+   "marcado": false
+  },
+  "objeto": {
+   "nombre": "",
+   "marcado": false,
+   "perdido": false,
+   "opciones": [
+    "Una brújula",
+    "Una piedra con extrañas propiedades magnéticas encontrada durante una expedición anterior"
+   ]
+  },
+  "preguntas": [
+   {
+    "texto": "¿Dónde aprendiste danés?",
+    "efecto": "Una vez por Historia, tira con Ventaja al buscar una Pista hablando con alguien que hable danés.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "voz",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   },
+   {
+    "texto": "Durante excavaciones anteriores, resultaste gravemente herido. ¿Qué ocurrió?",
+    "efecto": "De repente, el dolor se intensifica: una vez por Historia, tira con Desventaja en un Chequeo de físico.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "desventaja",
+    "ambito": "fisico",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   }
+  ]
+ },
+ "prototypeToken": {
+  "name": "El geólogo",
+  "actorLink": true,
+  "disposition": 1,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/rol-geologo.svg"
+  }
+ },
+ "_key": "!actors!FSNgyBsi50B476cI",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

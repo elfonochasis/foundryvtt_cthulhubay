@@ -1,0 +1,26 @@
+{
+ "_id": "PLgu7lGzgH7rz5SH",
+ "name": "Maestro de invitados: Hermano Ernesto",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-maestro-de-invitados.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "descripcion": "<p>Saluda afectuosamente a los PJs y es el primero en relatar los acontecimientos de aquella fatídica noche. Robusto, fuerte, con una voz atronadora.</p>",
+  "cita": ""
+ },
+ "prototypeToken": {
+  "name": "Maestro de invitados: Hermano Ernesto",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-maestro-de-invitados.svg"
+  }
+ },
+ "_key": "!actors!PLgu7lGzgH7rz5SH",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

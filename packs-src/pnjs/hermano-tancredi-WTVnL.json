@@ -1,0 +1,26 @@
+{
+ "_id": "WTVnLrdlap4TvwX8",
+ "name": "Hermano Tancredi",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-hermano-tancredi.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "descripcion": "<p>El primero en salir de la habitación del Hermano Ignazio. Desde entonces ha estado confinado en su pequeña celda, ya que se le considera emocionalmente inestable y muchos hermanos no confían en él.</p>",
+  "cita": "No tengo ganas de hablar de ello. Sé que ya me consideras culpable, pero el amor nunca es un defecto."
+ },
+ "prototypeToken": {
+  "name": "Hermano Tancredi",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-hermano-tancredi.svg"
+  }
+ },
+ "_key": "!actors!WTVnLrdlap4TvwX8",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

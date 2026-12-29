@@ -1,0 +1,17 @@
+{
+ "_id": "cyIko3PEGQCrEGpq",
+ "name": "Traje de alta tecnología",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-traje-de-alta-te.svg",
+ "system": {
+  "historia": "Planeta Desconocido",
+  "rol": "El piloto",
+  "descripcion": ""
+ },
+ "_key": "!items!cyIko3PEGQCrEGpq",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

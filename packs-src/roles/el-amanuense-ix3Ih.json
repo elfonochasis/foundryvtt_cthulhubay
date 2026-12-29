@@ -1,0 +1,44 @@
+{
+ "_id": "ix3Ihl6MeWbnsv0b",
+ "name": "El amanuense",
+ "type": "rol",
+ "img": "systems/cthulhubay/assets/iconos/rol-amanuense.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "descripcion": "<p>Las escrituras no tienen secretos para ti: has leído miles de textos sagrados y has copiado otros tantos, y sabes muy bien que las cosas evolucionan con el paso de los siglos.</p>",
+  "preguntas": [
+   {
+    "texto": "¿Con quién estudiaste entre los monjes del monasterio y por qué tuvisteis una relación tan estrecha?",
+    "efecto": "Una vez por relato, tira con Ventaja cuando busques una Pista hablando con ese monje.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "voz",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   },
+   {
+    "texto": "¿Qué historias escuchaste sobre el ‘Liber Ivonis’ que te preocuparon?",
+    "efecto": "Tira con Desventaja cuando hagas un Chequeo de autocontrol relacionada con el ‘Liber Ivonis’.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "desventaja",
+    "ambito": "autocontrol",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": ""
+   }
+  ],
+  "objetos": [
+   "Biblia apócrifa",
+   "Hoja del amanuense"
+  ]
+ },
+ "_key": "!items!ix3Ihl6MeWbnsv0b",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

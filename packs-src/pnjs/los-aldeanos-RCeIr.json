@@ -1,0 +1,26 @@
+{
+ "_id": "RCeIr9TNzZBqrQZi",
+ "name": "Los aldeanos",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-aldeanos.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>Unas 70 personas. Curiosamente, dado el lugar donde viven, son muy amables y bien arreglados. Siguen ciegamente las instrucciones que reciben de Sakarias y del padre Rafael. Hablan una mezcla de ruso y sueco, a veces con dificultades para encontrar el término adecuado para expresar un concepto, a veces con palabras arcaicas. Siempre serán imprecisos al responder las preguntas de los PJs, remitiéndolos al Padre Rafael o a Zakarias. Nunca se quejarán de nada y parecerán satisfechos con sus vidas, minimizando siempre cualquier problema.</p>",
+  "cita": ""
+ },
+ "prototypeToken": {
+  "name": "Los aldeanos",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-aldeanos.svg"
+  }
+ },
+ "_key": "!actors!RCeIr9TNzZBqrQZi",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

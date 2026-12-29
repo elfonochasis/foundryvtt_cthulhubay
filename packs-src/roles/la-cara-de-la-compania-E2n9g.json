@@ -1,0 +1,44 @@
+{
+ "_id": "E2n9gJ356zgiYneL",
+ "name": "La cara de la compañía",
+ "type": "rol",
+ "img": "systems/cthulhubay/assets/iconos/rol-compania.svg",
+ "system": {
+  "historia": "Planeta Desconocido",
+  "descripcion": "<p>Eres una especie de cruce entre un guardaespaldas altamente entrenado y un inspector, asignado por la Compañía para supervisar el viaje del Cargo X.</p>",
+  "preguntas": [
+   {
+    "texto": "¿Sobre qué tripulantes te advirtió la Compañía y por qué?",
+    "efecto": "Durante el Epílogo, puedes hacer que ese tripulante tire uno de sus dos Chequeos con Desventaja.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "",
+    "ambito": "",
+    "unaVez": false,
+    "epilogo": true,
+    "accion": "sabotaje"
+   },
+   {
+    "texto": "¿Por qué crees que la Compañía tuvo algo que ver con todo esto?",
+    "efecto": "Una vez por Historia, puedes hacer un Chequeo de autocontrol para encontrar una Pista.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "",
+    "ambito": "autocontrol",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": "pista"
+   }
+  ],
+  "objetos": [
+   "Pistola de pulsos",
+   "Anfetaminas (droga)"
+  ]
+ },
+ "_key": "!items!E2n9gJ356zgiYneL",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

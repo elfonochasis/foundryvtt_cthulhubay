@@ -1,0 +1,26 @@
+{
+ "_id": "phZMhKL5cCZicQoF",
+ "name": "Mikail, el loco",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-mikail.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>El loco del pueblo. Vive en una choza en medio del bosque y sobrevive de plantas y raíces, manteniéndose alejado de los demás aldeanos. Sucio y desaliñado, su barba y cabello desgreñados albergan una gran comunidad de pequeños bichos. Observa su entorno con una mirada penetrante y demente. Colérico a distancia, pero temeroso cuando alguien se acerca. Escupe blasfemias e improperios a cualquiera que se acerque a su choza o se lo cruce en el bosque.</p>",
+  "cita": ""
+ },
+ "prototypeToken": {
+  "name": "Mikail, el loco",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-mikail.svg"
+  }
+ },
+ "_key": "!actors!phZMhKL5cCZicQoF",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

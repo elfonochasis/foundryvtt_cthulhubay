@@ -1,0 +1,62 @@
+{
+ "_id": "8m1DVRte2DyQtCII",
+ "name": "Alexei el novato",
+ "type": "investigador",
+ "img": "systems/cthulhubay/assets/iconos/rol-novato.svg",
+ "system": {
+  "historia": "La Sauna",
+  "rol": {
+   "nombre": "Alexei el novato",
+   "descripcion": "<p>Ruso, ortodoxo. Hijo de un militar de carrera, nunca te gustó la guerra. Te criaste en una granja de caballos, amas a los animales y tienes una relación especial con ellos.</p>",
+   "marcado": false
+  },
+  "objeto": {
+   "nombre": "",
+   "marcado": false,
+   "perdido": false,
+   "opciones": [
+    "Crucifijo de madera",
+    "Látigo"
+   ]
+  },
+  "preguntas": [
+   {
+    "texto": "¿Qué te fascina de [elige otro PJ]?",
+    "efecto": "Una vez por Historia, haz un Chequeo de investigación con Ventaja cuando estéis juntos.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "investigacion",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   },
+   {
+    "texto": "Últimamente has tenido una pesadilla recurrente que te perturba el sueño. En ella, te encuentras atrapado en una aldea envuelta en niebla y sin poder escapar. ¿De qué maneras te recuerda la aldea que tienes delante a la de tu pesadilla?",
+    "efecto": "Puedes perder un Tamaño de físico por falta de sueño para encontrar una Pista en tus sueños.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "",
+    "ambito": "fisico",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": "perder"
+   }
+  ]
+ },
+ "prototypeToken": {
+  "name": "Alexei el novato",
+  "actorLink": true,
+  "disposition": 1,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/rol-novato.svg"
+  }
+ },
+ "_key": "!actors!8m1DVRte2DyQtCII",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

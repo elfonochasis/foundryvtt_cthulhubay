@@ -1,0 +1,44 @@
+{
+ "_id": "ALKVohHgmFEUBzD6",
+ "name": "El médico",
+ "type": "rol",
+ "img": "systems/cthulhubay/assets/iconos/rol-medico.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "descripcion": "<p>Eres el médico y anatomopatólogo del barco y tu tarea es examinar cualquier cadáver que encuentres.</p>",
+  "preguntas": [
+   {
+    "texto": "¿En qué circunstancias conseguiste estudiar los hábitos y la fisiología de los cetáceos?",
+    "efecto": "Una vez por Historia, tira con Ventaja al buscar una Pista examinando cetáceos.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "linternas",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   },
+   {
+    "texto": "A veces te dan miedo los espacios abiertos. ¿Por qué?",
+    "efecto": "Una vez por Historia, tira con Desventaja en un Chequeo de autocontrol si estás al aire libre.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "desventaja",
+    "ambito": "autocontrol",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   }
+  ],
+  "objetos": [
+   "Barbitúricos",
+   "Pistola"
+  ]
+ },
+ "_key": "!items!ALKVohHgmFEUBzD6",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

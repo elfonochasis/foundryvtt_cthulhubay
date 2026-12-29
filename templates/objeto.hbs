@@ -1,0 +1,56 @@
+<div class="cb-pagina">
+  <header class="cb-cabecera">
+    <img class="cb-retrato" src="{{item.img}}" alt="" data-action="editImage" data-edit="img">
+    <div class="cb-identidad"><p class="cb-tipo">{{tipo}}</p><input class="cb-nombre" type="text" name="name" value="{{source.name}}" aria-label="Nombre" {{disabled (not editable)}}>
+    {{#unless esEfecto}}<label class="cb-linea"><span>Historia</span><input type="text" name="system.historia" value="{{system.historia}}" {{disabled (not editable)}}></label>{{/unless}}</div>
+  </header>
+
+  {{#if (eq item.type "pista")}}
+  <section>
+    <label class="cb-area"><span>Pregunta</span><input type="text" name="system.pregunta" value="{{system.pregunta}}" {{disabled (not editable)}}></label>
+    <h2>Respuestas</h2>
+    <ol class="cb-filas">{{#each opciones}}<li><textarea rows="3" data-lista="system.opciones" data-i="{{@index}}" aria-label="Respuesta" {{disabled (not @root.editable)}}>{{this}}</textarea></li>{{/each}}</ol>
+    <label class="cb-area"><span>Condición para encontrarla</span><input type="text" name="system.restriccion" value="{{system.restriccion}}" {{disabled (not editable)}}></label>
+    <div class="cb-pareja"><label class="cb-campo"><span>A partir de cuántas Pistas</span><input type="number" name="system.desde" value="{{system.desde}}" min="0" {{disabled (not editable)}}></label>
+    <label class="cb-campo"><span>Pide un Chequeo</span><select name="system.chequeo" {{disabled (not editable)}}>{{selectOptions chequeos selected=system.chequeo}}</select></label></div>
+  </section>
+  {{/if}}
+
+  {{#if (eq item.type "reaccion")}}
+  <section>
+    <label class="cb-area"><span>Se lee a los Jugadores</span><textarea name="system.texto" rows="7" {{disabled (not editable)}}>{{system.texto}}</textarea></label>
+    <div class="cb-pareja"><label class="cb-campo"><span>Pide un Chequeo</span><select name="system.chequeo" {{disabled (not editable)}}>{{selectOptions chequeos selected=system.chequeo}}</select></label>
+    <label class="cb-campo"><span>Desventaja permanente en</span><select name="system.efecto" {{disabled (not editable)}}>{{selectOptions ambitos selected=system.efecto}}</select></label></div>
+    {{#each interruptores}}<label class="cb-check"><input type="checkbox" name="system.{{k}}" {{checked v}} {{disabled (not @root.editable)}}><span>{{t}}</span></label>{{/each}}
+  </section>
+  {{/if}}
+
+  {{#if (eq item.type "efecto")}}
+  <section>
+    <div class="cb-pareja"><label class="cb-campo"><span>Desventaja en</span><select name="system.ambito" {{disabled (not editable)}}>{{selectOptions ambitos selected=system.ambito}}</select></label>
+    <label class="cb-campo"><span>Origen</span><input type="text" name="system.origen" value="{{system.origen}}" {{disabled (not editable)}}></label></div>
+    {{#each interruptores}}<label class="cb-check"><input type="checkbox" name="system.{{k}}" {{checked v}} {{disabled (not @root.editable)}}><span>{{t}}</span></label>{{/each}}
+  </section>
+  {{/if}}
+
+  {{#if tieneDescripcion}}<section><h2>Descripción</h2><prose-mirror name="system.descripcion" value="{{system.descripcion}}" document-uuid="{{item.uuid}}" collaborate toggled {{disabled (not editable)}}>{{{descripcionHTML}}}</prose-mirror></section>{{/if}}
+
+  {{#if (eq item.type "rol")}}
+  <section>
+    <h2>Objetos</h2>
+    <ol class="cb-filas">{{#each opciones}}<li><input type="text" data-lista="system.objetos" data-i="{{@index}}" value="{{this}}" aria-label="Objeto" {{disabled (not @root.editable)}}></li>{{/each}}</ol>
+    <h2>Preguntas</h2>
+    {{#each preguntas}}
+    <fieldset class="cb-mods"><legend>{{n}}</legend>
+      <label class="cb-area"><span>Pregunta</span><textarea rows="3" data-lista="system.preguntas" data-i="{{i}}" data-clave="texto" {{disabled (not @root.editable)}}>{{texto}}</textarea></label>
+      <label class="cb-area"><span>Efecto</span><textarea rows="2" data-lista="system.preguntas" data-i="{{i}}" data-clave="efecto" {{disabled (not @root.editable)}}>{{efecto}}</textarea></label>
+      <div class="cb-pareja"><label class="cb-campo"><span>Qué hace</span><select data-lista="system.preguntas" data-i="{{i}}" data-clave="accion" {{disabled (not @root.editable)}}>{{selectOptions @root.acciones selected=accion}}</select></label>
+      <label class="cb-campo"><span>Modificador</span><select data-lista="system.preguntas" data-i="{{i}}" data-clave="modo" {{disabled (not @root.editable)}}>{{selectOptions @root.modos selected=modo}}</select></label>
+      <label class="cb-campo"><span>Chequeo</span><select data-lista="system.preguntas" data-i="{{i}}" data-clave="ambito" {{disabled (not @root.editable)}}>{{selectOptions @root.ambitos selected=ambito}}</select></label></div>
+      <label class="cb-check"><input type="checkbox" data-lista="system.preguntas" data-i="{{i}}" data-clave="unaVez" {{checked unaVez}} {{disabled (not @root.editable)}}><span>Una vez por Historia</span></label>
+      <label class="cb-check"><input type="checkbox" data-lista="system.preguntas" data-i="{{i}}" data-clave="epilogo" {{checked epilogo}} {{disabled (not @root.editable)}}><span>Solo durante el Epílogo</span></label>
+    </fieldset>
+    {{/each}}
+  </section>
+  {{/if}}
+</div>

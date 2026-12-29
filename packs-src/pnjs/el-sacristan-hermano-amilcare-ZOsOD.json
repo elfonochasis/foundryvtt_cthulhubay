@@ -1,0 +1,26 @@
+{
+ "_id": "ZOsODZDXNaIW4WBK",
+ "name": "El sacristán: Hermano Amilcare",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-sacristan.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "descripcion": "<p>Está a cargo de las ceremonias y del mantenimiento del orden en el monasterio. Amigo de confianza del Abad, aspira a convertirse en Prior.</p>",
+  "cita": "El Hermano Bernardo es mayor, y con las frecuentes ausencias del Abad, debería ser hora de que ceda su puesto. Nada de esto habría sucedido si hubiera prestado más atención a sus deberes."
+ },
+ "prototypeToken": {
+  "name": "El sacristán: Hermano Amilcare",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-sacristan.svg"
+  }
+ },
+ "_key": "!actors!ZOsODZDXNaIW4WBK",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

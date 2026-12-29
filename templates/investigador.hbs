@@ -1,0 +1,86 @@
+<div class="cb-pagina">
+  <header class="cb-cabecera">
+    <img class="cb-retrato" src="{{actor.img}}" alt="Retrato de {{actor.name}}" data-action="editImage" data-edit="img" data-tooltip="Cambiar el retrato">
+    <div class="cb-identidad">
+      <input class="cb-nombre" type="text" name="name" value="{{source.name}}" placeholder="Nombre del PJ" aria-label="Nombre del PJ" {{disabled (not editable)}}>
+      <label class="cb-linea"><span>Nombre del jugador</span><input type="text" name="system.jugador" value="{{system.jugador}}" {{disabled (not editable)}}></label>
+      <label class="cb-linea"><span>Historia</span><input type="text" name="system.historia" value="{{system.historia}}" {{disabled (not editable)}}></label>
+    </div>
+    {{#if system.creado}}<div class="cb-mesa-mini">{{{cbReloj mesa.reloj}}}<p><b>{{mesa.pr}}</b> PR</p></div>{{/if}}
+  </header>
+
+  {{#unless system.creado}}
+  <section class="cb-preparar">
+    <p>Elige un rol, reparte d8, d6, d6 y d4 entre tus Recursos, quédate con un Objeto y responde a las preguntas.</p>
+    <button type="button" data-action="preparar" {{disabled (not editable)}}>Preparar PJ</button>
+  </section>
+  {{/unless}}
+
+  <section class="cb-marcas">
+    <div class="cb-marca {{#if system.rol.marcado}}gastada{{/if}}">
+      <h3>Rol</h3>
+      <input type="text" name="system.rol.nombre" value="{{system.rol.nombre}}" placeholder="Sin rol" aria-label="Rol" {{disabled (not editable)}}>
+      <button type="button" class="cb-casilla" data-action="marcar" data-que="rol" aria-pressed="{{system.rol.marcado}}" data-tooltip="Se marca una vez por Historia para tener Ventaja en un Chequeo" {{disabled (not editable)}}><span class="cb-oculto">Rol marcado</span></button>
+      {{#if system.rol.descripcion}}<div class="cb-desc">{{{rolDescripcion}}}</div>{{/if}}
+    </div>
+    <div class="cb-marca {{#if system.objeto.marcado}}gastada{{/if}} {{#if system.objeto.perdido}}perdida{{/if}}">
+      <h3>Objeto</h3>
+      <input type="text" name="system.objeto.nombre" value="{{system.objeto.nombre}}" placeholder="Sin Objeto" aria-label="Objeto" {{disabled (not editable)}}>
+      <button type="button" class="cb-casilla" data-action="marcar" data-que="objeto" aria-pressed="{{system.objeto.marcado}}" data-tooltip="Se marca una vez por sesión para tener Ventaja en un Chequeo" {{disabled (not editable)}}><span class="cb-oculto">Objeto marcado</span></button>
+      {{#if elegirObjeto}}<div class="cb-desc cb-elegir">Elige uno: {{#each system.objeto.opciones}}<button type="button" data-action="elegirObjeto" data-i="{{@index}}">{{this}}</button>{{/each}}</div>
+      {{else}}<div class="cb-desc"><button type="button" class="cb-enlace" data-action="perderObjeto" {{disabled (not editable)}}>{{#if system.objeto.perdido}}Perdido o roto. Recuperarlo{{else}}Se pierde o se rompe{{/if}}</button></div>{{/if}}
+    </div>
+  </section>
+
+  <section class="cb-anuncios" aria-label="Recursos">
+    {{#each recursos}}
+    <article class="cb-anuncio cb-t-{{k}} n{{valor}} {{#if bloqueado}}bloqueado{{/if}}">
+      <button type="button" class="cb-tirar" data-action="tirar" data-recurso="{{k}}" aria-label="{{#if valor}}Chequeo de {{nombre}}, d{{valor}}{{else}}{{nombre}}, agotado{{/if}}" data-tooltip="Mayús+clic tira sin preguntar" {{disabled (not ../editable)}}>
+        <span class="cb-ilustracion" aria-hidden="true"></span>
+        <span class="cb-agua" aria-hidden="true"></span>
+        <span class="cb-rotulo">{{nombre}}</span>
+        <span class="cb-lema">{{lema}}</span>
+        <span class="cb-precio">{{#if valor}}<small>d</small>{{valor}}{{else}}0{{/if}}</span>
+      </button>
+      <div class="cb-escala" role="group" aria-label="Tamaño de {{nombre}}">{{#each escala}}<button type="button" class="cb-cara d{{v}} {{#if actual}}actual{{/if}} {{#if perdido}}perdido{{/if}}" data-action="fijar" data-recurso="{{../k}}" data-v="{{v}}" {{disabled (not @root.editando)}} aria-label="{{#if v}}d{{v}}{{else}}0{{/if}}" {{#if actual}}aria-current="true"{{/if}}>{{v}}</button>{{/each}}</div>
+    </article>
+    {{/each}}
+  </section>
+
+  {{#if system.bloqueo}}<p class="cb-aviso">{{#if (eq system.bloqueo "fisico")}}Sin Físico, estás fuera de juego{{else}}Sin Autocontrol, estás demasiado alterado{{/if}}: no puedes recoger Pistas hasta recuperar al menos un Tamaño.</p>{{/if}}
+
+  {{#if efectos.length}}
+  <section class="cb-efectos">
+    <h2>Efectos negativos</h2>
+    <ul>{{#each efectos}}<li data-item-id="{{id}}"><button type="button" class="cb-enlace" data-action="abrirItem"><b>{{name}}</b></button><span>{{system.origen}}</span>{{#if @root.editable}}<button type="button" class="cb-mini" data-action="borrarItem" aria-label="Quitar {{name}}" data-tooltip="Quitar"><i class="fa-solid fa-xmark"></i></button>{{/if}}</li>{{/each}}</ul>
+  </section>
+  {{/if}}
+
+  <section class="cb-preguntas">
+    <h2>Preguntas</h2>
+    {{#each preguntas}}
+    <div class="cb-pregunta-pj {{#if usada}}usada{{/if}}">
+      <b class="cb-num">{{n}}.</b>
+      <div>
+        <p class="cb-q-texto">{{texto}}</p>
+        <textarea data-pregunta="{{i}}" rows="2" placeholder="Tu respuesta" aria-label="Respuesta a la pregunta {{n}}" {{disabled (not @root.editable)}}>{{respuesta}}</textarea>
+        <div class="cb-q-pie"><p>{{efecto}}</p>
+          {{#if @root.editable}}{{#if usada}}<button type="button" class="cb-enlace" data-action="reponerPregunta" data-i="{{i}}">Usada. Reponer</button>{{else if rotulo}}<button type="button" data-action="usarPregunta" data-i="{{i}}">{{rotulo}}</button>{{/if}}{{/if}}
+        </div>
+      </div>
+    </div>
+    {{else}}<p class="cb-vacio">Las preguntas llegan con el rol. Arrastra uno del compendio «Roles» o pulsa Preparar PJ.</p>{{/each}}
+  </section>
+
+  <section class="cb-apuntes">
+    <h2>Notas</h2>
+    <prose-mirror name="system.apuntes" value="{{system.apuntes}}" document-uuid="{{actor.uuid}}" collaborate toggled {{disabled (not editable)}}>{{{apuntesHTML}}}</prose-mirror>
+  </section>
+</div>
+{{#if editable}}
+<footer class="cb-barra">
+  <button type="button" data-action="recuperacion"><i class="fa-solid fa-mug-hot"></i> Escena de recuperación</button>
+  <button type="button" data-action="mesa"><i class="fa-solid fa-folder-open"></i> Hoja de Pistas</button>
+  <button type="button" data-action="editar" aria-pressed="{{editando}}" data-tooltip="Cambiar los dados a mano"><i class="fa-solid fa-pencil"></i><span class="cb-oculto">Cambiar los dados a mano</span></button>
+</footer>
+{{/if}}

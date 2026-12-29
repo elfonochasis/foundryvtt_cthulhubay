@@ -1,0 +1,116 @@
+{
+ "_id": "niFsGZuRxm6TW79F",
+ "name": "Tabla de conmoción",
+ "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+ "description": "",
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "ownership": {
+  "default": 2
+ },
+ "_key": "!tables!niFsGZuRxm6TW79F",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ },
+ "results": [
+  {
+   "_id": "Op4bJb4PGNrHUg5g",
+   "type": "text",
+   "name": "",
+   "description": "Huir de la escena. Elige una opción: el DJ elimina una Pista de entre las que aún no se han descubierto o te metes en problemas inmediatamente (el DJ activa una reacción).",
+   "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "sort": 1000,
+   "flags": {},
+   "_key": "!tables.results!niFsGZuRxm6TW79F.Op4bJb4PGNrHUg5g"
+  },
+  {
+   "_id": "VXldDCpRZQ5tH75Z",
+   "type": "text",
+   "name": "",
+   "description": "En ese momento mantienes el control, pero durante los siguientes días (u horas) te cuesta dormir y, cuando lo haces, tienes sueños extraños. Puedes perder un tamaño de Físico para encontrar una Pista.",
+   "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "sort": 2000,
+   "flags": {},
+   "_key": "!tables.results!niFsGZuRxm6TW79F.VXldDCpRZQ5tH75Z"
+  },
+  {
+   "_id": "IzR8bpNIg3SrDPRc",
+   "type": "text",
+   "name": "",
+   "description": "En ese momento mantienes el control, pero te pones tenso e irritable. Pierdes un tamaño de Voz en lugar de uno de Autocontrol que acabas de perder.",
+   "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "sort": 3000,
+   "flags": {},
+   "_key": "!tables.results!niFsGZuRxm6TW79F.IzR8bpNIg3SrDPRc"
+  },
+  {
+   "_id": "lT7rQXowYmogE8UW",
+   "type": "text",
+   "name": "",
+   "description": "Reaccionas negando el incidente y bloqueando toda la experiencia. Si encontraste una Pista que solo tú conocías, táchala de la lista; de lo contrario, el DJ elimina una Pista aún no descubierta.",
+   "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "sort": 4000,
+   "flags": {},
+   "_key": "!tables.results!niFsGZuRxm6TW79F.lT7rQXowYmogE8UW"
+  },
+  {
+   "_id": "ZUglwYWYtgLciFfy",
+   "type": "text",
+   "name": "",
+   "description": "Te quedas completamente paralizado. Eres incapaz de reaccionar ante el peligro (el DJ puede desencadenar una reacción).",
+   "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "sort": 5000,
+   "flags": {},
+   "_key": "!tables.results!niFsGZuRxm6TW79F.ZUglwYWYtgLciFfy"
+  },
+  {
+   "_id": "VNUFF7rjMn4Eudey",
+   "type": "text",
+   "name": "",
+   "description": "Fobia. Estás aterrorizado y reaccionas como en el n.º 1 o el n.º 5, a elección del DJ. A partir de ahora, el origen del suceso te genera terror: sufres una desventaja en todos los Chequeos relacionados.",
+   "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "sort": 6000,
+   "flags": {},
+   "_key": "!tables.results!niFsGZuRxm6TW79F.VNUFF7rjMn4Eudey"
+  }
+ ]
+}

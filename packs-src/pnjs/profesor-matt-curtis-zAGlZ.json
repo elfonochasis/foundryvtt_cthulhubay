@@ -1,0 +1,26 @@
+{
+ "_id": "zAGlZx2eNDMLQyCS",
+ "name": "Profesor Matt Curtis",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-profesor-matt-curtis.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "descripcion": "<p>El erudito que lidera la expedición científica. De mediana edad, con bigote e impecable. Enviado desde la Universidad Miskatonic para supervisar la operación.</p>",
+  "cita": "No es mi intención interferir en su trabajo, mis eminentes camaradas, pero la universidad fue muy clara sobre nuestras prioridades."
+ },
+ "prototypeToken": {
+  "name": "Profesor Matt Curtis",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-profesor-matt-curtis.svg"
+  }
+ },
+ "_key": "!actors!zAGlZx2eNDMLQyCS",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

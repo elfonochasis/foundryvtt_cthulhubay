@@ -1,0 +1,17 @@
+{
+ "_id": "F4ysFLJDLNNfONII",
+ "name": "Tu perro Bjorn",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-perro-bjorn.svg",
+ "system": {
+  "historia": "La Sauna",
+  "rol": "Knut el guía",
+  "descripcion": ""
+ },
+ "_key": "!items!F4ysFLJDLNNfONII",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

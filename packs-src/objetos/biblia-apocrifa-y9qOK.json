@@ -1,0 +1,17 @@
+{
+ "_id": "y9qOKcVuU9XVEiyk",
+ "name": "Biblia apócrifa",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-biblia-apocrifa.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "rol": "El amanuense",
+  "descripcion": ""
+ },
+ "_key": "!items!y9qOKcVuU9XVEiyk",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

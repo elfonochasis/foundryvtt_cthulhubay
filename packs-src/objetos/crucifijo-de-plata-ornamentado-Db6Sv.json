@@ -1,0 +1,17 @@
+{
+ "_id": "Db6Sv4YlMPVTq07w",
+ "name": "Crucifijo de plata ornamentado",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-crucifijo-de-pla.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "rol": "El exorcista",
+  "descripcion": ""
+ },
+ "_key": "!items!Db6Sv4YlMPVTq07w",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

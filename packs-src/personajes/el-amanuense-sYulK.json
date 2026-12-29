@@ -1,0 +1,62 @@
+{
+ "_id": "sYulK5x5xNDIcCLu",
+ "name": "El amanuense",
+ "type": "investigador",
+ "img": "systems/cthulhubay/assets/iconos/rol-amanuense.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "rol": {
+   "nombre": "El amanuense",
+   "descripcion": "<p>Las escrituras no tienen secretos para ti: has leído miles de textos sagrados y has copiado otros tantos, y sabes muy bien que las cosas evolucionan con el paso de los siglos.</p>",
+   "marcado": false
+  },
+  "objeto": {
+   "nombre": "",
+   "marcado": false,
+   "perdido": false,
+   "opciones": [
+    "Biblia apócrifa",
+    "Hoja del amanuense"
+   ]
+  },
+  "preguntas": [
+   {
+    "texto": "¿Con quién estudiaste entre los monjes del monasterio y por qué tuvisteis una relación tan estrecha?",
+    "efecto": "Una vez por relato, tira con Ventaja cuando busques una Pista hablando con ese monje.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "voz",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   },
+   {
+    "texto": "¿Qué historias escuchaste sobre el ‘Liber Ivonis’ que te preocuparon?",
+    "efecto": "Tira con Desventaja cuando hagas un Chequeo de autocontrol relacionada con el ‘Liber Ivonis’.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "desventaja",
+    "ambito": "autocontrol",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": ""
+   }
+  ]
+ },
+ "prototypeToken": {
+  "name": "El amanuense",
+  "actorLink": true,
+  "disposition": 1,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/rol-amanuense.svg"
+  }
+ },
+ "_key": "!actors!sYulK5x5xNDIcCLu",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

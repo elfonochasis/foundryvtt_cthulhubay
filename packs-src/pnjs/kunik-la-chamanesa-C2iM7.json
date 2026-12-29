@@ -1,0 +1,26 @@
+{
+ "_id": "C2iM7HdtaVlPC0eE",
+ "name": "Kunik, la chamanesa",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-kunik.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "descripcion": "<p>Una autoridad entre los nativos del pueblo. Muy bajita. Sonríe con frecuencia. Va muy abrigada. Es la representante espiritual y, a menudo, política de la comunidad nativa. Habla exclusivamente inuit y a menudo usa un lenguaje críptico.</p>",
+  "cita": "Olvidad de todo lo que creéis entender y saber: las leyes humanas a menudo no significan nada en estas tierras; lo aprendimos por las malas."
+ },
+ "prototypeToken": {
+  "name": "Kunik, la chamanesa",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-kunik.svg"
+  }
+ },
+ "_key": "!actors!C2iM7HdtaVlPC0eE",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

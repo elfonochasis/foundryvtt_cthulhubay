@@ -1,0 +1,936 @@
+{
+ "_id": "T9bNUcOaK81NrDTO",
+ "name": "El Monasterio",
+ "type": "historia",
+ "img": "systems/cthulhubay/assets/manual/historia-monasterio.webp",
+ "system": {
+  "autor": "Jack Gentile",
+  "cita": "En una crónica se hace referencia a un de la Poer como “maldito por Dios” en 1307, mientras que la leyenda del pueblo no tenía más que maldad y miedo frenético que contar sobre el castillo que se levantó sobre los cimientos del antiguo templo y priorato.",
+  "citaFuente": "Las ratas de las paredes - H.P. Lovecraft",
+  "introduccion": "Este cuento te llevará a un monasterio en la Edad Media para investigar una muerte sangrienta.",
+  "advertencias": "Violencia, religión, ratas, blasfemia",
+  "sugerencias": "Silencios perturbadores, grandes habitaciones vacías, ruidos nocturnos, oraciones, chirridos inquietantes, ecos",
+  "porque": "Todos los PJs forman parte de un equipo enviado por la diócesis local para investigar el incidente.",
+  "preguntas": [
+   "¿Quién o qué mató al hermano Ignacio?",
+   "¿Por qué desapareció el libro de la biblioteca y cómo?",
+   "¿Con quién mantenía una relación el hermano Ignacio?"
+  ],
+  "trasfondo": "<p>Un horrible asesinato ha perturbado la tranquilidad del Monasterio de San Devoto. Uno de los monjes murió en circunstancias misteriosas, y la curia te ha enviado a investigar y recuperar un antiguo libro prohibido, el ‘Liber Ivonis’, de la biblioteca del monasterio.</p>",
+  "primeraEscena": "<p>Lee esto a los PJs como el hermano Ernesto, maestro de huéspedes, cuando lleguen al monasterio.</p><p>Monasterio de San Devoto, 2 de diciembre del año de Nuestro Señor 1312.</p><p>‘Acababa de sonar la segunda campana cuando oímos un grito terrible que resonó por los pasillos. Todos corrimos, abandonando nuestras oraciones. Corrimos a buen ritmo, descalzos y con frío, golpeando el suelo como soldados cargando y… no oímos más gritos, pero el hermano Tancredi salió de la celda del hermano Ignacio, tartamudeando y cubierto de sangre y entrañas. Una vez atendido el pobre hombre, entramos, pero salimos rápidamente, vomitando la cena. Las paredes estaban cubiertas con lo poco que quedaba de nuestro hermano, y este no fue el primer suceso extraño. Lamento informaros de otro suceso alarmante ocurrido en los días anteriores: algunos libros de poco valor desaparecieron de la biblioteca, pero entre ellos había uno guardado bajo llave, llamado el ‘Liber Ivonis’, que es precisamente lo que buscáis.</p>",
+  "contexto": "<h3>La vida en un monasterio italiano del siglo XIII</h3><p><em>De Yuma Gentile</em></p><p>La vida de los hermanos dentro de un monasterio estaba dictada por un ciclo rígido de trabajo, oración y estudios religiosos. Este régimen se diseñó en torno a reglas muy precisas que buscaban aislar a los monjes del resto del mundo para crear una conexión con Dios. Para mantener este estilo de vida, los monasterios debían ser lo más autosuficientes posible.</p><p>El día comenzaba entre la 1 y las 3 de la madrugada con un ciclo de oraciones. Los monjes salían de sus dormitorios y se dirigían al coro, donde sus oraciones se convertían en cánticos. Después, regresaban a sus dormitorios para descansar una hora. Este ciclo de descanso y oración se repetía hasta el amanecer, tras el cual comenzaban las actividades laborales, esenciales para el sustento de los monjes. La mayoría se dedicaba a trabajar en el campo, algunos se encargaban de las tareas de cocina y otros llevaban a cabo tareas domésticas para el mantenimiento de los edificios. Algunos monjes herbolarios también participaban en la producción de medicamentos para la farmacia, utilizando diversas hierbas.</p><p>Luego estaban los amanuenses, que se refugiaban en el scriptorium y transcribían a mano textos sagrados y libros antiguos. Algunos eran ‘dibujantes’, especializados en decorar pergaminos con bermellón (un color rojo).</p><p>A la 1 de la tarde, la campana anunciaba la hora de la comida, que solía consistir en pan y verduras, a veces pescado, pero nunca carne, ya que estaba prohibida.</p><p>Después de la comida, los monjes tenían tiempo libre para pasear por el claustro hasta que se reanudaba el trabajo, que continuaba durante toda la tarde hasta la hora de las oraciones vespertinas. Después del trabajo, cenaban frugalmente y recitaban las oraciones de fin de jornada.</p><p>Después de cenar, los monjes se quedaban en sus camas hasta las oraciones de las 10 de la noche, y luego dormían hasta las 2 o 3 de la madrugada, cuando el ciclo empezaba de nuevo.</p>",
+  "notaPistas": "Cada ubicación contiene un máximo de 4 Pistas y los PNJ sólo otorgan 2 Pistas cada uno.",
+  "pnjs": [
+   "Compendium.cthulhubay.pnjs.Actor.7BoG1YYaEUjq1oCv",
+   "Compendium.cthulhubay.pnjs.Actor.rNySv7i7QEf8M0lD",
+   "Compendium.cthulhubay.pnjs.Actor.WTVnLrdlap4TvwX8",
+   "Compendium.cthulhubay.pnjs.Actor.PLgu7lGzgH7rz5SH",
+   "Compendium.cthulhubay.pnjs.Actor.pu7PggjMXVuhCV2y",
+   "Compendium.cthulhubay.pnjs.Actor.t1rsSbvahWBVREsS",
+   "Compendium.cthulhubay.pnjs.Actor.ZOsODZDXNaIW4WBK",
+   "Compendium.cthulhubay.pnjs.Actor.TXGABWpRvv6vWj3W"
+  ],
+  "tablas": {
+   "heridas": [],
+   "conmocion": [
+    {
+     "texto": "Huir de la escena. Elige: el DJ borra una Pista entre las que aún no se han descubierto o te verás envuelto en problemas de inmediato.",
+     "accion": "huir"
+    },
+    {
+     "texto": "Tienes una visión mística. Puedes llevar a cabo un Chequeo de autocontrol para descubrir una Pista.",
+     "accion": "vision"
+    },
+    {
+     "texto": "Mantienes el control en el acto, pero te pones tenso e irritable. Pierdes un Tamaño de Voz.",
+     "accion": "irritable"
+    },
+    {
+     "texto": "Reaccionas negando el incidente y bloqueando toda la experiencia. Si encontraste una Pista que solo tú conocías, táchala de la lista. De lo contrario, el DJ borra una Pista que aún no se ha descubierto.",
+     "accion": "negacion"
+    },
+    {
+     "texto": "Busca refugio en la oración. Puedes perder un Tamaño de Linternas o de Voz para recuperar un Tamaño de Autocontrol.",
+     "accion": "oracion"
+    },
+    {
+     "texto": "Fobia. Quedas paralizado por el miedo y, a partir de entonces, la fuente del suceso te genera terror: obtén Desventaja en todas los Chequeos relacionados.",
+     "accion": "fobia"
+    }
+   ]
+  }
+ },
+ "_key": "!actors!T9bNUcOaK81NrDTO",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ },
+ "items": [
+  {
+   "_id": "Vv8Z3fkiPb1oA7Qn",
+   "name": "Un hechizo",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Qué promete hacer?",
+    "opciones": [
+     "Tras ingerir la sangre del animal en cuestión, uno se transforma en él o en un ser similar.",
+     "Ingerir la poción hace que el sujeto se enamore perdidamente.",
+     "Alejar al Demonio de la Tierra"
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 1000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.Vv8Z3fkiPb1oA7Qn"
+  },
+  {
+   "_id": "bFqyHzARhLmYidS0",
+   "name": "Una carta de amor sin firmar dirigida al Hermano Tancredi",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Qué se trasluce en sus palabras?",
+    "opciones": [
+     "Celos: ‘...me duele saber que compartes momentos íntimos con él y no conmigo, ¿qué te ha hecho?’",
+     "Desesperación: ‘...temo el momento en que venga por mí, no sé qué haré entonces’",
+     "Inquietud: ‘...espero con ansias el momento en que pueda verte. ¿Cuándo llegará?’"
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 2000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.bFqyHzARhLmYidS0"
+  },
+  {
+   "_id": "E0WgrAwMwNfscdrX",
+   "name": "Un pasadizo secreto que lleva a las habitaciones del Abad",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Qué aspecto tiene?",
+    "opciones": [
+     "Sembrado de huesos de formas inusuales y aterradoras.",
+     "Lleno de ratas que no parecen dispuestas a moverse, como si custodiaran el pasadizo. Sus ojos están anormalmente rojos.",
+     "Lleno de escrituras inusuales en un alfabeto desconocido para ti."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 3000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.E0WgrAwMwNfscdrX"
+  },
+  {
+   "_id": "KoMkEbfgkisG2WFj",
+   "name": "Una nota pidiendo a alguien que se reúna en la Biblioteca en la segunda hora",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Cómo es la escritura?",
+    "opciones": [
+     "Temblorosa, como si el autor estuviera extremadamente nervioso.",
+     "Delicada, algunos dirían que femenina.",
+     "Llena de errores gramaticales, como si el autor hubiera aprendido a escribir recientemente o no hablara bien tu idioma."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 4000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.KoMkEbfgkisG2WFj"
+  },
+  {
+   "_id": "1B3RGdtxniDuUE2S",
+   "name": "Una página arrancada de un libro",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿En qué idioma está escrito y qué sugiere?",
+    "opciones": [
+     "Latín. Parece un ritual de invocación o quizás todo lo contrario, dirigido a algo que aguarda al borde del entendimiento humano.",
+     "Coloquial. Habla de un ser (¿quizás un hombre?) que vendrá a liberarnos del yugo del tiempo.",
+     "Un idioma desconocido para ti. No puedes leerlo; sin embargo, te da una persistente impresión de blasfemia."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 5000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.1B3RGdtxniDuUE2S"
+  },
+  {
+   "_id": "ZEOfwGPOp9IgoWlk",
+   "name": "Un sonido que se repite en la noche",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Qué es?",
+    "opciones": [
+     "Pasos arrastrados. Algo que se mueve lenta pero constantemente.",
+     "Un tictac. Continuo e inquietante.",
+     "Como uñas en una pizarra. Tan fuerte que penetra el cerebro y duele los oídos."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 6000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.ZEOfwGPOp9IgoWlk"
+  },
+  {
+   "_id": "PL1CsT0PaBIcEk2x",
+   "name": "Una multitud de ratas",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Qué les pasa?",
+    "opciones": [
+     "Son realmente grandes. Obscenamente hinchadas.",
+     "No tienen pelo. Las venas se les ven bajo la piel y laten como si estuvieran a punto de estallar.",
+     "Sus rostros se parecen a los de los monjes, pero grotescos y desfigurados."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 7000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.PL1CsT0PaBIcEk2x"
+  },
+  {
+   "_id": "8QV2Klb2llKg4JCa",
+   "name": "La luna llena parece diferente",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿En qué sentido?",
+    "opciones": [
+     "Parece que gotea sangre. Lentamente, en anchos riachuelos que adquieren colores más allá del espectro humano.",
+     "Una extraña criatura parece volar a su alrededor, quizás abandonándola o quizás intentando alcanzarla.",
+     "Parece burlarse de ti. La enorme masa se ríe de ti y del destino que te espera."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 8000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.8QV2Klb2llKg4JCa"
+  },
+  {
+   "_id": "0Z5YHFDr8VfTxTGT",
+   "name": "Una reliquia sagrada profanada",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Qué le hicieron?",
+    "opciones": [
+     "Está cubierta de un líquido espeso, pegajoso e iridiscente.",
+     "Está cubierta de excrementos humanos.",
+     "Está cubierta de excrementos de rata."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 9000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.0Z5YHFDr8VfTxTGT"
+  },
+  {
+   "_id": "EkcZzadEy1yMDEbB",
+   "name": "Varias voces cantando en latín",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Cuál de las pocas palabras que puedes entender reconoces?",
+    "opciones": [
+     "Esperando la muerte.",
+     "Te amamos.",
+     "Estamos aquí para ti."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 10000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.EkcZzadEy1yMDEbB"
+  },
+  {
+   "_id": "M0KCLuzFYUI6tkXW",
+   "name": "El cadáver de un viajero",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Cómo murió?",
+    "opciones": [
+     "Numerosas puñaladas que le desfiguraron el cuerpo.",
+     "Pequeñas marcas de mordeduras: el cuerpo está completamente cubierto por ellas.",
+     "Extraños morados, como marcas de succión."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 11000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.M0KCLuzFYUI6tkXW"
+  },
+  {
+   "_id": "ccvWSov8VaPZqtUm",
+   "name": "Túnica manchada de sangre",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Qué encuentras entre sus pliegues?",
+    "opciones": [
+     "Un colgante en forma de estrella de una artesanía inusual.",
+     "Dos apéndices carnosos, similares a dedos humanos, pero con alguna diferencia.",
+     "Una rata muerta."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 12000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.ccvWSov8VaPZqtUm"
+  },
+  {
+   "_id": "srNqSGXwsZ4is8xd",
+   "name": "Unas cuantas velas, dispuestas para formar…",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "",
+    "opciones": [
+     "Una especie de pentagrama blasfemo.",
+     "Una luna creciente.",
+     "Una cruz."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 13000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.srNqSGXwsZ4is8xd"
+  },
+  {
+   "_id": "14wFVXj0oRUbBw4z",
+   "name": "Faltan algunos cuchillos de la cocina",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Dónde los encuentras?",
+    "opciones": [
+     "En las habitaciones de uno de los monjes. ¿Quién?",
+     "En el claustro.",
+     "En tu equipaje."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 14000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.14wFVXj0oRUbBw4z"
+  },
+  {
+   "_id": "iheJa216LBefJDEU",
+   "name": "Huellas frescas en la tierra",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Qué tienen de raro?",
+    "opciones": [
+     "Fueron hechas por un pie o una pata de tres dedos de proporciones inquietantes.",
+     "Fueron hechas por cascos, de dos en dos, como si un caballo o quizás una cabra caminaran erguidos.",
+     "Parecen grandes patas de rata (ya sabes, esas patitas…)."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 15000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.iheJa216LBefJDEU"
+  },
+  {
+   "_id": "nU8edU5g6VOsgZ0D",
+   "name": "Una imagen sagrada que representa a San Devoto, armado con una lanza y una fe pura combatiendo…",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "",
+    "opciones": [
+     "Un demonio con cuernos.",
+     "Una plaga de ratas que lo rodea, con rostros demasiado humanos.",
+     "Un dios blasfemo y retorcido con apéndices obscenos."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 16000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.nU8edU5g6VOsgZ0D"
+  },
+  {
+   "_id": "5oYcpXAmOzU22JKL",
+   "name": "Señales ocultas de una enfermedad",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Qué son?",
+    "opciones": [
+     "Grandes forúnculos que supuran sangre oscura y grumosa.",
+     "Cicatrices profundas, de las que sobresalen crestas espeluznantes.",
+     "Un extraño cabello gris oscuro, desgreñado y apestoso."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 17000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.5oYcpXAmOzU22JKL"
+  },
+  {
+   "_id": "zg7WbLFj2X57KsyT",
+   "name": "Una trampilla con un candado roto",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Adónde conduce? Haz un Chequeo de físico para descender al estrecho pasadizo.",
+    "opciones": [
+     "A una cueva con un oscuro abismo en el centro. Horribles ruidos y el eco de un chapoteo resuenan en el fondo.",
+     "A un pequeño templo anterior a la construcción del monasterio, dedicado a un dios precristiano desconocido.",
+     "A una fosa común. Docenas de cuerpos, reducidos a poco más que restos esqueléticos, se apilan uno encima del otro en posiciones obscenas."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": "fisico"
+   },
+   "sort": 18000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.zg7WbLFj2X57KsyT"
+  },
+  {
+   "_id": "zSf5PFPQ8Kllw13C",
+   "name": "Un cofre con falso fondo",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Qué contiene?",
+    "opciones": [
+     "Una túnica negra con capucha.",
+     "Frascos de un extraño líquido verdoso.",
+     "Dibujos de personas apareándose."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 19000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.zSf5PFPQ8Kllw13C"
+  },
+  {
+   "_id": "PqMc079UyP9LiVY1",
+   "name": "Rumores de que el hermano Ignacio tenía una aventura secreta",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "pregunta": "¿Con quién?",
+    "opciones": [
+     "[Un PNJ elegido por el DJ] que lo engañó para que sintiera lujuria.",
+     "Con un desconocido que se colaba en el monasterio.",
+     "Sigue siendo un misterio, pero muchos han afirmado oír extraños silbidos, parecidos a gemidos, provenientes de su celda durante la luna llena."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 20000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.PqMc079UyP9LiVY1"
+  },
+  {
+   "_id": "7VB5aTc6ReYoX3mD",
+   "name": "Sin razón aparente, con los ojos inyectados en…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "texto": "Sin razón aparente, con los ojos inyectados en sangre y el rostro contorsionado por la ira, o quizás el miedo, el monje te ataca. Haz un Chequeo de físico para evitar su ataque.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 21000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.7VB5aTc6ReYoX3mD"
+  },
+  {
+   "_id": "GCb0mpqGvzIm0zYc",
+   "name": "Los pasillos parecen moverse, retorciéndose, estrechándose y luego…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "texto": "Los pasillos parecen moverse, retorciéndose, estrechándose y luego ensanchándose, retorciendo tu cuerpo y tu mente antes de volver a la normalidad, como si nada hubiera pasado. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 22000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.GCb0mpqGvzIm0zYc"
+  },
+  {
+   "_id": "mvTL7wV8NLt4SZSx",
+   "name": "Al principio, el ruido apenas se oye, pero…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "texto": "Al principio, el ruido apenas se oye, pero pronto se vuelve abrumador: chirridos y zarpas asustadas ciegan tus sentidos. El fuerte olor a orina y a naturaleza te llena la nariz, mientras una horda de ratas te rodea durante unos instantes interminables antes de desaparecer en una grieta. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 23000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.mvTL7wV8NLt4SZSx"
+  },
+  {
+   "_id": "7UiS28rkI5RwPJRm",
+   "name": "De repente, un abismo se abre bajo tus…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "texto": "De repente, un abismo se abre bajo tus pies. Solo tienes un instante para aferrarte instintivamente al borde. Haz un Chequeo de físico para saber si llegas a tiempo.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 24000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.7UiS28rkI5RwPJRm"
+  },
+  {
+   "_id": "8c8pTVZakaioFT0b",
+   "name": "Oyes pasos cada vez más cerca, aunque no…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "texto": "Oyes pasos cada vez más cerca, aunque no sabes exactamente de dónde vienen: la acústica del lugar oculta su origen. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 25000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.8c8pTVZakaioFT0b"
+  },
+  {
+   "_id": "9q472SEjpEjshntx",
+   "name": "Oyes un crujido ominoso y entonces el mueble…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "texto": "Oyes un crujido ominoso y entonces el mueble se inclina rápidamente y empieza a caer sobre ti, derramando su contenido. Haz un Chequeo de físico para evitarlo.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 26000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.9q472SEjpEjshntx"
+  },
+  {
+   "_id": "ATbuBjgMkOqcHGar",
+   "name": "El sonido te envuelve la mente hasta que…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "texto": "El sonido te envuelve la mente hasta que embota todos tus sentidos y, en poco tiempo, ya no sabes dónde estás. Te despiertas en tu celda, solo, y no sabes qué hora es. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 27000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.ATbuBjgMkOqcHGar"
+  },
+  {
+   "_id": "7GJapFbODoc7xwLl",
+   "name": "Te despiertas de repente, con frío, y el…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "texto": "Te despiertas de repente, con frío, y el vapor se condensa visiblemente al respirar. La temperatura parece haber bajado drásticamente varios grados. Haz un Chequeo de físico.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 28000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.7GJapFbODoc7xwLl"
+  },
+  {
+   "_id": "bPGzNkKXeugFO8gr",
+   "name": "Al sostenerlo en tus manos, se desmorona como…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "texto": "Al sostenerlo en tus manos, se desmorona como arcilla seca, y después de unos segundos, no queda nada más que polvo. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 29000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.bPGzNkKXeugFO8gr"
+  },
+  {
+   "_id": "tlDeL53uJAInFORW",
+   "name": "Al pronunciar estas palabras, te das cuenta de…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "texto": "Al pronunciar estas palabras, te das cuenta de que hay algo más allá del velo, algo que se retuerce y gime en el centro del universo, en lugar de Dios. ¿Haces un Chequeo de autocontrol con Desventaja?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": true,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 30000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.tlDeL53uJAInFORW"
+  },
+  {
+   "_id": "zi3qcH4XXo8j2vbk",
+   "name": "La iglesia",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-iglesia.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "descripcion": "<p>Más alta que el resto de la abadía, la iglesia luce opulenta, testimonio de la gran importancia del oficio divino en la vida de los monjes. Está inspirada en las basílicas romanas, con una nave central y dos laterales, iluminadas por una hilera de ventanas a cada lado, que terminan en un ábside semicircular. Alberga las reliquias de San Devoto y otros santos menores, como San Abate y Santa Cristina de Norcia.</p>"
+   },
+   "sort": 31000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.zi3qcH4XXo8j2vbk"
+  },
+  {
+   "_id": "WeGVp6KsMKimgkmr",
+   "name": "El claustro",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-claustro.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "descripcion": "<p>Rodeado de pórticos sostenidos por columnas y pilares, el claustro está en el centro de los demás edificios que componen el monasterio, sirviendo así como su estructura. Los edificios más importantes, como la iglesia, la sala capitular para las reuniones de la comunidad monástica, las celdas y el comedor, se asoman a él.</p>"
+   },
+   "sort": 32000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.WeGVp6KsMKimgkmr"
+  },
+  {
+   "_id": "dLLwHHmOvYAZch3s",
+   "name": "La biblioteca",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-biblioteca.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "descripcion": "<p>Tiene la función esencial de preservar el conocimiento antiguo. Los monjes leen, estudian y transcriben los textos que se recuperan gradualmente. Estas tareas se llevan a cabo en el scriptorium, una amplia sala adyacente a la biblioteca, con altos ventanales para facilitar el trabajo de los amanuenses.</p>"
+   },
+   "sort": 33000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.dLLwHHmOvYAZch3s"
+  },
+  {
+   "_id": "Bnbrjr4balhipRsd",
+   "name": "Celda del Hermano Ignacio",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-celda-del-hermano.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "descripcion": "<p>Todas las celdas son pequeñas habitaciones con vistas al claustro, amuebladas con lo mínimo indispensable: una cama, un arcón y algunas velas. Aquí es donde tuvo lugar la espantosa muerte y donde se guardan las pocas pertenencias de Ignacio.</p>"
+   },
+   "sort": 34000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.Bnbrjr4balhipRsd"
+  },
+  {
+   "_id": "ZP13xe9gbiVmujjC",
+   "name": "El comedor",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-comedor.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "descripcion": "<p>Es la sala común donde los monjes se reúnen para comer. Las mesas están dispuestas en tres lados a lo largo de las paredes, dejando el centro de la sala libre para el personal. Cerca del comedor hay otra zona común equipada con una fuente, el llamado lavatorio, donde uno puede lavarse antes y después de las comidas. Durante las comidas, se leen las Sagradas Escrituras y se aplica la regla del silencio. Los monjes se turnan para servir y trabajar en la cocina en turnos semanales.</p>"
+   },
+   "sort": 35000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.ZP13xe9gbiVmujjC"
+  },
+  {
+   "_id": "1Hfzv4V0N93kQ2k3",
+   "name": "El cementerio",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-cementerio.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "descripcion": "<p>Fuera del complejo principal del Monasterio, a pocos minutos a pie se encuentran los terrenos sagrados donde están enterrados monjes y habitantes locales. También hay una capilla sencilla y un pequeño cobertizo para herramientas.</p>"
+   },
+   "sort": 36000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.1Hfzv4V0N93kQ2k3"
+  },
+  {
+   "_id": "xrG350SGErWfqPuU",
+   "name": "Otras ubicaciones",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-otras-ubicaciones.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "descripcion": "<ul><li>La cocina</li><li>Las habitaciones del abad</li><li>El ala de invitados</li></ul>"
+   },
+   "sort": 37000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.xrG350SGErWfqPuU"
+  },
+  {
+   "_id": "mMmIjIgumC1fQOno",
+   "name": "El médico herbolario",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-herbolario.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "descripcion": "<p>Eres un experto en plantas y medicina que incluso conoce remedios prohibidos de origen no cristiano.</p>",
+    "preguntas": [
+     {
+      "texto": "¿A qué monje PNJ has salvado de una muerte segura en el pasado usando tus habilidades? ¿Qué enfermedad específica padecía?",
+      "efecto": "Una vez por relato, tira con Ventaja al buscar una Pista hablando con ese monje.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "ventaja",
+      "ambito": "voz",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     },
+     {
+      "texto": "En un antiguo libro llamado ‘Thesaurus Chemicus’, aprendiste sobre prácticas curativas ‘prohibidas’. ¿Cuáles son?",
+      "efecto": "Puedes perder un Tamaño de Autocontrol para que uno de los otros PJs recupere un Tamaño de Físico.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "",
+      "ambito": "",
+      "unaVez": false,
+      "epilogo": false,
+      "accion": "sanar"
+     }
+    ],
+    "objetos": [
+     "Cilicio",
+     "Hierbas psicoactivas"
+    ]
+   },
+   "sort": 38000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.mMmIjIgumC1fQOno"
+  },
+  {
+   "_id": "u85AxArUSAGUeqNP",
+   "name": "El exorcista",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-exorcista.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "descripcion": "<p>Tienes un vasto conocimiento del diablo y sus múltiples formas, sus engaños y sus tentaciones. Tus estudios se adentraron en el mundo de lo oculto.</p>",
+    "preguntas": [
+     {
+      "texto": "¿Qué suceso inexplicable has presenciado durante alguno de tus exorcismos?",
+      "efecto": "Recupera un Tamaño de Autocontrol con 2 PR en lugar de 3 relatando, durante una Escena de Recuperación, cómo gestionaste la situación.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "",
+      "ambito": "",
+      "unaVez": false,
+      "epilogo": false,
+      "accion": "recuperar"
+     },
+     {
+      "texto": "En cuanto entras al Monasterio, notas las claras señales de la presencia del ‘Diablo’. ¿Cuáles son estas señales?",
+      "efecto": "Una vez por Historia, puedes llevar a cabo un exorcismo y encontrar una Pista tirando con Ventaja en Autocontrol en lugar de Voz.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "ventaja",
+      "ambito": "autocontrol",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": "pista"
+     }
+    ],
+    "objetos": [
+     "Crucifijo de plata ornamentado",
+     "Libro de salmos"
+    ]
+   },
+   "sort": 39000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.u85AxArUSAGUeqNP"
+  },
+  {
+   "_id": "tBizHpHPVjifds1J",
+   "name": "El inquisidor",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-inquisidor.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "descripcion": "<p>Eres un experto en los comportamientos y subterfugios de los hombres, sus formas de mentir y las maneras de arrancarles la ‘verdad’.</p>",
+    "preguntas": [
+     {
+      "texto": "Uno de los PNJs monjes te teme especialmente, ¿por qué?",
+      "efecto": "Una vez por Historia, puedes ‘extorsionar’ una Pista a ese monje que tira por Físico en lugar de Voz.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "",
+      "ambito": "fisico",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": "pista"
+     },
+     {
+      "texto": "Hace un tiempo interrogaste a un hombre acusado de herejía que habló de extrañas ceremonias que se celebraban en el monasterio. ¿Qué te dijo?",
+      "efecto": "Cuando quieras, durante la Historia, puedes hacer un Chequeo de autocontrol con Desventaja para encontrar una Pista relacionando las palabras de ese hombre con tu investigación.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "desventaja",
+      "ambito": "autocontrol",
+      "unaVez": false,
+      "epilogo": false,
+      "accion": "pista"
+     }
+    ],
+    "objetos": [
+     "Instrumentos de tortura",
+     "Sello de la diócesis"
+    ]
+   },
+   "sort": 40000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.tBizHpHPVjifds1J"
+  },
+  {
+   "_id": "zAfRm3mGB76tLvk8",
+   "name": "El amanuense",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-amanuense.svg",
+   "system": {
+    "historia": "El Monasterio",
+    "descripcion": "<p>Las escrituras no tienen secretos para ti: has leído miles de textos sagrados y has copiado otros tantos, y sabes muy bien que las cosas evolucionan con el paso de los siglos.</p>",
+    "preguntas": [
+     {
+      "texto": "¿Con quién estudiaste entre los monjes del monasterio y por qué tuvisteis una relación tan estrecha?",
+      "efecto": "Una vez por relato, tira con Ventaja cuando busques una Pista hablando con ese monje.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "ventaja",
+      "ambito": "voz",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     },
+     {
+      "texto": "¿Qué historias escuchaste sobre el ‘Liber Ivonis’ que te preocuparon?",
+      "efecto": "Tira con Desventaja cuando hagas un Chequeo de autocontrol relacionada con el ‘Liber Ivonis’.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "desventaja",
+      "ambito": "autocontrol",
+      "unaVez": false,
+      "epilogo": false,
+      "accion": ""
+     }
+    ],
+    "objetos": [
+     "Biblia apócrifa",
+     "Hoja del amanuense"
+    ]
+   },
+   "sort": 41000,
+   "flags": {},
+   "_key": "!actors.items!T9bNUcOaK81NrDTO.zAfRm3mGB76tLvk8"
+  }
+ ]
+}

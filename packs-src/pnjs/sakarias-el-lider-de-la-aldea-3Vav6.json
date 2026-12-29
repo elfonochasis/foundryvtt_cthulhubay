@@ -1,0 +1,26 @@
+{
+ "_id": "3Vav6YRsmlYMFjKc",
+ "name": "Sakarias, el líder de la aldea",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-sakarias.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>Duro y directo, es obvio que no aprecia la presencia de los soldados, pero siempre intentará ayudar en todo lo posible sin exponer a los aldeanos. Explicará que se mudaron aquí hace mucho tiempo para escapar de las incursiones de la guerra.</p>",
+  "cita": "Lamento no poder ayudaros. Aquí vivimos en paz y nos ocupamos de nuestros propios asuntos. No nos importa quién manda allá afuera y con gusto pagaríamos impuestos si alguien viniera hasta aquí a cobrarlos. Quedaos todo el tiempo que queráis, compartiremos lo poco que tenemos."
+ },
+ "prototypeToken": {
+  "name": "Sakarias, el líder de la aldea",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-sakarias.svg"
+  }
+ },
+ "_key": "!actors!3Vav6YRsmlYMFjKc",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

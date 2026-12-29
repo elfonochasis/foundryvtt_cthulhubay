@@ -1,0 +1,62 @@
+{
+ "_id": "Ojp8W21l0SOJhjW8",
+ "name": "El arqueólogo",
+ "type": "investigador",
+ "img": "systems/cthulhubay/assets/iconos/rol-arqueologo.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "rol": {
+   "nombre": "El arqueólogo",
+   "descripcion": "<p>Eres el experto en antigüedades e historia enviado por la Universidad Miskatonic para estudiar el descubrimiento.</p>",
+   "marcado": false
+  },
+  "objeto": {
+   "nombre": "",
+   "marcado": false,
+   "perdido": false,
+   "opciones": [
+    "Un amuleto con forma de estrella encontrado en una expedición anterior al ártico",
+    "Unos pergaminos indescifrables llamados ‘Los Pergaminos de Pnom’"
+   ]
+  },
+  "preguntas": [
+   {
+    "texto": "Ya has estado en Godthab, en una expedición anterior, y tienes un contacto en el lugar. ¿Quién es?",
+    "efecto": "Una vez por Historia, tira con Ventaja al buscar una Pista hablando con esa persona.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "voz",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   },
+   {
+    "texto": "¿Qué desacuerdo tuviste con el profesor Curtis sobre la expedición?",
+    "efecto": "Tira con Desventaja al buscar una Pista hablando con el Profesor Curtis.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "desventaja",
+    "ambito": "voz",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": ""
+   }
+  ]
+ },
+ "prototypeToken": {
+  "name": "El arqueólogo",
+  "actorLink": true,
+  "disposition": 1,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/rol-arqueologo.svg"
+  }
+ },
+ "_key": "!actors!Ojp8W21l0SOJhjW8",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

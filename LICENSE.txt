@@ -1,0 +1,19 @@
+Cthulhu Bay para Foundry VTT
+
+Código del sistema: licencia MIT.
+Copyright (c) 2026 elfonochasis
+
+  Se concede permiso, libre de cargos, a cualquier persona que obtenga una copia de este
+  software y de los archivos de documentación asociados para utilizarlo sin restricción,
+  incluidos los derechos a usar, copiar, modificar, fusionar, publicar, distribuir,
+  sublicenciar y vender copias, siempre que este aviso se incluya en todas las copias o
+  partes sustanciales. EL SOFTWARE SE PROPORCIONA «COMO ESTÁ», SIN GARANTÍA DE NINGÚN TIPO.
+
+La licencia MIT no cubre el juego:
+  Cthulhu Bay, de Jack Gentile. Editor original: Nigredo Press. Edición española: Devir Iberia S.L.
+  https://devir.es/ezines/
+  El texto del manual se usa según su licencia general para productos compatibles, que pide citar
+  al autor original, al editor original y el enlace anterior.
+  Este es un sistema no oficial, hecho por aficionados, y no lo respaldan ni el autor ni los editores.
+
+Imágenes, iconos y tipografías: ver assets/CREDITOS.md

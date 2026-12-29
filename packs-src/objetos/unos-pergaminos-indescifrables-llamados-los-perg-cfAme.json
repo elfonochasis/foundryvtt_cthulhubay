@@ -1,0 +1,17 @@
+{
+ "_id": "cfAmeJz9666hy50n",
+ "name": "Unos pergaminos indescifrables llamados ‘Los Pergaminos de Pnom’",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-pergaminos-indes.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "rol": "El arqueólogo",
+  "descripcion": ""
+ },
+ "_key": "!items!cfAmeJz9666hy50n",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

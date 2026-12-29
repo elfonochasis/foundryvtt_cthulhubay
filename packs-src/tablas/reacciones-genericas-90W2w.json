@@ -1,0 +1,148 @@
+{
+ "_id": "90W2wlAtDKigfKFF",
+ "name": "Reacciones genéricas",
+ "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+ "description": "",
+ "formula": "1d8",
+ "replacement": true,
+ "displayRoll": true,
+ "ownership": {
+  "default": 0
+ },
+ "_key": "!tables!90W2wlAtDKigfKFF",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ },
+ "results": [
+  {
+   "_id": "OXkjl4b7772hlpqW",
+   "type": "text",
+   "name": "",
+   "description": "Algo se rompe (su Objeto, por ejemplo).",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "sort": 1000,
+   "flags": {},
+   "_key": "!tables.results!90W2wlAtDKigfKFF.OXkjl4b7772hlpqW"
+  },
+  {
+   "_id": "Jg6MXAppDRqrbTwJ",
+   "type": "text",
+   "name": "",
+   "description": "El PJ resulta herido.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "sort": 2000,
+   "flags": {},
+   "_key": "!tables.results!90W2wlAtDKigfKFF.Jg6MXAppDRqrbTwJ"
+  },
+  {
+   "_id": "dOqdmoNQQip5kodT",
+   "type": "text",
+   "name": "",
+   "description": "El PJ pierde algo (la cordura, por ejemplo).",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "sort": 3000,
+   "flags": {},
+   "_key": "!tables.results!90W2wlAtDKigfKFF.dOqdmoNQQip5kodT"
+  },
+  {
+   "_id": "NoNeR1oPxwLrUOxc",
+   "type": "text",
+   "name": "",
+   "description": "El PJ tiene que tomar una decisión complicada.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "sort": 4000,
+   "flags": {},
+   "_key": "!tables.results!90W2wlAtDKigfKFF.NoNeR1oPxwLrUOxc"
+  },
+  {
+   "_id": "wAsZszfBlc2MBvrQ",
+   "type": "text",
+   "name": "",
+   "description": "Algo ocurre fuera de cámara.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "sort": 5000,
+   "flags": {},
+   "_key": "!tables.results!90W2wlAtDKigfKFF.wAsZszfBlc2MBvrQ"
+  },
+  {
+   "_id": "Enuw4IyAUkHbyXch",
+   "type": "text",
+   "name": "",
+   "description": "Los PJs pierden acceso a una fuente de Pistas.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "sort": 6000,
+   "flags": {},
+   "_key": "!tables.results!90W2wlAtDKigfKFF.Enuw4IyAUkHbyXch"
+  },
+  {
+   "_id": "cUE07jxALq4yYMql",
+   "type": "text",
+   "name": "",
+   "description": "Alguien más se ve arrastrado a la situación.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "sort": 7000,
+   "flags": {},
+   "_key": "!tables.results!90W2wlAtDKigfKFF.cUE07jxALq4yYMql"
+  },
+  {
+   "_id": "1yr3LEZpz840rF52",
+   "type": "text",
+   "name": "",
+   "description": "El Reloj del Abismo avanza (máximo una vez por Historia).",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "sort": 8000,
+   "flags": {},
+   "_key": "!tables.results!90W2wlAtDKigfKFF.1yr3LEZpz840rF52"
+  }
+ ]
+}

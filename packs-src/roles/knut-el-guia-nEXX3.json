@@ -1,0 +1,44 @@
+{
+ "_id": "nEXX3JFiJhqHAAMg",
+ "name": "Knut el guía",
+ "type": "rol",
+ "img": "systems/cthulhubay/assets/iconos/rol-knut.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>Sueco, protestante. La oveja negra de la familia, solías ser un delincuente y mujeriego antes de que tu padre te obligara a alistarte para intentar enmendarte. Con el tiempo, este camino tuvo sus ventajas.</p>",
+  "preguntas": [
+   {
+    "texto": "¿Por qué no confías completamente en uno de tus compañeros [elige otro PJ]?",
+    "efecto": "Durante el Epílogo, puedes hacer que ese PJ realice uno de sus dos Chequeos con Desventaja.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "",
+    "ambito": "",
+    "unaVez": false,
+    "epilogo": true,
+    "accion": "sabotaje"
+   },
+   {
+    "texto": "¿Qué acto deplorable cometiste durante la guerra que acaba de terminar, cuyo recuerdo aún te atormenta?",
+    "efecto": "Haz un Chequeo de autocontrol con Desventaja cuando te encuentres en una situación similar.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "desventaja",
+    "ambito": "autocontrol",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": ""
+   }
+  ],
+  "objetos": [
+   "Botella de vodka",
+   "Tu perro Bjorn"
+  ]
+ },
+ "_key": "!items!nEXX3JFiJhqHAAMg",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

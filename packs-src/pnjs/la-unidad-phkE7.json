@@ -1,0 +1,26 @@
+{
+ "_id": "phkE74H1SAvVeOdd",
+ "name": "La unidad",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-unidad.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>Cuatro soldados suecos y cuatro soldados rusos. A diferencia de los PJs y PNJs, solo hablan su lengua materna. Generalmente se sentirán inquietos por la situación, pero nunca harán nada por su cuenta.</p>",
+  "cita": ""
+ },
+ "prototypeToken": {
+  "name": "La unidad",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-unidad.svg"
+  }
+ },
+ "_key": "!actors!phkE74H1SAvVeOdd",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

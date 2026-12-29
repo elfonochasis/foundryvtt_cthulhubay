@@ -1,0 +1,26 @@
+{
+ "_id": "nvDtzLgxcE37FbEN",
+ "name": "Vanya, hija del líder de la aldea",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-vanya.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>Joven y hermosa. Muy interesada en los forasteros y, si se encuentra sola, no esconde su deseo de irse de la aldea y cambiar de vida.</p>",
+  "cita": "Todos aquí están contentos con la vida que tienen, pero yo no. Me siento asfixiada. Llevadme con vosotros, lejos de aquí, por favor."
+ },
+ "prototypeToken": {
+  "name": "Vanya, hija del líder de la aldea",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-vanya.svg"
+  }
+ },
+ "_key": "!actors!nvDtzLgxcE37FbEN",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

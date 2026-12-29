@@ -1,0 +1,26 @@
+{
+ "_id": "gc772rKbnK7msIkt",
+ "name": "IA",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-ia.svg",
+ "system": {
+  "historia": "Planeta Desconocido",
+  "descripcion": "<p>El sistema de IA de la Cargo X. Haz un Chequeo de voz para buscar Pistas comunicándote con ella. La IA interactúa con cada PJ de forma diferente, adoptando la voz, el tono y el comportamiento que el usuario desee. Es sensible a su manera y, a veces, se comporta de forma anormal.</p><ul><li>¿Cómo se llama?</li><li>¿Qué te parece?</li></ul><p>Solo puedes encontrar 5 Pistas a través de la IA antes de que falle.</p>",
+  "cita": ""
+ },
+ "prototypeToken": {
+  "name": "IA",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-ia.svg"
+  }
+ },
+ "_key": "!actors!gc772rKbnK7msIkt",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

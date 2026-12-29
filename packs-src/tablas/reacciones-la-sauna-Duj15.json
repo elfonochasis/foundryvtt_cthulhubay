@@ -1,0 +1,196 @@
+{
+ "_id": "Duj15mPHwyohlIoW",
+ "name": "Reacciones: La Sauna",
+ "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+ "description": "",
+ "formula": "1d11",
+ "replacement": true,
+ "displayRoll": true,
+ "ownership": {
+  "default": 0
+ },
+ "_key": "!tables!Duj15mPHwyohlIoW",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ },
+ "results": [
+  {
+   "_id": "5twxCCRYM179SZ2T",
+   "type": "text",
+   "name": "",
+   "description": "[Un PNJ] se vuelve de repente inusualmente agresivo, casi como si se sintiera amenazado, tras lo cual se abalanza sobre ti con clara intención de hacerte daño. Haz un Chequeo de físico para esquivar o defenderte.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "sort": 1000,
+   "flags": {},
+   "_key": "!tables.results!Duj15mPHwyohlIoW.5twxCCRYM179SZ2T"
+  },
+  {
+   "_id": "H2Juwjpe3KIL6IfB",
+   "type": "text",
+   "name": "",
+   "description": "Recibes un golpe en la cabeza con algo duro, dejándote inconsciente. Al despertar, te das cuenta de que estás en [Localización], solo, y de que te han arrebatado algo. Haz un Chequeo de físico y pierdes tu Objeto.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "sort": 2000,
+   "flags": {},
+   "_key": "!tables.results!Duj15mPHwyohlIoW.H2Juwjpe3KIL6IfB"
+  },
+  {
+   "_id": "pR058NuqjL32kmbD",
+   "type": "text",
+   "name": "",
+   "description": "Tienes la sensación clara y constante de que alguien, o algo, te sigue y te observa desde la distancia. Cuando te vuelves bruscamente, no percibes nada más que un movimiento fugaz o un gateo rápido. Cada vez está un poco más cerca… ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "sort": 3000,
+   "flags": {},
+   "_key": "!tables.results!Duj15mPHwyohlIoW.pR058NuqjL32kmbD"
+  },
+  {
+   "_id": "tAQ7MZMO3eiyAtsq",
+   "type": "text",
+   "name": "",
+   "description": "La experiencia te paraliza, tanto mental como físicamente, dejándote inmóvil. Cuando te recuperas, [lo que causó la experiencia] ya no está ahí, pero algo [a elección del DJ] te recordará para siempre que fue real. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "sort": 4000,
+   "flags": {},
+   "_key": "!tables.results!Duj15mPHwyohlIoW.tAQ7MZMO3eiyAtsq"
+  },
+  {
+   "_id": "HnaTwzIa8Lbdd1fg",
+   "type": "text",
+   "name": "",
+   "description": "[Un abismo se abre/el suelo se derrumba] repentinamente bajo tus pies. Tienes solo un momento para intentar agarrarte a algo y evitar caerte. Haz un Chequeo de físico para comprobar si logras agarrarte.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "sort": 5000,
+   "flags": {},
+   "_key": "!tables.results!Duj15mPHwyohlIoW.HnaTwzIa8Lbdd1fg"
+  },
+  {
+   "_id": "NK3Ezp3oCDoS2gIL",
+   "type": "text",
+   "name": "",
+   "description": "Oyes tu nombre susurrado en la oscuridad por una voz familiar pero distorsionada, como si te llamara. Cuando te acercas para investigar, no encuentras a nadie. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "sort": 6000,
+   "flags": {},
+   "_key": "!tables.results!Duj15mPHwyohlIoW.NK3Ezp3oCDoS2gIL"
+  },
+  {
+   "_id": "G4D9PkdIZt48MBn0",
+   "type": "text",
+   "name": "",
+   "description": "El remordimiento por lo que has hecho [en el pasado/recientemente] vuelve a aparecer, inesperado y angustioso. De ahora en adelante, tienes Desventaja en todos los Chequeos de autocontrol.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "sort": 7000,
+   "flags": {},
+   "_key": "!tables.results!Duj15mPHwyohlIoW.G4D9PkdIZt48MBn0"
+  },
+  {
+   "_id": "XM3pOliCfSxGmXWy",
+   "type": "text",
+   "name": "",
+   "description": "Al sostener el objeto en tus manos, comienza a pudrirse a una velocidad anormal, desprendiendo un fuerte olor desagradable. Tras unos segundos, solo queda una pulpa espesa y negruzca que recuerda al lodo de un pantano. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "sort": 8000,
+   "flags": {},
+   "_key": "!tables.results!Duj15mPHwyohlIoW.XM3pOliCfSxGmXWy"
+  },
+  {
+   "_id": "ySaJuSaJXN4VlfQ9",
+   "type": "text",
+   "name": "",
+   "description": "Al pronunciar las antiguas palabras, de repente te sientes como si estuvieras en otro lugar, suspendido en la nada, rodeado de oscuridad. La única luz tenue proviene de puntos distantes que te recuerdan a estrellas en el cielo nocturno. La gélida sensación que te embarga es indescriptible. Tienes la clara sensación de que no estás solo, pero por razones que no puedes explicar preferirías estarlo. ¿Haces un Chequeo de autocontrol con Desventaja?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "sort": 9000,
+   "flags": {},
+   "_key": "!tables.results!Duj15mPHwyohlIoW.ySaJuSaJXN4VlfQ9"
+  },
+  {
+   "_id": "oxmmgQbV4pFBCQBY",
+   "type": "text",
+   "name": "",
+   "description": "En una esquina, ves a [alguien que el PJ conoce] llorando y cubriéndose la cara con las manos, de espaldas. Al acercarte, la figura se gira lentamente: en lugar de ojos, tiene dos agujeros enormes de los que rezuma un líquido negro y espeso que también gotea copiosamente por su boca. De repente, extiende las manos, agarrándote la cabeza, y suelta un grito ahogado de desesperación. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "sort": 10000,
+   "flags": {},
+   "_key": "!tables.results!Duj15mPHwyohlIoW.oxmmgQbV4pFBCQBY"
+  },
+  {
+   "_id": "BVsO9u8TKLR8gdtt",
+   "type": "text",
+   "name": "",
+   "description": "Te despiertas en la oscuridad, dentro de la sauna, temblando y confundido, sin recordar nada de lo que pasó ni de lo que hacías antes ¿Haces un Chequeo de autocontrol y borras una Pista sin descubrir?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "sort": 11000,
+   "flags": {},
+   "_key": "!tables.results!Duj15mPHwyohlIoW.BVsO9u8TKLR8gdtt"
+  }
+ ]
+}

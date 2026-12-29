@@ -1,0 +1,894 @@
+{
+ "_id": "xInUhXqhqNgHwoXU",
+ "name": "La Sauna",
+ "type": "historia",
+ "img": "systems/cthulhubay/assets/manual/historia-sauna.webp",
+ "system": {
+  "autor": "Stefano ‘Pepote Luvazza’ Bordandini",
+  "cita": "Los hombres de más amplio intelecto saben que no existe una verdadera distinción entre lo real y lo irreal; que todas las cosas aparecen tal como son tan sólo en virtud de los frágiles sentidos físicos y mentales mediante los que las percibimos; pero el prosaico materialismo de la mayoría tacha de locuras a los destellos de clarividencia que traspasan el vulgar velo del empirismo chabacano.",
+  "citaFuente": "La Tumba — H.P. Lovecraft",
+  "introduccion": "Este relato te llevará a Karelia a finales del siglo XVI, tras la Pista de una unidad militar desaparecida cerca de una extraña aldea que no aparece en ningún mapa.",
+  "advertencias": "Religión, discriminación religiosa, guerra, violencia, terror gráfico",
+  "sugerencias": "Niebla fría y opresiva, terreno nevado, bosques oscuros, vida militar, barro y humedad, olor a musgo",
+  "porque": "Todos los PJ forman parte de una expedición conjunta ruso-sueca enviada para investigar la desaparición de una unidad y para completar su tarea original.",
+  "preguntas": [
+   "¿Qué pasó con la unidad desaparecida?",
+   "¿Qué secreto ocultan los aldeanos?",
+   "¿Para qué se construyó originalmente la ‘sauna’?"
+  ],
+  "trasfondo": "<p>La guerra entre el Imperio sueco y la Confederación polaco-lituana contra el zarismo ruso terminó en 1595 con el Tratado de Teusina, mediante el cual Rusia recuperó gran parte del territorio perdido en la guerra anterior con la condición de renunciar a todas sus reclamaciones sobre Estonia. Una expedición militar conjunta ruso-sueca, encargada de trazar las nuevas fronteras con Carelia, una tierra que siempre había estado en disputa con Rusia, fue enviada poco después del fin de las hostilidades, pero nunca regresó. Estamos en 1596 y la primavera ya está aquí. Formas parte de una unidad de una docena de personas, compuesta por rusos y suecos, enviada tras la Pista de la expedición perdida para averiguar qué sucedió, pero aún más importante, para completar su misión original.</p>",
+  "primeraEscena": "<p>Abandonaste el asentamiento de Pivkivi hace varios días. Siguiendo las pocas señales dejadas por la expedición anterior y avanzando a pie debido al terreno fangoso, llegas a una zona pantanosa al norte del lago Ladoga. Esperabas encontrar los restos de su campamento, pero en cambio, tras pasar un extraño edificio medio hundido en el terreno pantanoso, te encuentras con una aldea misteriosa que no aparece en tus mapas. Al acercarte, ves a algunos aldeanos llevando a cabo sus tareas cotidianas. El capitán Musko da órdenes de detenerse, acampar y averiguar más sobre la aldea. ¿Qué haces?</p>",
+  "contexto": "<h3>Contexto histórico</h3><p>La guerra ruso-sueca de 1590-1595 estalló como resultado de un intento del regente ruso Boris Godunov (cuñado del zar Fedor I) de ocupar el territorio del Ducado de Estonia a lo largo del Golfo de Finlandia, que, tras la Guerra de Livonia, pertenecía al Imperio sueco. La guerra enfrentó al Imperio sueco y a la Confederación Polaco-Lituana contra el Zarismo ruso. Tras tres años de guerra, en mayo de 1595, Suecia y Rusia firmaron el Tratado de Teusina, que estipulaba que Rusia recuperaría los territorios perdidos como resultado del Tratado de Pljussa (excepto Narva), pero renunciaría a todas sus reivindicaciones sobre Estonia.</p><h3>Situación en el Reino de Suecia</h3><p>El actual gobernante, Sigismond (hijo del anterior rey de Suecia y consorte de la hija del anterior rey de Polonia), intentaba convertir el catolicismo en la religión principal del reino para fortalecer la unión entre Suecia y Polonia mediante la represión contra los creyentes de otras religiones. Sin embargo, se encontró con la oposición de su hermano paterno, su tío Karl, quien heredó el trono en 1604 tras una guerra civil.</p><h3>Diferencias troncales entre el catolicismo, la Iglesia Ortodoxa y el protestantismo</h3><p>Pecado original: según los católicos, todos nacemos con pecado, pero somos liberados de él mediante el bautismo. Para los protestantes, este pecado es indeleble, y según la Iglesia Ortodoxa, todos nacemos puros.</p><p>Confesión: para los católicos, es el sacerdote quien absuelve a los fieles en nombre de Cristo, tras una conversación individual.</p><p>Para los protestantes, la absolución se lleva a cabo durante el servicio religioso mediante la penitencia colectiva. Para los ortodoxos, el sacerdote pide la intercesión divina para que el pecado sea extinguido.</p><p>Tradición y Escrituras: si bien para católicos y ortodoxos ambas tienen valor, para los protestantes no existe la Tradición y se permite la interpretación personal de las Escrituras.</p><p>El celibato: es obligatorio para los miembros del clero católico, mientras que en la Iglesia ortodoxa solo los obispos tienen esta obligación, y los protestantes no.</p><p>Inmaculada Concepción: para ortodoxos y protestantes no existe.</p><p>Santos: para los protestantes, ningún individuo es considerado superior a otro.</p>",
+  "notaPistas": "Los Jugadores no pueden encontrar más de 3 Pistas en la misma ubicación (aldea, bosque, pantanos). Sakarias, el Padre Rafael y Mikail tienen al menos una Pista cada uno.",
+  "pnjs": [
+   "Compendium.cthulhubay.pnjs.Actor.phkE74H1SAvVeOdd",
+   "Compendium.cthulhubay.pnjs.Actor.s6q9dWWZRgWh7KQ7",
+   "Compendium.cthulhubay.pnjs.Actor.qIYgNmEqO5AMtNFt",
+   "Compendium.cthulhubay.pnjs.Actor.RCeIr9TNzZBqrQZi",
+   "Compendium.cthulhubay.pnjs.Actor.KwRB3APIFeGNA2Yp",
+   "Compendium.cthulhubay.pnjs.Actor.Ex7ntPhtlp2R9k9p",
+   "Compendium.cthulhubay.pnjs.Actor.3EE76ZtJdgWWN8Na",
+   "Compendium.cthulhubay.pnjs.Actor.phZMhKL5cCZicQoF",
+   "Compendium.cthulhubay.pnjs.Actor.lHm2lvHUjDwQKugg",
+   "Compendium.cthulhubay.pnjs.Actor.3Vav6YRsmlYMFjKc",
+   "Compendium.cthulhubay.pnjs.Actor.nvDtzLgxcE37FbEN"
+  ],
+  "tablas": {
+   "heridas": [],
+   "conmocion": []
+  }
+ },
+ "_key": "!actors!xInUhXqhqNgHwoXU",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ },
+ "items": [
+  {
+   "_id": "DyqeWZMQk45uTqLv",
+   "name": "Mientras exploras la zona, te das cuenta de que te es imposible saber dónde estás o incluso desandar tus pasos",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Por qué?",
+    "opciones": [
+     "Siempre que crees que vas en la dirección correcta, al cabo de un rato, inexplicablemente, vuelves a avistar la sauna. Cada vez, un cuervo grazna tres veces.",
+     "La brújula parece volverse loca y la aguja gira sin apuntar a nada. La situación no mejora mucho, ni siquiera cuando intentas usar otros métodos para orientarte. Volver al pueblo, en cambio, nunca es particularmente difícil.",
+     "Al alejarte del pueblo, te ves obligado a atravesar un banco de niebla de una forma u otra. Al salir, te encuentras justo donde empezaste."
+    ],
+    "restriccion": "Esta Pista debe leerse en caso de que uno o más PJs intenten alejarse de la aldea o abandonar el pantano.",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 1000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.DyqeWZMQk45uTqLv"
+  },
+  {
+   "_id": "eO0t4ufSgIhWQDGu",
+   "name": "Hay siluetas moviéndose entre la niebla en la distancia",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué te parecen?",
+    "opciones": [
+     "Personas desnudas moviéndose de forma antinatural, usando las cuatro extremidades.",
+     "Figuras humanoides espeluznantes, pero con cabeza de reno.",
+     "Una extraña figura encapuchada, seguida de lo que parecen lobos."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 2000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.eO0t4ufSgIhWQDGu"
+  },
+  {
+   "_id": "SmcmgWc7Auxe1h9L",
+   "name": "Un objeto inusual",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué es?",
+    "opciones": [
+     "Una espada similar a las que llevaban los oficiales de alto rango del ejército sueco.",
+     "Una blasfema cabeza de lobo con un crucifijo clavado en la boca.",
+     "Un objeto personal tuyo [¿qué?], que en teoría debería estar en otro lugar."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 3000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.SmcmgWc7Auxe1h9L"
+  },
+  {
+   "_id": "1RgEMVRrgr6NKpRH",
+   "name": "Algo extraño cuelga de las ramas",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué es?",
+    "opciones": [
+     "Pequeños palitos entrelazados para formar una multitud de toscas figuras humanas.",
+     "Huesos humanos atados con pelo.",
+     "Trozos de piel de oveja con runas grabadas."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 4000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.1RgEMVRrgr6NKpRH"
+  },
+  {
+   "_id": "yDRZoaeDId6n0B9h",
+   "name": "Grabados que parecen muy antiguos",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué ves?",
+    "opciones": [
+     "Figuras humanoides toscamente esbozadas persiguiendo a otras figuras.",
+     "Algunas runas irregulares de aspecto antiguo.",
+     "Un fragmento de una oración en [sueco o ruso, a elección del DJ], pidiendo redención por los pecados."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 5000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.yDRZoaeDId6n0B9h"
+  },
+  {
+   "_id": "2tulPIGAex4nfNUH",
+   "name": "Una pintura que representa a una virgen y un niño. Pero hay algo extraño en ella",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué?",
+    "opciones": [
+     "La expresión de la Virgen, que te mira con una mirada amable y tranquilizadora, contrasta con la representación del niño, que está completamente vendado, incluida la cabeza.",
+     "Detrás de los sujetos se encuentra un paisaje antinatural poblado por figuras extrañas y apenas perceptibles que vuelan por el aire.",
+     "Los ojos de la virgen son dos manchas negras, mientras que el niño tiene el rostro de un anciano dolorido."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 6000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.2tulPIGAex4nfNUH"
+  },
+  {
+   "_id": "pnjvI3WO6InyUndS",
+   "name": "Un pequeño cráter en medio de un claro desprovisto de vegetación",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué hay en el centro del cráter?",
+    "opciones": [
+     "La tierra está removida, como si algo la hubiera excavado recientemente para entrar, o quizás para salir.",
+     "Plantas extrañas que nunca antes habías visto, con flores de un color peculiar y particularmente vivo.",
+     "Un montón de pequeños animales, principalmente pájaros y roedores, muertos pero sin signos aparentes de violencia."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 7000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.pnjvI3WO6InyUndS"
+  },
+  {
+   "_id": "f8YdFjIGtmarKd6b",
+   "name": "Escritos, hechos por una mano temblorosa con una especie de pintura negruzca muy seca",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué ves exactamente?",
+    "opciones": [
+     "Una larga lista de nombres, incluyendo el tuyo y los de tus compañeros.",
+     "Una serie de frases, escritas en caracteres retorcidos e inquietantes que nunca has visto.",
+     "Un mapa de la aldea. Solo que la sauna no está donde debería estar."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 8000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.f8YdFjIGtmarKd6b"
+  },
+  {
+   "_id": "be2SQkmbwyqbZcXn",
+   "name": "El cadáver de [uno de los soldados o uno de los PNJs, a elección del DJ]",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿De qué manera inquietante fue asesinado?",
+    "opciones": [
+     "El cuerpo está desmoronado grotescamente, fracturado en múltiples partes. No muestra signos de haber sido golpeado, sino que parece haber sido aplastado con una fuerza sobrehumana.",
+     "Los ojos han sido arrancados y están llenos de un ícor negro y maloliente, que recuerda al lodo de un pantano. El mismo líquido también gotea de la boca y parece haberlo asfixiado.",
+     "El rostro ha sido arrancado de un mordisco, presumiblemente con dientes humanos. Una de las mordeduras alcanzó una arteria del cuello, lo que provocó que se desangrara."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 9000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.be2SQkmbwyqbZcXn"
+  },
+  {
+   "_id": "LFJqHnC2CqKtgbsE",
+   "name": "Un oscuro pasadizo que había estado oculto",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿A dónde conduce?",
+    "opciones": [
+     "A una pequeña sala subterránea utilizada como lugar de culto, probablemente dedicada a dioses blasfemos precristianos.",
+     "A un callejón sin salida. Hay dos cadenas sucias y oxidadas sujetas a la pared.",
+     "Dentro de un túmulo funerario, que parece no haber sido usado nunca."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 10000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.LFJqHnC2CqKtgbsE"
+  },
+  {
+   "_id": "THSiyj4IEiJTrHdH",
+   "name": "Habla enmudecida cuyo origen no logras localizar",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué te llama la atención de lo que estás escuchando?",
+    "opciones": [
+     "Es un canto en un idioma desconocido, aunque llamarlo ‘idioma’ es exagerado, ya que no sabes cómo una persona podría producir tales sonidos.",
+     "Es una especie de Padrenuestro en latín, pero en lugar de hablar de Dios, se menciona un nombre tan ininteligible como impronunciable.",
+     "Le pide al Señor que lo redima del pecado. Al escuchar con más atención, te das cuenta de que la voz es casi con toda seguridad la de [un PNJ elegido por el DJ]."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 11000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.THSiyj4IEiJTrHdH"
+  },
+  {
+   "_id": "Z6rypyJfamIvNMwV",
+   "name": "Alguien que conoces que no debería/podría estar aquí. Es una imagen fugaz",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Quién es?",
+    "opciones": [
+     "Un familiar fallecido hace mucho tiempo. Parecía triste.",
+     "Un miembro de la unidad desaparecida, a quien conocías en el pasado [¿cómo se llamaba?]. Parecía sereno.",
+     "Alguien con quien tienes una cuenta pendiente [¿quién es?]. Parecía enfadado."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 12000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.Z6rypyJfamIvNMwV"
+  },
+  {
+   "_id": "i8rt3ulem7bK7hbn",
+   "name": "Algo parece estar sucediendo repetidamente de la misma manera desde que llegaste al pueblo, como un déjà vu",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué es?",
+    "opciones": [
+     "Un gato negro con una rata en la boca pasa junto a ti, deteniéndose un momento para observarte antes de desaparecer por la esquina de una casa.",
+     "Dos compañeros soldados se pelean a golpes después de que uno haga una broma de mal gusto sobre la madre del otro. El altercado es tan acalorado que otros soldados tienen que intervenir.",
+     "Dentro de una casa, al anochecer, Eukko le canta una canción de cuna a Emma, pero cuando un cuervo posado en un árbol cercano grazna tres veces, la niña empieza a llorar."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 13000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.i8rt3ulem7bK7hbn"
+  },
+  {
+   "_id": "26r8xPyGJSJPHpCC",
+   "name": "Una carta dirigida al capitán de la expedición anterior, instándolo a explorar y cartografiar una zona de Karelia, aproximadamente donde se encuentra ahora mismo",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Quién la envió y qué dice?",
+    "opciones": [
+     "El decano de la Universidad de Uppsala. ‘…Capitán Svensson, le ruego que preste especial atención a las señales de las que hablamos en nuestra conversación privada y que me informe a su regreso.’",
+     "El obispo de Estocolmo. ‘…Capitán Svensson, como hombre de fe, le ruego que vele por las almas de sus soldados. Dios sabe lo que le espera en ese lugar oscuro si se pierde.’",
+     "Un miembro importante de la familia real. ‘…Capitán Svensson, le insto a no traicionar la confianza que el rey depositó en usted y su expedición, y a recuperar lo que le mencioné en una carta anterior.’"
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 14000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.26r8xPyGJSJPHpCC"
+  },
+  {
+   "_id": "Sfk2J7baI07q3ZVl",
+   "name": "Un ruido a lo lejos, en la noche",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué es?",
+    "opciones": [
+     "Una letanía en un idioma desconocido, cantada por una cacofonía de voces diferentes.",
+     "El inquietante chirrido de grandes bloques de piedra al chocar entre sí.",
+     "El sonido del mar tempestuoso."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 15000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.Sfk2J7baI07q3ZVl"
+  },
+  {
+   "_id": "A5khXhEpyRNwSis0",
+   "name": "Huesos humanos desenterrados, que probablemente pertenecen a un solo individuo",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué tienen de peculiar?",
+    "opciones": [
+     "Los huesos presentan marcas de mordeduras humanas.",
+     "Un clavo fue clavado en la frente del cráneo.",
+     "Hay runas antiguas grabadas en los huesos."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 16000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.A5khXhEpyRNwSis0"
+  },
+  {
+   "_id": "KegSpmHO1vS56KV2",
+   "name": "Algo ha cambiado en algunos de tus compañeros desde que llegaste",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué?",
+    "opciones": [
+     "Están relajados y de buen humor, pero también menos interesados en sus deberes.",
+     "Están aún más ansiosos y desconfiados, hasta el punto de la paranoia.",
+     "Se han vuelto apáticos y desinteresados en lo que sucede a su alrededor."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 17000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.KegSpmHO1vS56KV2"
+  },
+  {
+   "_id": "HBxinpANjt2CAiFs",
+   "name": "Alguien que se comporta de forma anormal",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Cómo exactamente?",
+    "opciones": [
+     "Parece que son inmunes al viento helado que a su vez te hace temblar, a pesar de tu uniforme de invierno.",
+     "Se rascan constantemente. Donde quiera que se rascan, aparecen manchas negras en su ropa.",
+     "De vez en cuando, sonríen y miran fijamente a la nada o parecen escuchar algo que solo ellos pueden oír."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 18000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.HBxinpANjt2CAiFs"
+  },
+  {
+   "_id": "gKdZMpothkTRKyQQ",
+   "name": "Un lugar que provoca náuseas y mareos",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Por qué?",
+    "opciones": [
+     "A la luz de tu linterna, el lugar parece tener más ángulos y paredes de los que debería, visto desde fuera.",
+     "El calor y la humedad aquí son anormales, pero lo realmente abrumador es el nauseabundo olor a sudor.",
+     "El lugar tiene una acústica extraña, e incluso los sonidos más pequeños parecen multiplicarse y generar ecos, distorsionarse en el proceso y convertirse en otros sonidos menos reconocibles."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 19000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.gKdZMpothkTRKyQQ"
+  },
+  {
+   "_id": "R6kAa5MF3TFdm1DC",
+   "name": "Huellas en el suelo fangoso",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "La Sauna",
+    "pregunta": "¿Qué los dejó?",
+    "opciones": [
+     "Un cuerpo adulto que fue arrastrado presumiblemente por los pies.",
+     "Pies descalzos, pero el derecho y el izquierdo son de tallas completamente diferentes.",
+     "Botas usadas por unidades militares."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 20000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.R6kAa5MF3TFdm1DC"
+  },
+  {
+   "_id": "8L571BbjqG98Ntt7",
+   "name": "Un PNJ se vuelve de repente inusualmente agresivo…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Sauna",
+    "texto": "[Un PNJ] se vuelve de repente inusualmente agresivo, casi como si se sintiera amenazado, tras lo cual se abalanza sobre ti con clara intención de hacerte daño. Haz un Chequeo de físico para esquivar o defenderte.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 21000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.8L571BbjqG98Ntt7"
+  },
+  {
+   "_id": "knTJHzLcBBSkw2QQ",
+   "name": "Recibes un golpe en la cabeza con algo…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Sauna",
+    "texto": "Recibes un golpe en la cabeza con algo duro, dejándote inconsciente. Al despertar, te das cuenta de que estás en [Localización], solo, y de que te han arrebatado algo. Haz un Chequeo de físico y pierdes tu Objeto.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": true,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 22000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.knTJHzLcBBSkw2QQ"
+  },
+  {
+   "_id": "QY4YhCGMqU9Jjzrn",
+   "name": "Tienes la sensación clara y constante de que…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Sauna",
+    "texto": "Tienes la sensación clara y constante de que alguien, o algo, te sigue y te observa desde la distancia. Cuando te vuelves bruscamente, no percibes nada más que un movimiento fugaz o un gateo rápido. Cada vez está un poco más cerca… ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 23000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.QY4YhCGMqU9Jjzrn"
+  },
+  {
+   "_id": "EKQNiGyOZtOdIZIW",
+   "name": "La experiencia te paraliza, tanto mental como físicamente…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Sauna",
+    "texto": "La experiencia te paraliza, tanto mental como físicamente, dejándote inmóvil. Cuando te recuperas, [lo que causó la experiencia] ya no está ahí, pero algo [a elección del DJ] te recordará para siempre que fue real. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 24000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.EKQNiGyOZtOdIZIW"
+  },
+  {
+   "_id": "93GHN84iaIUj1HIz",
+   "name": "Un abismo se abre/el suelo se derrumba repentinamente…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Sauna",
+    "texto": "[Un abismo se abre/el suelo se derrumba] repentinamente bajo tus pies. Tienes solo un momento para intentar agarrarte a algo y evitar caerte. Haz un Chequeo de físico para comprobar si logras agarrarte.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 25000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.93GHN84iaIUj1HIz"
+  },
+  {
+   "_id": "eDmssIO3A7J49hyE",
+   "name": "Oyes tu nombre susurrado en la oscuridad por…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Sauna",
+    "texto": "Oyes tu nombre susurrado en la oscuridad por una voz familiar pero distorsionada, como si te llamara. Cuando te acercas para investigar, no encuentras a nadie. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 26000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.eDmssIO3A7J49hyE"
+  },
+  {
+   "_id": "9xK56Z63CEzqCohM",
+   "name": "El remordimiento por lo que has hecho en…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Sauna",
+    "texto": "El remordimiento por lo que has hecho [en el pasado/recientemente] vuelve a aparecer, inesperado y angustioso. De ahora en adelante, tienes Desventaja en todos los Chequeos de autocontrol.",
+    "chequeo": "",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": "autocontrol"
+   },
+   "sort": 27000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.9xK56Z63CEzqCohM"
+  },
+  {
+   "_id": "tTQ1paX2I0EajH3u",
+   "name": "Al sostener el objeto en tus manos, comienza…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Sauna",
+    "texto": "Al sostener el objeto en tus manos, comienza a pudrirse a una velocidad anormal, desprendiendo un fuerte olor desagradable. Tras unos segundos, solo queda una pulpa espesa y negruzca que recuerda al lodo de un pantano. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 28000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.tTQ1paX2I0EajH3u"
+  },
+  {
+   "_id": "Y4OycKFIxQU98pDj",
+   "name": "Al pronunciar las antiguas palabras, de repente te…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Sauna",
+    "texto": "Al pronunciar las antiguas palabras, de repente te sientes como si estuvieras en otro lugar, suspendido en la nada, rodeado de oscuridad. La única luz tenue proviene de puntos distantes que te recuerdan a estrellas en el cielo nocturno. La gélida sensación que te embarga es indescriptible. Tienes la clara sensación de que no estás solo, pero por razones que no puedes explicar preferirías estarlo. ¿Haces un Chequeo de autocontrol con Desventaja?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": true,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 29000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.Y4OycKFIxQU98pDj"
+  },
+  {
+   "_id": "sAhp66fQDdQ3y3sJ",
+   "name": "En una esquina, ves a alguien que el…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Sauna",
+    "texto": "En una esquina, ves a [alguien que el PJ conoce] llorando y cubriéndose la cara con las manos, de espaldas. Al acercarte, la figura se gira lentamente: en lugar de ojos, tiene dos agujeros enormes de los que rezuma un líquido negro y espeso que también gotea copiosamente por su boca. De repente, extiende las manos, agarrándote la cabeza, y suelta un grito ahogado de desesperación. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 30000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.sAhp66fQDdQ3y3sJ"
+  },
+  {
+   "_id": "utZ6WasYqjf3yHAF",
+   "name": "Te despiertas en la oscuridad, dentro de la…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "La Sauna",
+    "texto": "Te despiertas en la oscuridad, dentro de la sauna, temblando y confundido, sin recordar nada de lo que pasó ni de lo que hacías antes ¿Haces un Chequeo de autocontrol y borras una Pista sin descubrir?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": true,
+    "efecto": ""
+   },
+   "sort": 31000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.utZ6WasYqjf3yHAF"
+  },
+  {
+   "_id": "f5GsBn3fsBJycNBK",
+   "name": "El pueblo",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-pueblo.svg",
+   "system": {
+    "historia": "La Sauna",
+    "descripcion": "<p>Un típico pueblo rural de Carelia, con unos setenta habitantes. Las casas son sencillas chozas de madera con techos de paja y barro, humildes, pero bien cuidadas. Hay algunos animales de granja y algunas zonas de cultivo, lo justo para el sustento del pueblo. Algunos aldeanos lo llaman Myt, otros Mytte, pero su pronunciación es muy peculiar.</p><ul><li>La iglesia: el único edificio de piedra del pueblo. Muy sencillo y austero tanto por dentro como por fuera. Las pocas cruces presentes no tienen un estilo específico y no está claro si el lugar está destinado a la fe católica, protestante u ortodoxa.</li></ul>"
+   },
+   "sort": 32000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.f5GsBn3fsBJycNBK"
+  },
+  {
+   "_id": "g8tkSVSLlPQAyvvC",
+   "name": "El bosque cerca del pueblo",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-bosque-cerca-del-p.svg",
+   "system": {
+    "historia": "La Sauna",
+    "descripcion": "<p>Una zona de alisos negros, álamos y sauces. Es fácil encontrarse con la fauna local, desde animales más pequeños hasta lobos, renos y osos, que no son agresivos y siempre tienden a mantenerse alejados de los aldeanos o PNJ.</p><ul><li>Cabaña de Mikail: una pequeña y destartalada cabaña donde vive Mikail. Dentro, está llena de todo tipo de objetos traídos del pueblo, todos más o menos rotos o difíciles de usar.</li><li>Los restos de un campamento: en la parte más alta y resguardada del bosque se encuentran los restos de un pequeño campamento. Unas cuantas tiendas de campaña y las cenizas de una fogata. Por lo que parece, el campamento tiene pocos días.</li></ul>"
+   },
+   "sort": 33000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.g8tkSVSLlPQAyvvC"
+  },
+  {
+   "_id": "O2PPTpN2dC0ef9fK",
+   "name": "Los pantanos que rodean el pueblo",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-pantanos-que-rodea.svg",
+   "system": {
+    "historia": "La Sauna",
+    "descripcion": "<p>Moverse por estas zonas implica caminar penosamente por el barro hasta que el agua te llega a las rodillas. La niebla es constante y es imposible ver con claridad a lo lejos.</p><ul><li>Los túmulos funerarios: en una de las pocas zonas de tierra firme se encuentran varios túmulos funerarios, cada uno rodeado por un anillo bajo de piedras irregulares.</li></ul>"
+   },
+   "sort": 34000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.O2PPTpN2dC0ef9fK"
+  },
+  {
+   "_id": "uojVMvrZ65dpGPA0",
+   "name": "La sauna",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-sauna.svg",
+   "system": {
+    "historia": "La Sauna",
+    "descripcion": "<p>Una construcción baja, cuadrada, parcialmente sumergida, que parece hecha de un solo bloque de piedra. Una única entrada rectangular sin puerta conduce al interior oscuro y completamente vacío. Los aldeanos dicen que el edificio ya estaba aquí antes de su llegada y que dejaron de usarlo como sauna cuando empezó a hundirse en el pantano.</p>"
+   },
+   "sort": 35000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.uojVMvrZ65dpGPA0"
+  },
+  {
+   "_id": "wvuX5aPISlKW7Ybx",
+   "name": "Erik el cartógrafo",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-cartografo.svg",
+   "system": {
+    "historia": "La Sauna",
+    "descripcion": "<p>Sueco, protestante. Primogénito de una familia adinerada, estudiaste en Uppsala, lo que te hace sentir superior a los demás, aunque intentas disimularlo. Te apasionan la historia y las tradiciones, además de coleccionar insectos.</p>",
+    "preguntas": [
+     {
+      "texto": "De camino al pueblo, presenciaste algo inexplicable. ¿Qué?",
+      "efecto": "Tira en la Tabla de Impactos; al llegar al pueblo, te encuentras en ese estado.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "",
+      "ambito": "",
+      "unaVez": false,
+      "epilogo": false,
+      "accion": "conmocion"
+     },
+     {
+      "texto": "En tu época universitaria, un profesor te dejó un antiguo texto rúnico para traducir, grabado en un vellón, y luego desapareció. ¿Qué inquietantes referencias a estas zonas olvidadas contiene?",
+      "efecto": "Una vez por Historia, puedes hacer un Chequeo de voz con Ventaja para encontrar una Pista en el vellón.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "ventaja",
+      "ambito": "voz",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": "pista"
+     }
+    ],
+    "objetos": [
+     "Brújula",
+     "Catalejo"
+    ]
+   },
+   "sort": 36000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.wvuX5aPISlKW7Ybx"
+  },
+  {
+   "_id": "bsUejXAWt9Q7OuzG",
+   "name": "Knut el guía",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-knut.svg",
+   "system": {
+    "historia": "La Sauna",
+    "descripcion": "<p>Sueco, protestante. La oveja negra de la familia, solías ser un delincuente y mujeriego antes de que tu padre te obligara a alistarte para intentar enmendarte. Con el tiempo, este camino tuvo sus ventajas.</p>",
+    "preguntas": [
+     {
+      "texto": "¿Por qué no confías completamente en uno de tus compañeros [elige otro PJ]?",
+      "efecto": "Durante el Epílogo, puedes hacer que ese PJ realice uno de sus dos Chequeos con Desventaja.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "",
+      "ambito": "",
+      "unaVez": false,
+      "epilogo": true,
+      "accion": "sabotaje"
+     },
+     {
+      "texto": "¿Qué acto deplorable cometiste durante la guerra que acaba de terminar, cuyo recuerdo aún te atormenta?",
+      "efecto": "Haz un Chequeo de autocontrol con Desventaja cuando te encuentres en una situación similar.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "desventaja",
+      "ambito": "autocontrol",
+      "unaVez": false,
+      "epilogo": false,
+      "accion": ""
+     }
+    ],
+    "objetos": [
+     "Botella de vodka",
+     "Tu perro Bjorn"
+    ]
+   },
+   "sort": 37000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.bsUejXAWt9Q7OuzG"
+  },
+  {
+   "_id": "XIQjHYesgGAix2Jo",
+   "name": "Semenski el veterano",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-veterano.svg",
+   "system": {
+    "historia": "La Sauna",
+    "descripcion": "<p>Ruso, ortodoxo. Jefe de la delegación rusa, eres un ferviente creyente y muy supersticioso. Has viajado mucho y has visto de todo, incluso habiendo pasado un tiempo en Suecia como prisionero de guerra.</p>",
+    "preguntas": [
+     {
+      "texto": "Cuando aún eras recluta, durante tu primera experiencia en el campo de batalla, fuiste el único de tu unidad que sobrevivió. ¿Qué sucedió exactamente y por qué te hace sentir culpable?",
+      "efecto": "Una vez por Historia, haz un Chequeo de autocontrol con Desventaja si no logras ayudar a uno de tus compañeros.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "desventaja",
+      "ambito": "autocontrol",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     },
+     {
+      "texto": "Perdiste a tu única hija cuando era adolescente. ¿Cómo sucedió?",
+      "efecto": "Una de las aldeanas es prácticamente idéntica a ella. Puedes hacer un Chequeo de autocontrol para encontrar una Pista al interactuar con ella.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "",
+      "ambito": "autocontrol",
+      "unaVez": false,
+      "epilogo": false,
+      "accion": "pista"
+     }
+    ],
+    "objetos": [
+     "Tu fiel fusil",
+     "Una biblia ortodoxa"
+    ]
+   },
+   "sort": 38000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.XIQjHYesgGAix2Jo"
+  },
+  {
+   "_id": "JhZqE7R1ee6aSKe0",
+   "name": "Alexei el novato",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-novato.svg",
+   "system": {
+    "historia": "La Sauna",
+    "descripcion": "<p>Ruso, ortodoxo. Hijo de un militar de carrera, nunca te gustó la guerra. Te criaste en una granja de caballos, amas a los animales y tienes una relación especial con ellos.</p>",
+    "preguntas": [
+     {
+      "texto": "¿Qué te fascina de [elige otro PJ]?",
+      "efecto": "Una vez por Historia, haz un Chequeo de investigación con Ventaja cuando estéis juntos.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "ventaja",
+      "ambito": "investigacion",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     },
+     {
+      "texto": "Últimamente has tenido una pesadilla recurrente que te perturba el sueño. En ella, te encuentras atrapado en una aldea envuelta en niebla y sin poder escapar. ¿De qué maneras te recuerda la aldea que tienes delante a la de tu pesadilla?",
+      "efecto": "Puedes perder un Tamaño de físico por falta de sueño para encontrar una Pista en tus sueños.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "",
+      "ambito": "fisico",
+      "unaVez": false,
+      "epilogo": false,
+      "accion": "perder"
+     }
+    ],
+    "objetos": [
+     "Crucifijo de madera",
+     "Látigo"
+    ]
+   },
+   "sort": 39000,
+   "flags": {},
+   "_key": "!actors.items!xInUhXqhqNgHwoXU.JhZqE7R1ee6aSKe0"
+  }
+ ]
+}

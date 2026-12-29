@@ -1,0 +1,33 @@
+<article class="cb-tarjeta cb-t-{{recurso}} {{#unless suelta}}{{#if exito}}exito{{else}}fracaso{{/if}}{{/unless}}">
+  <header>
+    <h3 class="cb-rotulo">{{recursoNombre}}</h3>
+    <p>{{#if suelta}}{{nombre}}{{else}}{{#if epilogo}}Epílogo{{else if investiga}}Busca una Pista{{else}}Chequeo{{/if}}{{/if}}</p>
+  </header>
+  {{#unless suelta}}
+  <div class="cb-tirada">
+    <div class="cb-dados">{{#each dados}}<span class="cb-d d{{../dado}} {{#if fuera}}fuera{{/if}}">{{n}}</span>{{else}}<span class="cb-d d0">0</span>{{/each}}</div>
+    <strong class="cb-veredicto">{{#if exito}}Éxito{{else}}Fracaso{{/if}}</strong>
+  </div>
+  {{#if motivo}}<p class="cb-motivo">{{motivo}}</p>{{/if}}
+  {{#if razones.length}}<ul class="cb-razones">{{#each razones}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+  {{#unless epilogo}}{{#unless exito}}<p class="cb-coste">{{#if queda}}{{recursoNombre}} queda en <b>d{{queda}}</b>{{else}}{{recursoNombre}} queda a <b>0</b>{{/if}}. El fondo común gana 1 PR.</p>{{/unless}}{{/unless}}
+  {{/unless}}
+  {{#if tabla}}
+    {{#if resultado}}
+      <div class="cb-resultado"><b>{{resultado.n}}</b><p>{{resultado.texto}}</p></div>
+    {{else}}
+      <details class="cb-tabla" open>
+        <summary>{{tabla.nombre}}</summary>
+        <button type="button" class="principal" data-cb="tirarTabla">Tirar en la tabla</button>
+        <p class="cb-o">o elige un resultado</p>
+        <ol>{{#each tabla.filas}}<li><button type="button" data-cb="elegirResultado" data-n="{{n}}"><b>{{n}}</b><span>{{texto}}</span></button></li>{{/each}}</ol>
+      </details>
+    {{/if}}
+  {{/if}}
+  {{#each hechos}}<p class="cb-hecho">{{this}}</p>{{/each}}
+  {{> "systems/cthulhubay/templates/botones.hbs" botones=botones alternativas=true}}
+  {{#unless suelta}}{{#unless epilogo}}<div class="cb-botones" data-vacio>
+    {{#if investiga}}<button type="button" data-cb="darPista">Entregar una Pista</button>{{/if}}
+    {{#unless exito}}<button type="button" data-cb="reaccion">Activar Reacción</button>{{/unless}}
+  </div>{{/unless}}{{/unless}}
+</article>

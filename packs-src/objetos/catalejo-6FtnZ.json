@@ -1,0 +1,17 @@
+{
+ "_id": "6FtnZRZ8JnPXNrcO",
+ "name": "Catalejo",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-catalejo.svg",
+ "system": {
+  "historia": "La Sauna",
+  "rol": "Erik el cartógrafo",
+  "descripcion": ""
+ },
+ "_key": "!items!6FtnZRZ8JnPXNrcO",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

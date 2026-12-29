@@ -1,0 +1,12 @@
+<label class="cb-campo"><span>Nombre del PJ</span><input type="text" name="nombre" value="{{nombre}}" autocomplete="off" autofocus></label>
+{{#if roles.length}}<label class="cb-campo"><span>Rol</span><select name="rol">{{#each roles}}<option value="{{i}}" {{#if sel}}selected{{/if}}>{{nombre}} ({{historia}})</option>{{/each}}</select></label>{{/if}}
+<fieldset class="cb-mods"><legend>Reparte d8, d6, d6 y d4</legend>
+  <div class="cb-recs">{{#each recursos}}<label><span>{{nombre}}</span><select name="d-{{k}}" data-dado><option value="8" {{#if (eq valor 8)}}selected{{/if}}>d8</option><option value="6" {{#if (eq valor 6)}}selected{{/if}}>d6</option><option value="4" {{#if (eq valor 4)}}selected{{/if}}>d4</option></select></label>{{/each}}</div>
+</fieldset>
+{{#each roles}}
+<section data-rol="{{i}}" class="cb-rol" hidden>
+  <div class="cb-rol-cab"><img src="{{img}}" alt="" width="56" height="56">{{{descripcion}}}</div>
+  <fieldset class="cb-mods"><legend>Elige uno de estos Objetos</legend>{{#each objetos}}<label class="cb-check"><input type="radio" name="objeto-{{../i}}" value="{{o}}" {{#if sel}}checked{{/if}}><span>{{o}}</span></label>{{/each}}</fieldset>
+  {{#each preguntas}}<label class="cb-campo cb-q"><span>{{texto}}</span><textarea rows="2">{{respuesta}}</textarea><small>{{efecto}}</small></label>{{/each}}
+</section>
+{{/each}}

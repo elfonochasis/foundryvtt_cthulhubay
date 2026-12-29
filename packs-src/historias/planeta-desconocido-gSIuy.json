@@ -1,0 +1,865 @@
+{
+ "_id": "gSIuyqGTcc7748mQ",
+ "name": "Planeta Desconocido",
+ "type": "historia",
+ "img": "systems/cthulhubay/assets/manual/historia-planeta.webp",
+ "system": {
+  "autor": "Jack Gentile",
+  "cita": "Lo que es, sólo Dios lo sabe. En términos de materia, supongo que la cosa que Ammi describió puede ser llamada un gas, pero aquel gas obedecía a unas leyes que no son de nuestro cosmos. No era fruto de los planetas y soles que brillan en los telescopios y en las placas fotográficas de nuestros observatorios. No era ningún soplo de los cielos cuyos movimientos y dimensiones miden nuestros astrónomos o consideran demasiado vastos para ser medidos. No era más que un color surgido del espacio..., un pavoroso mensajero de unos reinos del infinito situados más allá de la Naturaleza que nosotros conocemos.",
+  "citaFuente": "El color que cayó del cielo - H.P. Lovecraft",
+  "introduccion": "Este relato te teletransportará al espacio profundo, a un planeta desconocido donde encontrarás indicios de una antigua civilización (¿alienígena?).",
+  "advertencias": "Soledad, asfixia, horror cósmico, inteligencia artificial, extraterrestres, drogas",
+  "sugerencias": "La inmensidad del espacio, el silencio, el frío cósmico, la lisa piedra negra, las montañas al fondo, las vastas llanuras polvorientas, los cráteres",
+  "porque": "Todos los PJs son miembros de la tripulación del Cargo X, una nave que viaja a través del espacio profundo hacia [insertar destino].",
+  "preguntas": [
+   "¿Quién construyó la ‘Ciudad’?",
+   "¿Qué les pasó a sus creadores?",
+   "¿Cómo puedes abandonar el planeta o pedir ayuda?"
+  ],
+  "trasfondo": "<p>Te has visto obligado a llevar a cabo un aterrizaje de emergencia en un planeta inexplorado cuando tu nave, la Cargo X, falló tras una turbulencia bastante anormal. Los sistemas de comunicación fallaron y ahora te ves obligado a explorar un planeta extraño para encontrar la manera de volver a casa, o al menos enviar una señal de socorro.</p>",
+  "primeraEscena": "<p>Un desierto de rocas y polvo se extiende ante tus ojos, y a lo lejos se pueden ver montañas de alturas inimaginables. La gravedad no es muy diferente a la que estás acostumbrado, pero el aire no es respirable. Estas son cosas a las que estás acostumbrado, pero lo que te desconcierta es la serie de edificios, si se les puede llamar así, visibles a aproximadamente 1 km de donde aterrizaste. ¿Qué haces?</p>",
+  "contexto": "",
+  "notaPistas": "La IA, salvo condiciones especiales, no puede proporcionar más de 5 Pistas.",
+  "pnjs": [
+   "Compendium.cthulhubay.pnjs.Actor.gc772rKbnK7msIkt"
+  ],
+  "tablas": {
+   "heridas": [],
+   "conmocion": []
+  }
+ },
+ "_key": "!actors!gSIuyqGTcc7748mQ",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ },
+ "items": [
+  {
+   "_id": "hSL5FELAT1ex63bt",
+   "name": "Una nave espacial semienterrada en el suelo",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Qué aspecto tiene?",
+    "opciones": [
+     "Su metal está horriblemente fusionado con partes orgánicas. Con solo mirarla se te sube la bilis a la garganta.",
+     "Parece una nave de la Confederación, aunque el modelo específico difiere en algunos detalles.",
+     "Es una nave de origen desconocido y, tras un examen espectrográfico, el metal utilizado para su construcción te resulta totalmente desconocido. Está caliente y su color es indefinible."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 1000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.hSL5FELAT1ex63bt"
+  },
+  {
+   "_id": "rxw2CUVgSNJsNQVr",
+   "name": "Un gran arco que da a las montañas, al que se puede acceder mediante un corto tramo de escaleras",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Qué sonidos tenues salen de su interior?",
+    "opciones": [
+     "Un gorgoteo espantoso intercalado con palabras que no entiendes.",
+     "Fuertes sonidos de explosiones y horribles gritos de terror.",
+     "El sonido de las olas rompiendo en un acantilado."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 2000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.rxw2CUVgSNJsNQVr"
+  },
+  {
+   "_id": "lV2HM9J2lb0ggC7j",
+   "name": "Un abismo muy profundo",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Qué hay dentro?",
+    "opciones": [
+     "Momias antropomórficas que ciertamente no son humanas. Sus proporciones son tan aberrantes que es imposible imaginar cómo debieron ser en vida.",
+     "Cientos de huesos en un estado de descomposición tan avanzado que es difícil determinar si son humanos, aunque es probable.",
+     "Una masa semilíquida de colores iridiscentes indefinibles, en cuyo interior hierven algunos cadáveres antropomórficos."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 3000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.lV2HM9J2lb0ggC7j"
+  },
+  {
+   "_id": "HqwKIqZD4pHPak6K",
+   "name": "Pieza de un antiguo motor de fusión",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Qué parece haberlo dejado fuera de servicio?",
+    "opciones": [
+     "Es difícil saber cuánto tiempo lleva aquí, pero el tiempo ha sido implacable; parece imposible de reparar.",
+     "No presenta daños externos evidentes; el problema parece ser de origen electromagnético.",
+     "Claramente ha sido corroído por algún tipo de ácido."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 4000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.HqwKIqZD4pHPak6K"
+  },
+  {
+   "_id": "d79TEQIQgXHgE0XX",
+   "name": "Símbolos que podrían formar un alfabeto",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Cómo son?",
+    "opciones": [
+     "Similares a complejas fórmulas matemáticas que ninguno de vosotros jamás podría descifrar.",
+     "Parece una especie de Piedra Rosetta, con el mismo texto repetido en tres idiomas desconocidos para vosotros.",
+     "Reconocéis un alfabeto de la Confederación, tan antiguo que no se ha usado durante milenios."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 5000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.d79TEQIQgXHgE0XX"
+  },
+  {
+   "_id": "qmzR14VDlHWyaShT",
+   "name": "Una imagen destella en el cielo",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿A qué os recuerda?",
+    "opciones": [
+     "Nubes espesas y bullentes que se acumulan, se separan y se transforman en formas que ni siquiera el pintor más loco podría evocar.",
+     "Una enorme masa de metal de tamaño desconocido, con ángulos imposibles, llena el horizonte antes de desaparecer tras las montañas.",
+     "Una estela de colores indefinibles, que se aleja y apunta hacia un espacio más oscuro que el espacio oscuro."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 6000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.qmzR14VDlHWyaShT"
+  },
+  {
+   "_id": "93W6Xc3idhq3opS7",
+   "name": "Una tumba, o al menos lo que crees que es una tumba",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Qué contiene?",
+    "opciones": [
+     "Miles de huesos antropomórficos, posiblemente humanos, cubiertos de un extraño polvo gris pegajoso.",
+     "Cientos de criaturas con cuerpo de camarón, una cabeza que es solo un conjunto de tentáculos y un par de alas carnosas parecidas a las de un murciélago.",
+     "Un puñado de seres de unos 2,4 metros de altura que parecen grandes barriles ovalados con apéndices similares a estrellas de mar en ambos extremos. El superior tiene cinco ojos y cinco bocas, mientras que el inferior presenta cinco “extremidades”. Parecen estar inactivos en lugar de muertos."
+    ],
+    "restriccion": "Esta Pista solo se puede encontrar en las montañas.",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 7000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.93W6Xc3idhq3opS7"
+  },
+  {
+   "_id": "7DoIQJ4UPifnJ3kx",
+   "name": "Organismos unicelulares primitivos",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Qué tienen de peculiar?",
+    "opciones": [
+     "Tienden a agruparse para formar un organismo ameboide multicelular.",
+     "Emiten señales que suenan como una especie de lenguaje improbable.",
+     "Generan una increíble cantidad de energía."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 8000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.7DoIQJ4UPifnJ3kx"
+  },
+  {
+   "_id": "MgqIjZQQnN8FxUnt",
+   "name": "Panel con símbolos extraños",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Cuál crees que era su función?",
+    "opciones": [
+     "Comunicación.",
+     "Supervisión.",
+     "Destrucción."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 9000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.MgqIjZQQnN8FxUnt"
+  },
+  {
+   "_id": "quY9ELEoeip4HNCb",
+   "name": "Un estrecho pozo que no parece tener fondo",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Qué sonidos provienen de sus profundidades?",
+    "opciones": [
+     "Un pulso rítmico. Suena más como una respiración que como un ruido artificial.",
+     "Ninguno; se tiene la clara impresión de que el pozo se extiende infinitamente, mucho más allá del centro del planeta.",
+     "Sientes como si algo se agitara en sus profundidades, luchando por ascender."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 10000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.quY9ELEoeip4HNCb"
+  },
+  {
+   "_id": "A316De1G49H6IyNL",
+   "name": "Grandes formas ovaladas",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿De qué parecen estar hechas?",
+    "opciones": [
+     "La típica piedra negra omnipresente.",
+     "Son orgánicas, cubiertas por una membrana translúcida y elástica. Pulsan obscenamente a intervalos regulares.",
+     "Una sustancia similar al metal pero más elástica, que emite calor."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 11000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.A316De1G49H6IyNL"
+  },
+  {
+   "_id": "8EoouZx5KHfFGM5r",
+   "name": "Señales de radio que se desvanecen poco después de interceptarlas",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿De dónde provienen?",
+    "opciones": [
+     "Del espacio profundo.",
+     "De las montañas.",
+     "De algo en órbita, no muy lejos."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 12000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.8EoouZx5KHfFGM5r"
+  },
+  {
+   "_id": "QuYA47pNDaMVHIaa",
+   "name": "Un monolito negro",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Qué sensación te deja al observarlo?",
+    "opciones": [
+     "Parece incluso más antiguo que la ciudad, y parece que espera que algo regrese tarde o temprano.",
+     "Te transporta a épocas olvidadas en las que sectas extrañas llevan a cabo sacrificios horribles.",
+     "Te hace sentir insignificante. Sientes como si tu esencia fuera aniquilada ante la inmensidad del universo y los seres inhumanos que lo habitan."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 13000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.QuYA47pNDaMVHIaa"
+  },
+  {
+   "_id": "lih9aOai3P0zimkK",
+   "name": "Una antigua cápsula de estasis",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Qué hay dentro?",
+    "opciones": [
+     "Nada más que polvo gris pegajoso.",
+     "Un cuerpo humano, desnudo y aparentemente asexuado.",
+     "Una tarjeta de identificación perteneciente a un tal Capitán Zavarov, nacido en 1932, mucho antes de que los viajes interestelares fueran posibles."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 14000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.lih9aOai3P0zimkK"
+  },
+  {
+   "_id": "cXv17ueBVgN1N9av",
+   "name": "Un cráter, muy diferente de otros, encontrado en la superficie del planeta",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Qué tiene de extraño?",
+    "opciones": [
+     "Estás convencido de que fue causado por una explosión muy potente y no por el impacto de un meteorito.",
+     "En su interior hay esferas de un material similar al metal, pero mucho más elástico. Este “metal” aún está caliente y tiene un color indefinible.",
+     "Una especie de polvo grisáceo que permanece firmemente anclado al fondo a pesar de los fuertes vientos. Tiende a adherirse y consumir de forma inquietante todo lo que toca."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 15000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.cXv17ueBVgN1N9av"
+  },
+  {
+   "_id": "S6ILb6PvcPU0Czft",
+   "name": "Luces parpadeando",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Cómo son?",
+    "opciones": [
+     "El destello no sigue un patrón; quizás provenga de algún mineral o planta extraña que viva en el planeta.",
+     "El espectro de colores de las luces es tan extraño que no se puede describir y parece cambiar constantemente, como invitándote a seguirlo.",
+     "El destello sigue un patrón específico: 1-2-3, 1-2-3, y así sucesivamente."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 16000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.S6ILb6PvcPU0Czft"
+  },
+  {
+   "_id": "kJcADI7nIGK93kvb",
+   "name": "Un pequeño cristal (un prisma con una base octogonal)",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Qué extraño fenómeno desencadena?",
+    "opciones": [
+     "Genera un espectro de colores indefinibles.",
+     "Atrae polvo del aire, que tiende a acumularse en pequeñas y misteriosas formas.",
+     "Genera una extraña vibración en el aire que hace que parezca que se pueden oír colores."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 17000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.kJcADI7nIGK93kvb"
+  },
+  {
+   "_id": "8ToOJxKRzLAaoJ3y",
+   "name": "Es una especie de repetidor",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Cuál es su función?",
+    "opciones": [
+     "Genera extraños campos electromagnéticos que parecen distorsionar el espacio-tiempo.",
+     "Transmite un código que podría considerarse una llamada.",
+     "Interfiere con todos los equipos electrónicos cercanos."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 18000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.8ToOJxKRzLAaoJ3y"
+  },
+  {
+   "_id": "pzP1dgRKoTRuY8Y0",
+   "name": "Un traje espacial similar al tuyo, pero…",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "",
+    "opciones": [
+     "Su diseño recuerda a los primeros viajes alrededor de la Vieja Tierra.",
+     "Es definitivamente más avanzado que el tuyo.",
+     "Sus proporciones son completamente erróneas."
+    ],
+    "restriccion": "",
+    "desde": 0,
+    "chequeo": ""
+   },
+   "sort": 19000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.pzP1dgRKoTRuY8Y0"
+  },
+  {
+   "_id": "TruEpQnuZRulWdoD",
+   "name": "La silueta de un ser antropomórfico, quizás humano",
+   "type": "pista",
+   "img": "systems/cthulhubay/assets/iconos/pista.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "pregunta": "¿Qué aspecto tiene?",
+    "opciones": [
+     "Es completamente humano, y como está completamente desnudo, ves que no tiene órganos sexuales. Se comunica únicamente mediante gestos.",
+     "Lleva un traje espacial anticuado y habla un idioma que suena a eslavo, pero que no reconoces. Está confundido y desorientado.",
+     "Su apariencia es inequívocamente humana, pero algo no encaja… Quizás sean esas llagas que parecen branquias, o quizás las vértebras que sobresalen de su piel pálida."
+    ],
+    "restriccion": "Esto solo se puede encontrar a partir de la décima Pista.",
+    "desde": 10,
+    "chequeo": ""
+   },
+   "sort": 20000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.TruEpQnuZRulWdoD"
+  },
+  {
+   "_id": "VIScXNqblV5n4y2U",
+   "name": "La pared a tu lado se derrumba y…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "texto": "La pared a tu lado se derrumba y podría enterrarte. Haz un Chequeo de físico para evitarlo.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 21000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.VIScXNqblV5n4y2U"
+  },
+  {
+   "_id": "1D2Uqo88b9GGGNCR",
+   "name": "Tu traje espacial está dañado. Haz un Chequeo…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "texto": "Tu traje espacial está dañado. Haz un Chequeo de autocontrol obligatorio si quieres repararlo.",
+    "chequeo": "autocontrol",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 22000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.1D2Uqo88b9GGGNCR"
+  },
+  {
+   "_id": "zIO54sxEV37IP5U6",
+   "name": "Estabas seguro de que tus niveles de oxígeno…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "texto": "Estabas seguro de que tus niveles de oxígeno eran altos, pero ahora te das cuenta de que estás peligrosamente cerca de quedarte sin oxígeno. Haz un Chequeo de autocontrol obligatorio para encontrar una solución.",
+    "chequeo": "autocontrol",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 23000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.zIO54sxEV37IP5U6"
+  },
+  {
+   "_id": "ikipchlrG1gHPvru",
+   "name": "Se levanta un viento fuerte de repente. Haz…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "texto": "Se levanta un viento fuerte de repente. Haz un Chequeo de físico para evitar separarte de los demás.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 24000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.ikipchlrG1gHPvru"
+  },
+  {
+   "_id": "0sKwRrDCFtByU9OP",
+   "name": "Los pasos se acercan cada vez más, aunque…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "texto": "Los pasos se acercan cada vez más, aunque no puedes distinguir con exactitud de dónde vienen; la acústica del lugar oculta su origen. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 25000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.0sKwRrDCFtByU9OP"
+  },
+  {
+   "_id": "34KxPTsoEVi3v8Gy",
+   "name": "Crees ver algo moviéndose a lo lejos, cerca…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "texto": "Crees ver algo moviéndose a lo lejos, cerca de las montañas. Podría ser solo un espejismo o un fenómeno atmosférico. ¿Te preocupa? Si es así, ¿haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 26000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.34KxPTsoEVi3v8Gy"
+  },
+  {
+   "_id": "McvsyNZVZXIfLvr8",
+   "name": "El sonido se expande hasta entrelazarse con tu…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "texto": "El sonido se expande hasta entrelazarse con tu esencia más profunda y aniquilar tu ser. ¿Haces un Chequeo de autocontrol?",
+    "chequeo": "autocontrol",
+    "voluntario": true,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 27000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.McvsyNZVZXIfLvr8"
+  },
+  {
+   "_id": "zLjx7exemhBdam4Y",
+   "name": "Hay un temblor muy breve pero fuerte en…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "texto": "Hay un temblor muy breve pero fuerte en la tierra, y el suelo bajo tus pies se hunde de repente. Haz un Chequeo de físico para evitar caer en el abismo.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 28000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.zLjx7exemhBdam4Y"
+  },
+  {
+   "_id": "fkT1RSfdTlbW3avj",
+   "name": "Sucumbes a una fiebre extraña que te daña…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "texto": "Sucumbes a una fiebre extraña que te daña físicamente, pero sobre todo psicológicamente. Haz un Chequeo de autocontrol obligatorio.",
+    "chequeo": "autocontrol",
+    "voluntario": false,
+    "desventaja": false,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 29000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.fkT1RSfdTlbW3avj"
+  },
+  {
+   "_id": "znOZIJk8E0y9KTYJ",
+   "name": "Algo reacciona inesperadamente, tomándote completamente por sorpresa. Haz…",
+   "type": "reaccion",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "texto": "Algo reacciona inesperadamente, tomándote completamente por sorpresa. Haz un Chequeo de físico con Desventaja.",
+    "chequeo": "fisico",
+    "voluntario": false,
+    "desventaja": true,
+    "pierdeObjeto": false,
+    "borraPista": false,
+    "efecto": ""
+   },
+   "sort": 30000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.znOZIJk8E0y9KTYJ"
+  },
+  {
+   "_id": "VuttfAzY9P8OAGc8",
+   "name": "El Cargo X",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-cargo-x.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "descripcion": "<p>La nave de los PJ, aunque dañada, aún puede proporcionar ayuda, ya sea a través de la IA o de su equipo. Dentro de la nave hay las siguientes localizaciones: Sala de máquinas, Cabina de mando, Bodega de carga y Camarotes de la tripulación. El Cargo X también está equipado con un Rover: pequeño y lento vehículo que permite desplazarse por la superficie del planeta y transportar objetos de tamaño mediano.</p>"
+   },
+   "sort": 31000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.VuttfAzY9P8OAGc8"
+  },
+  {
+   "_id": "DyPPuXwlClwh3FjQ",
+   "name": "Las montañas",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-montanas.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "descripcion": "<p>Una imponente cordillera de casi 10 000 metros de altura, a unos 100 km de la nave.</p>"
+   },
+   "sort": 32000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.DyPPuXwlClwh3FjQ"
+  },
+  {
+   "_id": "5koHRNXExa87rcnB",
+   "name": "El complejo exterior",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-complejo-exterior.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "descripcion": "<p>Edificios de proporciones insondables, hechos de piedra negra, lisa y casi reflectante. Se extiende a muchos kilómetros sin lógica aparente. Muchos de los lugares que los PJs pueden encontrar aquí son Pistas reales de lo que pudo haber sucedido.</p>"
+   },
+   "sort": 33000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.5koHRNXExa87rcnB"
+  },
+  {
+   "_id": "1QXcgYU3smVnLYtf",
+   "name": "El complejo subterráneo",
+   "type": "localizacion",
+   "img": "systems/cthulhubay/assets/iconos/loc-complejo-subterran.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "descripcion": "<p>Kilómetros de túneles se extienden bajo la superficie del planeta. Aquí también, el único material utilizado es la omnipresente piedra negra, lisa y reflectante.</p>"
+   },
+   "sort": 34000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.1QXcgYU3smVnLYtf"
+  },
+  {
+   "_id": "hN7TnvujEIt8cwdK",
+   "name": "El piloto",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-piloto.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "descripcion": "<p>Sabes conducir cualquier tipo de vehículo, tanto en el espacio como en tierra.</p>",
+    "preguntas": [
+     {
+      "texto": "¿Cómo funciona el sistema de dirección de la nave?",
+      "efecto": "Durante el Epílogo, puedes llevar a cabo un Chequeo de autocontrol con Ventaja para escapar.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "ventaja",
+      "ambito": "autocontrol",
+      "unaVez": false,
+      "epilogo": true,
+      "accion": ""
+     },
+     {
+      "texto": "Durante el aterrizaje de emergencia, creíste ver algo moviéndose en la superficie del planeta: di qué era, pero sé deliberadamente vago.",
+      "efecto": "Luego, puedes llevar a cabo un Chequeo de autocontrol con Desventaja para encontrar una Pista.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "desventaja",
+      "ambito": "autocontrol",
+      "unaVez": false,
+      "epilogo": false,
+      "accion": "pista"
+     }
+    ],
+    "objetos": [
+     "Traje de alta tecnología",
+     "Recuerdo de casa (¿qué es?)"
+    ]
+   },
+   "sort": 35000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.hN7TnvujEIt8cwdK"
+  },
+  {
+   "_id": "qUi4XleB4awx7GJs",
+   "name": "El técnico",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-tecnico.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "descripcion": "<p>Estás a cargo del sistema de comunicaciones y del mantenimiento de la nave.</p>",
+    "preguntas": [
+     {
+      "texto": "¿Qué fallo ha estado experimentando la IA últimamente?",
+      "efecto": "Si la IA no funciona, puedes hacer un Chequeo de físico para repararla temporalmente y aun así obtener una Pista, tirando con Ventaja.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "ventaja",
+      "ambito": "fisico",
+      "unaVez": false,
+      "epilogo": false,
+      "accion": "pista"
+     },
+     {
+      "texto": "No confías en uno de los otros PJs. ¿Por qué? ¿Quién?",
+      "efecto": "Durante el Epílogo, puedes hacer que ese PJ haga uno de sus dos Chequeos con Desventaja.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "",
+      "ambito": "",
+      "unaVez": false,
+      "epilogo": true,
+      "accion": "sabotaje"
+     }
+    ],
+    "objetos": [
+     "Alijo secreto de [objeto]",
+     "Kit tecnológico"
+    ]
+   },
+   "sort": 36000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.qUi4XleB4awx7GJs"
+  },
+  {
+   "_id": "vbMDYtwflnBx4BNM",
+   "name": "La cara de la compañía",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-compania.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "descripcion": "<p>Eres una especie de cruce entre un guardaespaldas altamente entrenado y un inspector, asignado por la Compañía para supervisar el viaje del Cargo X.</p>",
+    "preguntas": [
+     {
+      "texto": "¿Sobre qué tripulantes te advirtió la Compañía y por qué?",
+      "efecto": "Durante el Epílogo, puedes hacer que ese tripulante tire uno de sus dos Chequeos con Desventaja.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "",
+      "ambito": "",
+      "unaVez": false,
+      "epilogo": true,
+      "accion": "sabotaje"
+     },
+     {
+      "texto": "¿Por qué crees que la Compañía tuvo algo que ver con todo esto?",
+      "efecto": "Una vez por Historia, puedes hacer un Chequeo de autocontrol para encontrar una Pista.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "",
+      "ambito": "autocontrol",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": "pista"
+     }
+    ],
+    "objetos": [
+     "Pistola de pulsos",
+     "Anfetaminas (droga)"
+    ]
+   },
+   "sort": 37000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.vbMDYtwflnBx4BNM"
+  },
+  {
+   "_id": "YAFkezjQUIfEfJ2x",
+   "name": "El científico",
+   "type": "rol",
+   "img": "systems/cthulhubay/assets/iconos/rol-cientifico.svg",
+   "system": {
+    "historia": "Planeta Desconocido",
+    "descripcion": "<p>Llevas a cabo muchas tareas a bordo, como supervisar la salud de la tripulación, examinar cualquier anomalía que surja durante el viaje y cuidar la carga.</p>",
+    "preguntas": [
+     {
+      "texto": "¿Qué lleva el Cargo X?",
+      "efecto": "Una vez por Historia, puedes tirar con Ventaja al buscar una Pista dentro de la nave.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "ventaja",
+      "ambito": "investigacion",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     },
+     {
+      "texto": "Esta es la segunda vez que se encuentran rastros de los restos de una supuesta civilización alienígena. ¿Qué sabes de la primera vez que te da mucho miedo?",
+      "efecto": "Una vez por Historia, cuando estés dentro de la ‘Ciudad’, haz un Chequeo de autocontrol con Desventaja.",
+      "respuesta": "",
+      "usada": false,
+      "modo": "desventaja",
+      "ambito": "autocontrol",
+      "unaVez": true,
+      "epilogo": false,
+      "accion": ""
+     }
+    ],
+    "objetos": [
+     "Escáner portátil",
+     "Botiquín"
+    ]
+   },
+   "sort": 38000,
+   "flags": {},
+   "_key": "!actors.items!gSIuyqGTcc7748mQ.YAFkezjQUIfEfJ2x"
+  }
+ ]
+}

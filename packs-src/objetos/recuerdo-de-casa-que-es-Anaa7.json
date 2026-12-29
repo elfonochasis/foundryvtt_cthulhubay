@@ -1,0 +1,17 @@
+{
+ "_id": "Anaa73aoUGBLAbEd",
+ "name": "Recuerdo de casa (¿qué es?)",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-recuerdo-de-casa.svg",
+ "system": {
+  "historia": "Planeta Desconocido",
+  "rol": "El piloto",
+  "descripcion": ""
+ },
+ "_key": "!items!Anaa73aoUGBLAbEd",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

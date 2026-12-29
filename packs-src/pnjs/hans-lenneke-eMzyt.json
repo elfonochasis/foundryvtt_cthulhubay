@@ -1,0 +1,26 @@
+{
+ "_id": "eMzytkMNwa9BaqpH",
+ "name": "Hans Lenneke",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-hans-lenneke.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "descripcion": "<p>Capitán del Aventura. Cincuenta y tantos. Barba. Uniforme impecable. Es un experto en las condiciones del mar en esta zona.</p>",
+  "cita": "No sé si lo que dicen es cierto, caballeros, pero sé con certeza que las condiciones climáticas están empeorando y también sé con certeza que no deberían hacerlo."
+ },
+ "prototypeToken": {
+  "name": "Hans Lenneke",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-hans-lenneke.svg"
+  }
+ },
+ "_key": "!actors!eMzytkMNwa9BaqpH",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

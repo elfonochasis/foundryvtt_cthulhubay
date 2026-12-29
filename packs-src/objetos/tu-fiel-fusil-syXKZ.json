@@ -1,0 +1,17 @@
+{
+ "_id": "syXKZGEMr30lGAXI",
+ "name": "Tu fiel fusil",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-fiel-fusil.svg",
+ "system": {
+  "historia": "La Sauna",
+  "rol": "Semenski el veterano",
+  "descripcion": ""
+ },
+ "_key": "!items!syXKZGEMr30lGAXI",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

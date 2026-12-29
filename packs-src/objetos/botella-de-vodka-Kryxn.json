@@ -1,0 +1,17 @@
+{
+ "_id": "KryxnNj4W6hGLMUK",
+ "name": "Botella de vodka",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-botella-de-vodka.svg",
+ "system": {
+  "historia": "La Sauna",
+  "rol": "Knut el guía",
+  "descripcion": ""
+ },
+ "_key": "!items!KryxnNj4W6hGLMUK",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

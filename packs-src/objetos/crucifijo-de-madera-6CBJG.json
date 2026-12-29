@@ -1,0 +1,17 @@
+{
+ "_id": "6CBJGx3hwURUB4YU",
+ "name": "Crucifijo de madera",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-crucifijo-de-mad.svg",
+ "system": {
+  "historia": "La Sauna",
+  "rol": "Alexei el novato",
+  "descripcion": ""
+ },
+ "_key": "!items!6CBJGx3hwURUB4YU",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

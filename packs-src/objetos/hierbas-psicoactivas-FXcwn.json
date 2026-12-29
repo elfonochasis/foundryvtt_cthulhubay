@@ -1,0 +1,17 @@
+{
+ "_id": "FXcwnunAzRu3GBbv",
+ "name": "Hierbas psicoactivas",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-hierbas-psicoact.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "rol": "El médico herbolario",
+  "descripcion": ""
+ },
+ "_key": "!items!FXcwnunAzRu3GBbv",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

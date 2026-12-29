@@ -1,0 +1,10 @@
+<article class="cb-tarjeta cb-t-nota {{#if reloj}}con-reloj{{/if}}">
+  {{#if imagen}}<img class="{{#if ancha}}ancha{{else}}retrato{{/if}}" src="{{imagen}}" alt="">{{/if}}
+  {{#if reloj}}{{{cbReloj reloj}}}{{/if}}
+  <header><h3>{{titulo}}</h3></header>
+  {{#if texto}}<p>{{texto}}</p>{{/if}}
+  {{#if cuerpo}}<div class="cb-lectura">{{{cuerpo}}}</div>{{/if}}
+  {{#if detalle}}<p class="cb-pie">{{detalle}}</p>{{/if}}
+  {{#if lista.length}}<ul>{{#each lista}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+  {{> "systems/cthulhubay/templates/botones.hbs" botones=botones}}
+</article>

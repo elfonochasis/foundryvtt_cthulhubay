@@ -1,0 +1,17 @@
+{
+ "_id": "Hbamz3nHMh1LphwK",
+ "name": "Pistola",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-pistola.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "rol": "El médico",
+  "descripcion": ""
+ },
+ "_key": "!items!Hbamz3nHMh1LphwK",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

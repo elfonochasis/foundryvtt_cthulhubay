@@ -1,0 +1,26 @@
+{
+ "_id": "rNySv7i7QEf8M0lD",
+ "name": "El prior: Hermano Bernardo",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-prior.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "descripcion": "<p>De buen corazón, pero anciano y con mala salud. Antaño un hombre robusto, ahora está delgado y marchito. No siempre está de acuerdo con las decisiones del abad.</p>",
+  "cita": "Tened cuidado, hermanos, el monasterio exige discreción..."
+ },
+ "prototypeToken": {
+  "name": "El prior: Hermano Bernardo",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-prior.svg"
+  }
+ },
+ "_key": "!actors!rNySv7i7QEf8M0lD",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

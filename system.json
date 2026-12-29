@@ -1,0 +1,221 @@
+{
+  "id": "cthulhubay",
+  "title": "Cthulhu Bay",
+  "type": "system",
+  "description": "Investigación y terror lovecraftiano con Cthulhu Bay, de Jack Gentile: Linternas, Voz, Físico y Autocontrol, Pistas con tres respuestas, Reloj del Abismo, Heridas y conmoción, Desentrañar el misterio y Epílogo automatizados, con las cuatro Historias del manual y una hoja como una plana de anuncios de los años veinte que el agua va inundando.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "elfonochasis",
+      "url": "https://github.com/elfonochasis"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": [
+    "cthulhubay.mjs"
+  ],
+  "styles": [
+    "styles/cthulhubay.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    },
+    {
+      "lang": "en",
+      "name": "English (interfaz en español)",
+      "path": "lang/es.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "investigador": {
+        "htmlFields": [
+          "apuntes",
+          "rol.descripcion"
+        ]
+      },
+      "pnj": {
+        "htmlFields": [
+          "descripcion",
+          "apuntes"
+        ]
+      },
+      "historia": {
+        "htmlFields": [
+          "trasfondo",
+          "primeraEscena",
+          "contexto",
+          "apuntes"
+        ]
+      }
+    },
+    "Item": {
+      "rol": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "objeto": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "pista": {},
+      "reaccion": {},
+      "localizacion": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "efecto": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "historias",
+      "label": "Historias",
+      "path": "packs/historias",
+      "type": "Actor",
+      "system": "cthulhubay",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "personajes",
+      "label": "PJs",
+      "path": "packs/personajes",
+      "type": "Actor",
+      "system": "cthulhubay",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pnjs",
+      "label": "PNJs",
+      "path": "packs/pnjs",
+      "type": "Actor",
+      "system": "cthulhubay",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "roles",
+      "label": "Roles",
+      "path": "packs/roles",
+      "type": "Item",
+      "system": "cthulhubay",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "objetos",
+      "label": "Objetos",
+      "path": "packs/objetos",
+      "type": "Item",
+      "system": "cthulhubay",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tablas",
+      "label": "Tablas",
+      "path": "packs/tablas",
+      "type": "RollTable",
+      "system": "cthulhubay",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "manual",
+      "label": "Reglas",
+      "path": "packs/manual",
+      "type": "JournalEntry",
+      "system": "cthulhubay",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Cthulhu Bay",
+      "sorting": "m",
+      "color": "#123c31",
+      "packs": [
+        "historias",
+        "personajes",
+        "pnjs",
+        "roles",
+        "objetos",
+        "tablas",
+        "manual"
+      ]
+    }
+  ],
+  "grid": {
+    "type": 1,
+    "distance": 1,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "recursos.fisico",
+  "secondaryTokenAttribute": "recursos.autocontrol",
+  "url": "https://github.com/elfonochasis/foundryvtt_cthulhubay",
+  "manifest": "https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/system.json",
+  "download": "https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/cthulhubay.zip",
+  "license": "LICENSE.txt",
+  "bugs": "https://github.com/elfonochasis/foundryvtt_cthulhubay/issues",
+  "readme": "https://github.com/elfonochasis/foundryvtt_cthulhubay#readme",
+  "media": [
+    {
+      "type": "setup",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_cthulhubay/main/docs/capturas/portada.jpg"
+    },
+    {
+      "type": "cover",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_cthulhubay/main/docs/capturas/portada.jpg"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_cthulhubay/main/docs/capturas/hoja.jpg",
+      "caption": "Hoja del investigador"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_cthulhubay/main/docs/capturas/mesa.jpg",
+      "caption": "La mesa"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_cthulhubay/main/docs/capturas/chat.jpg",
+      "caption": "Tarjetas de chat"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_cthulhubay/main/docs/capturas/historia.jpg",
+      "caption": "Una Historia"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+ "_id": "zwxuwbljPFbiRoI0",
+ "name": "Reacciones: El Monasterio",
+ "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+ "description": "",
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "ownership": {
+  "default": 0
+ },
+ "_key": "!tables!zwxuwbljPFbiRoI0",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ },
+ "results": [
+  {
+   "_id": "fTtyZVJsVogjmEZp",
+   "type": "text",
+   "name": "",
+   "description": "Sin razón aparente, con los ojos inyectados en sangre y el rostro contorsionado por la ira, o quizás el miedo, el monje te ataca. Haz un Chequeo de físico para evitar su ataque.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "sort": 1000,
+   "flags": {},
+   "_key": "!tables.results!zwxuwbljPFbiRoI0.fTtyZVJsVogjmEZp"
+  },
+  {
+   "_id": "S4PoqY1oNOXbLTew",
+   "type": "text",
+   "name": "",
+   "description": "Los pasillos parecen moverse, retorciéndose, estrechándose y luego ensanchándose, retorciendo tu cuerpo y tu mente antes de volver a la normalidad, como si nada hubiera pasado. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "sort": 2000,
+   "flags": {},
+   "_key": "!tables.results!zwxuwbljPFbiRoI0.S4PoqY1oNOXbLTew"
+  },
+  {
+   "_id": "Gt0ddgRkDOYgg5KF",
+   "type": "text",
+   "name": "",
+   "description": "Al principio, el ruido apenas se oye, pero pronto se vuelve abrumador: chirridos y zarpas asustadas ciegan tus sentidos. El fuerte olor a orina y a naturaleza te llena la nariz, mientras una horda de ratas te rodea durante unos instantes interminables antes de desaparecer en una grieta. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "sort": 3000,
+   "flags": {},
+   "_key": "!tables.results!zwxuwbljPFbiRoI0.Gt0ddgRkDOYgg5KF"
+  },
+  {
+   "_id": "6IoYFhkfcZQ1RGUj",
+   "type": "text",
+   "name": "",
+   "description": "De repente, un abismo se abre bajo tus pies. Solo tienes un instante para aferrarte instintivamente al borde. Haz un Chequeo de físico para saber si llegas a tiempo.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "sort": 4000,
+   "flags": {},
+   "_key": "!tables.results!zwxuwbljPFbiRoI0.6IoYFhkfcZQ1RGUj"
+  },
+  {
+   "_id": "RSQyiiIefG5305jt",
+   "type": "text",
+   "name": "",
+   "description": "Oyes pasos cada vez más cerca, aunque no sabes exactamente de dónde vienen: la acústica del lugar oculta su origen. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "sort": 5000,
+   "flags": {},
+   "_key": "!tables.results!zwxuwbljPFbiRoI0.RSQyiiIefG5305jt"
+  },
+  {
+   "_id": "qGlncdurVanf8TDz",
+   "type": "text",
+   "name": "",
+   "description": "Oyes un crujido ominoso y entonces el mueble se inclina rápidamente y empieza a caer sobre ti, derramando su contenido. Haz un Chequeo de físico para evitarlo.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "sort": 6000,
+   "flags": {},
+   "_key": "!tables.results!zwxuwbljPFbiRoI0.qGlncdurVanf8TDz"
+  },
+  {
+   "_id": "KuD9G7Zsc8bgDpMl",
+   "type": "text",
+   "name": "",
+   "description": "El sonido te envuelve la mente hasta que embota todos tus sentidos y, en poco tiempo, ya no sabes dónde estás. Te despiertas en tu celda, solo, y no sabes qué hora es. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "sort": 7000,
+   "flags": {},
+   "_key": "!tables.results!zwxuwbljPFbiRoI0.KuD9G7Zsc8bgDpMl"
+  },
+  {
+   "_id": "eUTzm3i53p0RtwXf",
+   "type": "text",
+   "name": "",
+   "description": "Te despiertas de repente, con frío, y el vapor se condensa visiblemente al respirar. La temperatura parece haber bajado drásticamente varios grados. Haz un Chequeo de físico.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "sort": 8000,
+   "flags": {},
+   "_key": "!tables.results!zwxuwbljPFbiRoI0.eUTzm3i53p0RtwXf"
+  },
+  {
+   "_id": "zH9PiAP5fUa4XbRC",
+   "type": "text",
+   "name": "",
+   "description": "Al sostenerlo en tus manos, se desmorona como arcilla seca, y después de unos segundos, no queda nada más que polvo. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "sort": 9000,
+   "flags": {},
+   "_key": "!tables.results!zwxuwbljPFbiRoI0.zH9PiAP5fUa4XbRC"
+  },
+  {
+   "_id": "2ifHBM7UTPGiW8E1",
+   "type": "text",
+   "name": "",
+   "description": "Al pronunciar estas palabras, te das cuenta de que hay algo más allá del velo, algo que se retuerce y gime en el centro del universo, en lugar de Dios. ¿Haces un Chequeo de autocontrol con Desventaja?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "sort": 10000,
+   "flags": {},
+   "_key": "!tables.results!zwxuwbljPFbiRoI0.2ifHBM7UTPGiW8E1"
+  }
+ ]
+}

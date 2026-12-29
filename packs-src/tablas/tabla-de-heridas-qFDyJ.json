@@ -1,0 +1,116 @@
+{
+ "_id": "qFDyJrkqr4kmABmq",
+ "name": "Tabla de Heridas",
+ "img": "systems/cthulhubay/assets/iconos/fisico.svg",
+ "description": "",
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "ownership": {
+  "default": 2
+ },
+ "_key": "!tables!qFDyJrkqr4kmABmq",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ },
+ "results": [
+  {
+   "_id": "YAP940eZyHbVylVr",
+   "type": "text",
+   "name": "",
+   "description": "El trauma físico te hace perder claridad. Sufres una desventaja cuando busques la siguiente Pista.",
+   "img": "systems/cthulhubay/assets/iconos/fisico.svg",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "sort": 1000,
+   "flags": {},
+   "_key": "!tables.results!qFDyJrkqr4kmABmq.YAP940eZyHbVylVr"
+  },
+  {
+   "_id": "2DctFI6NvpeLhho3",
+   "type": "text",
+   "name": "",
+   "description": "Estás conmocionado por lo que ha pasado. Pierdes un nivel de autocontrol en lugar de físico.",
+   "img": "systems/cthulhubay/assets/iconos/fisico.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "sort": 2000,
+   "flags": {},
+   "_key": "!tables.results!qFDyJrkqr4kmABmq.2DctFI6NvpeLhho3"
+  },
+  {
+   "_id": "fkTygChAnPU7Fl6H",
+   "type": "text",
+   "name": "",
+   "description": "Pierdes o rompes irremediablemente tu objeto.",
+   "img": "systems/cthulhubay/assets/iconos/fisico.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "sort": 3000,
+   "flags": {},
+   "_key": "!tables.results!qFDyJrkqr4kmABmq.fkTygChAnPU7Fl6H"
+  },
+  {
+   "_id": "OsQkTPBTQOlmbwPo",
+   "type": "text",
+   "name": "",
+   "description": "La herida allana el camino para algún tipo de transformación extraña. Pierdes un nivel de un recurso de tu elección para obtener una Pista.",
+   "img": "systems/cthulhubay/assets/iconos/fisico.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "sort": 4000,
+   "flags": {},
+   "_key": "!tables.results!qFDyJrkqr4kmABmq.OsQkTPBTQOlmbwPo"
+  },
+  {
+   "_id": "6aylg1pAPrx0FOZx",
+   "type": "text",
+   "name": "",
+   "description": "En un intento por protegerte, involucras a un PNJ. No pierdes un punto, pero a cambio, le sucede algo terrible a dicho PNJ.",
+   "img": "systems/cthulhubay/assets/iconos/fisico.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "sort": 5000,
+   "flags": {},
+   "_key": "!tables.results!qFDyJrkqr4kmABmq.6aylg1pAPrx0FOZx"
+  },
+  {
+   "_id": "2qT6y3sYPJ6azRZ6",
+   "type": "text",
+   "name": "",
+   "description": "Sufres una herida bastante grave: decide cómo y qué. A partir de ahora, sufres una desventaja en todos los Chequeos de físico en las que tu herida te dificulte de alguna manera.",
+   "img": "systems/cthulhubay/assets/iconos/fisico.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "sort": 6000,
+   "flags": {},
+   "_key": "!tables.results!qFDyJrkqr4kmABmq.2qT6y3sYPJ6azRZ6"
+  }
+ ]
+}

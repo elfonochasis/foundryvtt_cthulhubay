@@ -1,0 +1,15 @@
+<div class="cb-pagina">
+  <header class="cb-cabecera">
+    <img class="cb-retrato" src="{{actor.img}}" alt="Retrato de {{actor.name}}" data-action="editImage" data-edit="img">
+    <div class="cb-identidad">
+      <input class="cb-nombre" type="text" name="name" value="{{source.name}}" aria-label="Nombre" {{disabled (not editable)}}>
+      <label class="cb-linea"><span>Historia</span><input type="text" name="system.historia" value="{{system.historia}}" {{disabled (not editable)}}></label>
+    </div>
+  </header>
+  <section class="cb-cita">
+    <textarea name="system.cita" rows="3" placeholder="Cita" aria-label="Cita" {{disabled (not editable)}}>{{system.cita}}</textarea>
+    {{#if (and system.cita editable)}}<button type="button" data-action="decirCita">Decirlo en el chat</button>{{/if}}
+  </section>
+  <section><h2>Descripción</h2><prose-mirror name="system.descripcion" value="{{system.descripcion}}" document-uuid="{{actor.uuid}}" collaborate toggled {{disabled (not editable)}}>{{{html.descripcion}}}</prose-mirror></section>
+  {{#if editable}}<section><h2>Notas</h2><prose-mirror name="system.apuntes" value="{{system.apuntes}}" document-uuid="{{actor.uuid}}" collaborate toggled>{{{html.apuntes}}}</prose-mirror></section>{{/if}}
+</div>

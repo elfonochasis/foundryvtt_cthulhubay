@@ -1,0 +1,180 @@
+{
+ "_id": "7aVkeymOoHUoorq8",
+ "name": "Reacciones: La Estela en el Hielo",
+ "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+ "description": "",
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "ownership": {
+  "default": 0
+ },
+ "_key": "!tables!7aVkeymOoHUoorq8",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ },
+ "results": [
+  {
+   "_id": "4mLkCspxiCc2N34y",
+   "type": "text",
+   "name": "",
+   "description": "La persona se encuentra visiblemente alterada y se acerca agresivamente, gritándote en su idioma e intentando golpearte torpemente. Haz un Chequeo de físico para evitar el golpe.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "sort": 1000,
+   "flags": {},
+   "_key": "!tables.results!7aVkeymOoHUoorq8.4mLkCspxiCc2N34y"
+  },
+  {
+   "_id": "nOS6MTzLqdErwS7D",
+   "type": "text",
+   "name": "",
+   "description": "El cielo se oscurece rápidamente, quizás demasiado rápido, y el viento te azota con fuertes ráfagas. Las olas se elevan, rompiendo violentamente sobre todo. Haz un Chequeo de físico para evitar separarte de los demás.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "sort": 2000,
+   "flags": {},
+   "_key": "!tables.results!7aVkeymOoHUoorq8.nOS6MTzLqdErwS7D"
+  },
+  {
+   "_id": "yoScedVeah9BcrcR",
+   "type": "text",
+   "name": "",
+   "description": "Los cetáceos se vuelven repentinamente violentos, rodeando el barco y golpeándolo. Haz un Chequeo de físico para evitar perder el equilibrio y caer al agua.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "sort": 3000,
+   "flags": {},
+   "_key": "!tables.results!7aVkeymOoHUoorq8.yoScedVeah9BcrcR"
+  },
+  {
+   "_id": "RT2hM9bsNnV9ve5S",
+   "type": "text",
+   "name": "",
+   "description": "Un repentino dolor de cabeza seguido de náuseas intensas casi te impide pensar con claridad. Tropiezas y vomitas, cayendo al suelo. Haz un Chequeo de físico para mantenerte consciente.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "sort": 4000,
+   "flags": {},
+   "_key": "!tables.results!7aVkeymOoHUoorq8.RT2hM9bsNnV9ve5S"
+  },
+  {
+   "_id": "qc62ZnPIt2FDnbFh",
+   "type": "text",
+   "name": "",
+   "description": "La temperatura baja repentinamente y el frío se vuelve tan intenso que ya no sientes los dedos, que empiezan a ennegrecerse por la congelación. Haz un Chequeo de físico para evitar daños graves.",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "sort": 5000,
+   "flags": {},
+   "_key": "!tables.results!7aVkeymOoHUoorq8.qc62ZnPIt2FDnbFh"
+  },
+  {
+   "_id": "a2P3HsPIrc6DWPyl",
+   "type": "text",
+   "name": "",
+   "description": "Algo/alguien te ha estado siguiendo durante horas; sientes su presencia, aún distante pero constante. Crees oír los jadeos de la criatura y hueles un fuerte aroma salado que trae el viento. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "sort": 6000,
+   "flags": {},
+   "_key": "!tables.results!7aVkeymOoHUoorq8.a2P3HsPIrc6DWPyl"
+  },
+  {
+   "_id": "gV0ucRFFofwnF0Rw",
+   "type": "text",
+   "name": "",
+   "description": "Tu mente se queda en blanco, eres incapaz de concentrarte, te cuesta reconocer a tus compañeros y no eres plenamente consciente de tus acciones, así que empiezas a moverte con incertidumbre. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "sort": 7000,
+   "flags": {},
+   "_key": "!tables.results!7aVkeymOoHUoorq8.gV0ucRFFofwnF0Rw"
+  },
+  {
+   "_id": "8cOxNiQtTs7pYFeB",
+   "type": "text",
+   "name": "",
+   "description": "Oyes pasos detrás de ti, pero cuando te das la vuelta no hay nadie. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "sort": 8000,
+   "flags": {},
+   "_key": "!tables.results!7aVkeymOoHUoorq8.8cOxNiQtTs7pYFeB"
+  },
+  {
+   "_id": "4KAVHDWzhWGyeiK8",
+   "type": "text",
+   "name": "",
+   "description": "Te das la vuelta y no hay nadie. Estás perdido, pero lo que realmente te preocupa es la extraña sensación de abandono que se adentra en tu alma. ¿Haces un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "sort": 9000,
+   "flags": {},
+   "_key": "!tables.results!7aVkeymOoHUoorq8.4KAVHDWzhWGyeiK8"
+  },
+  {
+   "_id": "knr5xZplAWPO4BDG",
+   "type": "text",
+   "name": "",
+   "description": "[Un objeto] comienza a brillar, y no puedes saber si la mente te está jugando una mala pasada, confundida por el entorno hostil y la fatiga. ¿Hacer un Chequeo de autocontrol?",
+   "img": "systems/cthulhubay/assets/iconos/reaccion.svg",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "sort": 10000,
+   "flags": {},
+   "_key": "!tables.results!7aVkeymOoHUoorq8.knr5xZplAWPO4BDG"
+  }
+ ]
+}

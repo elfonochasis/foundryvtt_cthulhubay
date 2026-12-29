@@ -1,0 +1,26 @@
+{
+ "_id": "Ex7ntPhtlp2R9k9p",
+ "name": "Eukko, la madre de Emma",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-eukko.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>Una mujer de unos cuarenta años, viuda. Es extremadamente amable con los forasteros, tanto que se ofrece a acogerlos en su propia casa. Solo será visiblemente estricta con Emma.</p>",
+  "cita": "Nadie pasa por aquí. Sois una bendición. Ojalá aún tuviera a mi marido... Me dejó sola con esa niña y nunca regresó."
+ },
+ "prototypeToken": {
+  "name": "Eukko, la madre de Emma",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-eukko.svg"
+  }
+ },
+ "_key": "!actors!Ex7ntPhtlp2R9k9p",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

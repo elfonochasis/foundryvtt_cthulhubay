@@ -1,0 +1,62 @@
+{
+ "_id": "2HKq8jY7c9wS6i3J",
+ "name": "El guía nativo",
+ "type": "investigador",
+ "img": "systems/cthulhubay/assets/iconos/rol-guia.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "rol": {
+   "nombre": "El guía nativo",
+   "descripcion": "<p>Estás a bordo del Aventura como intérprete y guía de la expedición.</p>",
+   "marcado": false
+  },
+  "objeto": {
+   "nombre": "",
+   "marcado": false,
+   "perdido": false,
+   "opciones": [
+    "Ulu adornado (cuchillo inuit)",
+    "Flauta de hueso"
+   ]
+  },
+  "preguntas": [
+   {
+    "texto": "Una vez te viste atrapado en una extraña tormenta mientras estabas en el hielo. ¿Cómo sobreviviste?",
+    "efecto": "Una vez por Historia, tira con Ventaja al buscar una Pista en las Tierras Interiores.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "investigacion",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   },
+   {
+    "texto": "¿Qué problema has tenido en el pasado con los inuit de Godthab?",
+    "efecto": "Una vez por Historia, tira con Desventaja al buscar una Pista hablando con ellos.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "desventaja",
+    "ambito": "voz",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   }
+  ]
+ },
+ "prototypeToken": {
+  "name": "El guía nativo",
+  "actorLink": true,
+  "disposition": 1,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/rol-guia.svg"
+  }
+ },
+ "_key": "!actors!2HKq8jY7c9wS6i3J",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

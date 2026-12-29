@@ -1,0 +1,17 @@
+{
+ "_id": "0gWQBTEEhmSxa5kO",
+ "name": "Barbitúricos",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-barbituricos.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "rol": "El médico",
+  "descripcion": ""
+ },
+ "_key": "!items!0gWQBTEEhmSxa5kO",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

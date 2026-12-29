@@ -1,0 +1,26 @@
+{
+ "_id": "pu7PggjMXVuhCV2y",
+ "name": "El cocinero: Hermano Armando",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-cocinero.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "descripcion": "<p>Encargado de la comida, que raciona con increíble tacañería. Codicioso y envidioso.</p>",
+  "cita": "Más bocas indignas que alimentar."
+ },
+ "prototypeToken": {
+  "name": "El cocinero: Hermano Armando",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-cocinero.svg"
+  }
+ },
+ "_key": "!actors!pu7PggjMXVuhCV2y",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

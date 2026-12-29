@@ -1,0 +1,17 @@
+{
+ "_id": "JhFJ7TDyPGR2Y5H0",
+ "name": "Una biblia ortodoxa",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-biblia-ortodoxa.svg",
+ "system": {
+  "historia": "La Sauna",
+  "rol": "Semenski el veterano",
+  "descripcion": ""
+ },
+ "_key": "!items!JhFJ7TDyPGR2Y5H0",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

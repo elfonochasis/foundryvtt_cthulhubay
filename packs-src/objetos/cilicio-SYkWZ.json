@@ -1,0 +1,17 @@
+{
+ "_id": "SYkWZjb9coFxU8Kp",
+ "name": "Cilicio",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-cilicio.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "rol": "El médico herbolario",
+  "descripcion": ""
+ },
+ "_key": "!items!SYkWZjb9coFxU8Kp",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

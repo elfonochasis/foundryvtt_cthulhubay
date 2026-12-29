@@ -1,0 +1,26 @@
+{
+ "_id": "KwRB3APIFeGNA2Yp",
+ "name": "Tuula, la anciana",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-tuula.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>Probablemente la persona más anciana de la aldea, y la única que parece estar de mal humor. No quiere tener nada que ver con los extraños y suele fruncirles el ceño.</p>",
+  "cita": "Puede que los demás os den la bienvenida, pero yo no. Los soldados me lo quitaron todo. Sois soldados, ¿no? En mi opinión, deberíais iros, probablemente directos al infierno."
+ },
+ "prototypeToken": {
+  "name": "Tuula, la anciana",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-tuula.svg"
+  }
+ },
+ "_key": "!actors!KwRB3APIFeGNA2Yp",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

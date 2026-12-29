@@ -1,0 +1,116 @@
+{
+ "_id": "2Lab1dhmf0fiM6RZ",
+ "name": "Tabla de impacto alternativa (El Monasterio)",
+ "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+ "description": "",
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "ownership": {
+  "default": 2
+ },
+ "_key": "!tables!2Lab1dhmf0fiM6RZ",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ },
+ "results": [
+  {
+   "_id": "Jwnwenr1Ywn0B6w8",
+   "type": "text",
+   "name": "",
+   "description": "Huir de la escena. Elige: el DJ borra una Pista entre las que aún no se han descubierto o te verás envuelto en problemas de inmediato.",
+   "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "sort": 1000,
+   "flags": {},
+   "_key": "!tables.results!2Lab1dhmf0fiM6RZ.Jwnwenr1Ywn0B6w8"
+  },
+  {
+   "_id": "UbRmmFgLa9Ai9fYS",
+   "type": "text",
+   "name": "",
+   "description": "Tienes una visión mística. Puedes llevar a cabo un Chequeo de autocontrol para descubrir una Pista.",
+   "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "sort": 2000,
+   "flags": {},
+   "_key": "!tables.results!2Lab1dhmf0fiM6RZ.UbRmmFgLa9Ai9fYS"
+  },
+  {
+   "_id": "EtJh1OJzbSqgDRKI",
+   "type": "text",
+   "name": "",
+   "description": "Mantienes el control en el acto, pero te pones tenso e irritable. Pierdes un Tamaño de Voz.",
+   "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "sort": 3000,
+   "flags": {},
+   "_key": "!tables.results!2Lab1dhmf0fiM6RZ.EtJh1OJzbSqgDRKI"
+  },
+  {
+   "_id": "RQY5dtyHC9XwHxz9",
+   "type": "text",
+   "name": "",
+   "description": "Reaccionas negando el incidente y bloqueando toda la experiencia. Si encontraste una Pista que solo tú conocías, táchala de la lista. De lo contrario, el DJ borra una Pista que aún no se ha descubierto.",
+   "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "sort": 4000,
+   "flags": {},
+   "_key": "!tables.results!2Lab1dhmf0fiM6RZ.RQY5dtyHC9XwHxz9"
+  },
+  {
+   "_id": "gg63H9ljNYAGJkVO",
+   "type": "text",
+   "name": "",
+   "description": "Busca refugio en la oración. Puedes perder un Tamaño de Linternas o de Voz para recuperar un Tamaño de Autocontrol.",
+   "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "sort": 5000,
+   "flags": {},
+   "_key": "!tables.results!2Lab1dhmf0fiM6RZ.gg63H9ljNYAGJkVO"
+  },
+  {
+   "_id": "11XLrFXH564buwxx",
+   "type": "text",
+   "name": "",
+   "description": "Fobia. Quedas paralizado por el miedo y, a partir de entonces, la fuente del suceso te genera terror: obtén Desventaja en todas los Chequeos relacionados.",
+   "img": "systems/cthulhubay/assets/iconos/autocontrol.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "sort": 6000,
+   "flags": {},
+   "_key": "!tables.results!2Lab1dhmf0fiM6RZ.11XLrFXH564buwxx"
+  }
+ ]
+}

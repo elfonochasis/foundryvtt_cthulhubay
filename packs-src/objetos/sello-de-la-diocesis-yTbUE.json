@@ -1,0 +1,17 @@
+{
+ "_id": "yTbUE1OPJnDCYugJ",
+ "name": "Sello de la diócesis",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-sello-de-la-dioc.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "rol": "El inquisidor",
+  "descripcion": ""
+ },
+ "_key": "!items!yTbUE1OPJnDCYugJ",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

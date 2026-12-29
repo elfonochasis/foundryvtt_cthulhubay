@@ -1,0 +1,26 @@
+{
+ "_id": "t1rsSbvahWBVREsS",
+ "name": "Hermano Brogio",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-hermano-brogio.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "descripcion": "<p>Un querido amigo de Ignacio, de quien estaba secretamente enamorado. Todavía está muy afectado por las circunstancias de su muerte. En el fondo, cree que Tancredi es el culpable.</p>",
+  "cita": "No sé qué decir, no tengo palabras para describir lo que pasó. Ignacio era muy querido y apreciado por todos nosotros."
+ },
+ "prototypeToken": {
+  "name": "Hermano Brogio",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-hermano-brogio.svg"
+  }
+ },
+ "_key": "!actors!t1rsSbvahWBVREsS",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

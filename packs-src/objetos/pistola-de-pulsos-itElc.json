@@ -1,0 +1,17 @@
+{
+ "_id": "itElcg9m2Rjf2vGQ",
+ "name": "Pistola de pulsos",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-pistola-de-pulso.svg",
+ "system": {
+  "historia": "Planeta Desconocido",
+  "rol": "La cara de la compañía",
+  "descripcion": ""
+ },
+ "_key": "!items!itElcg9m2Rjf2vGQ",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "_id": "DjAGALFxJeWwUx8b",
+ "name": "El piloto",
+ "type": "investigador",
+ "img": "systems/cthulhubay/assets/iconos/rol-piloto.svg",
+ "system": {
+  "historia": "Planeta Desconocido",
+  "rol": {
+   "nombre": "El piloto",
+   "descripcion": "<p>Sabes conducir cualquier tipo de vehículo, tanto en el espacio como en tierra.</p>",
+   "marcado": false
+  },
+  "objeto": {
+   "nombre": "",
+   "marcado": false,
+   "perdido": false,
+   "opciones": [
+    "Traje de alta tecnología",
+    "Recuerdo de casa (¿qué es?)"
+   ]
+  },
+  "preguntas": [
+   {
+    "texto": "¿Cómo funciona el sistema de dirección de la nave?",
+    "efecto": "Durante el Epílogo, puedes llevar a cabo un Chequeo de autocontrol con Ventaja para escapar.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "autocontrol",
+    "unaVez": false,
+    "epilogo": true,
+    "accion": ""
+   },
+   {
+    "texto": "Durante el aterrizaje de emergencia, creíste ver algo moviéndose en la superficie del planeta: di qué era, pero sé deliberadamente vago.",
+    "efecto": "Luego, puedes llevar a cabo un Chequeo de autocontrol con Desventaja para encontrar una Pista.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "desventaja",
+    "ambito": "autocontrol",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": "pista"
+   }
+  ]
+ },
+ "prototypeToken": {
+  "name": "El piloto",
+  "actorLink": true,
+  "disposition": 1,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/rol-piloto.svg"
+  }
+ },
+ "_key": "!actors!DjAGALFxJeWwUx8b",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

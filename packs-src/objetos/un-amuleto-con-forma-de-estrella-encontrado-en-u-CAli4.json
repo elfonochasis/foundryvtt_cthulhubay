@@ -1,0 +1,17 @@
+{
+ "_id": "CAli4pQjNUz8iyOa",
+ "name": "Un amuleto con forma de estrella encontrado en una expedición anterior al ártico",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-amuleto-con-form.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "rol": "El arqueólogo",
+  "descripcion": ""
+ },
+ "_key": "!items!CAli4pQjNUz8iyOa",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

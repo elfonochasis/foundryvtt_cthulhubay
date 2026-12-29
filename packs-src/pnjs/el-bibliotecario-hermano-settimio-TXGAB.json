@@ -1,0 +1,26 @@
+{
+ "_id": "TXGABWpRvv6vWj3W",
+ "name": "El bibliotecario: Hermano Settimio",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-bibliotecario.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "descripcion": "<p>Gestiona la profusa biblioteca del monasterio y el grupo de amanuenses encargados de transcribir los textos sagrados. Eficiente, pero con poca personalidad, es fácilmente influenciable.</p>",
+  "cita": "¿Qué dicen de ese libro? Que es mejor evitar mirarlo."
+ },
+ "prototypeToken": {
+  "name": "El bibliotecario: Hermano Settimio",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-bibliotecario.svg"
+  }
+ },
+ "_key": "!actors!TXGABWpRvv6vWj3W",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

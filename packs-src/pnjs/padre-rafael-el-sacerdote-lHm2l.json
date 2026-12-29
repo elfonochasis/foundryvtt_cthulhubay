@@ -1,0 +1,26 @@
+{
+ "_id": "lHm2lvHUjDwQKugg",
+ "name": "Padre Rafael, el sacerdote",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-padre-rafael.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>Calvo, de aspecto jovial, no oculta que la iglesia del pueblo está abierta a todas las denominaciones, creyendo que este es un lugar bendecido por Dios.</p>",
+  "cita": "Hace mucho tiempo que no pasan forasteros por nuestra aldea. Somos gente pacífica y hospitalaria, lejos de las trampas del mundo y de todas las tentaciones. Quédense todo el tiempo que deseen, espero que este lugar les regale un poco de su paz."
+ },
+ "prototypeToken": {
+  "name": "Padre Rafael, el sacerdote",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-padre-rafael.svg"
+  }
+ },
+ "_key": "!actors!lHm2lvHUjDwQKugg",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "_id": "QiwcSZnMD5eDwDeb",
+ "name": "Una piedra con extrañas propiedades magnéticas encontrada durante una expedición anterior",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-piedra-con-extra.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "rol": "El geólogo",
+  "descripcion": ""
+ },
+ "_key": "!items!QiwcSZnMD5eDwDeb",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

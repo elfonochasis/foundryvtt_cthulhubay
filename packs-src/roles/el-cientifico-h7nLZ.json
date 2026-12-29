@@ -1,0 +1,44 @@
+{
+ "_id": "h7nLZW3H4LGsurmp",
+ "name": "El científico",
+ "type": "rol",
+ "img": "systems/cthulhubay/assets/iconos/rol-cientifico.svg",
+ "system": {
+  "historia": "Planeta Desconocido",
+  "descripcion": "<p>Llevas a cabo muchas tareas a bordo, como supervisar la salud de la tripulación, examinar cualquier anomalía que surja durante el viaje y cuidar la carga.</p>",
+  "preguntas": [
+   {
+    "texto": "¿Qué lleva el Cargo X?",
+    "efecto": "Una vez por Historia, puedes tirar con Ventaja al buscar una Pista dentro de la nave.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "investigacion",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   },
+   {
+    "texto": "Esta es la segunda vez que se encuentran rastros de los restos de una supuesta civilización alienígena. ¿Qué sabes de la primera vez que te da mucho miedo?",
+    "efecto": "Una vez por Historia, cuando estés dentro de la ‘Ciudad’, haz un Chequeo de autocontrol con Desventaja.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "desventaja",
+    "ambito": "autocontrol",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   }
+  ],
+  "objetos": [
+   "Escáner portátil",
+   "Botiquín"
+  ]
+ },
+ "_key": "!items!h7nLZW3H4LGsurmp",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

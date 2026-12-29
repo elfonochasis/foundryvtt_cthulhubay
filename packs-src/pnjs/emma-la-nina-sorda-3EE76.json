@@ -1,0 +1,26 @@
+{
+ "_id": "3EE76ZtJdgWWN8Na",
+ "name": "Emma, la niña sorda",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-emma.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>La más pequeña del pueblo. Su mirada suele ser impasible. Suele deambular sola y entrometerse en los asuntos de los soldados; su madre la regañará cada vez que la pille en el acto. Aparentemente no puede hablar, pero si alguien se porta bien con ella, intentará guiarlos a la sauna.</p>",
+  "cita": ""
+ },
+ "prototypeToken": {
+  "name": "Emma, la niña sorda",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-emma.svg"
+  }
+ },
+ "_key": "!actors!3EE76ZtJdgWWN8Na",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

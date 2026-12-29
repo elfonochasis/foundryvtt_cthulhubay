@@ -1,0 +1,17 @@
+{
+ "_id": "harvwraoNUXJqPdR",
+ "name": "Flauta de hueso",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-flauta-de-hueso.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "rol": "El guía nativo",
+  "descripcion": ""
+ },
+ "_key": "!items!harvwraoNUXJqPdR",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

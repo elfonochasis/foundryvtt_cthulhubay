@@ -1,0 +1,26 @@
+{
+ "_id": "cTG3kEshQi4XxwxB",
+ "name": "Louis Philippe",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-louis-philippe.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "descripcion": "<p>Canadiense, lidera a los montañeros que forman parte de la expedición. De unos 40 años. Atlético. Siempre listo para trabajar. Lidera un pequeño grupo de montañeros canadienses (todos francófonos) cuya tarea es enfrentarse a la pared del iceberg junto a los PJs para examinar la estela.</p>",
+  "cita": "Soy responsable de sus vidas, así que sigan mis instrucciones al pie de la letra mientras escalan o se arrepentirán."
+ },
+ "prototypeToken": {
+  "name": "Louis Philippe",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-louis-philippe.svg"
+  }
+ },
+ "_key": "!actors!cTG3kEshQi4XxwxB",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "_id": "LB7gjKkzrprAzIF6",
+ "name": "Semenski el veterano",
+ "type": "investigador",
+ "img": "systems/cthulhubay/assets/iconos/rol-veterano.svg",
+ "system": {
+  "historia": "La Sauna",
+  "rol": {
+   "nombre": "Semenski el veterano",
+   "descripcion": "<p>Ruso, ortodoxo. Jefe de la delegación rusa, eres un ferviente creyente y muy supersticioso. Has viajado mucho y has visto de todo, incluso habiendo pasado un tiempo en Suecia como prisionero de guerra.</p>",
+   "marcado": false
+  },
+  "objeto": {
+   "nombre": "",
+   "marcado": false,
+   "perdido": false,
+   "opciones": [
+    "Tu fiel fusil",
+    "Una biblia ortodoxa"
+   ]
+  },
+  "preguntas": [
+   {
+    "texto": "Cuando aún eras recluta, durante tu primera experiencia en el campo de batalla, fuiste el único de tu unidad que sobrevivió. ¿Qué sucedió exactamente y por qué te hace sentir culpable?",
+    "efecto": "Una vez por Historia, haz un Chequeo de autocontrol con Desventaja si no logras ayudar a uno de tus compañeros.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "desventaja",
+    "ambito": "autocontrol",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": ""
+   },
+   {
+    "texto": "Perdiste a tu única hija cuando era adolescente. ¿Cómo sucedió?",
+    "efecto": "Una de las aldeanas es prácticamente idéntica a ella. Puedes hacer un Chequeo de autocontrol para encontrar una Pista al interactuar con ella.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "",
+    "ambito": "autocontrol",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": "pista"
+   }
+  ]
+ },
+ "prototypeToken": {
+  "name": "Semenski el veterano",
+  "actorLink": true,
+  "disposition": 1,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/rol-veterano.svg"
+  }
+ },
+ "_key": "!actors!LB7gjKkzrprAzIF6",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

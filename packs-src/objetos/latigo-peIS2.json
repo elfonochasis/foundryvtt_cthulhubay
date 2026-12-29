@@ -1,0 +1,17 @@
+{
+ "_id": "peIS2tq8vSPyfeVQ",
+ "name": "Látigo",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-latigo.svg",
+ "system": {
+  "historia": "La Sauna",
+  "rol": "Alexei el novato",
+  "descripcion": ""
+ },
+ "_key": "!items!peIS2tq8vSPyfeVQ",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

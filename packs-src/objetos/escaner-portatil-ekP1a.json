@@ -1,0 +1,17 @@
+{
+ "_id": "ekP1a7T0LHZ4B05b",
+ "name": "Escáner portátil",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-escaner-portatil.svg",
+ "system": {
+  "historia": "Planeta Desconocido",
+  "rol": "El científico",
+  "descripcion": ""
+ },
+ "_key": "!items!ekP1a7T0LHZ4B05b",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

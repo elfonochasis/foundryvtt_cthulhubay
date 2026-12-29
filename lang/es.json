@@ -1,0 +1,17 @@
+{
+  "TYPES": {
+    "Actor": {
+      "investigador": "Investigador",
+      "pnj": "PNJ",
+      "historia": "Historia"
+    },
+    "Item": {
+      "rol": "Rol",
+      "objeto": "Objeto",
+      "pista": "Pista",
+      "reaccion": "Reacción",
+      "localizacion": "Localización",
+      "efecto": "Efecto negativo"
+    }
+  }
+}

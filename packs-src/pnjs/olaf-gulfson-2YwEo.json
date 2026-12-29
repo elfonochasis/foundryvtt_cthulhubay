@@ -1,0 +1,26 @@
+{
+ "_id": "2YwEo3QiEYVfhLen",
+ "name": "Olaf Gulfson",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-olaf-gulfson.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "descripcion": "<p>Representante del gobierno danés en el pueblo. Treinta y tantos. Rostro sonrojado. Ropa informal. Bastante racista.</p>",
+  "cita": "No se puede confiar en los nativos. No somos bienvenidos aquí y estas son sus tierras… y no todas sus supersticiones son cuentos chinos."
+ },
+ "prototypeToken": {
+  "name": "Olaf Gulfson",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-olaf-gulfson.svg"
+  }
+ },
+ "_key": "!actors!2YwEo3QiEYVfhLen",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

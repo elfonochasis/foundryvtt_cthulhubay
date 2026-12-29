@@ -1,0 +1,62 @@
+{
+ "_id": "FiU8zlydimaGJuti",
+ "name": "Erik el cartógrafo",
+ "type": "investigador",
+ "img": "systems/cthulhubay/assets/iconos/rol-cartografo.svg",
+ "system": {
+  "historia": "La Sauna",
+  "rol": {
+   "nombre": "Erik el cartógrafo",
+   "descripcion": "<p>Sueco, protestante. Primogénito de una familia adinerada, estudiaste en Uppsala, lo que te hace sentir superior a los demás, aunque intentas disimularlo. Te apasionan la historia y las tradiciones, además de coleccionar insectos.</p>",
+   "marcado": false
+  },
+  "objeto": {
+   "nombre": "",
+   "marcado": false,
+   "perdido": false,
+   "opciones": [
+    "Brújula",
+    "Catalejo"
+   ]
+  },
+  "preguntas": [
+   {
+    "texto": "De camino al pueblo, presenciaste algo inexplicable. ¿Qué?",
+    "efecto": "Tira en la Tabla de Impactos; al llegar al pueblo, te encuentras en ese estado.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "",
+    "ambito": "",
+    "unaVez": false,
+    "epilogo": false,
+    "accion": "conmocion"
+   },
+   {
+    "texto": "En tu época universitaria, un profesor te dejó un antiguo texto rúnico para traducir, grabado en un vellón, y luego desapareció. ¿Qué inquietantes referencias a estas zonas olvidadas contiene?",
+    "efecto": "Una vez por Historia, puedes hacer un Chequeo de voz con Ventaja para encontrar una Pista en el vellón.",
+    "respuesta": "",
+    "usada": false,
+    "modo": "ventaja",
+    "ambito": "voz",
+    "unaVez": true,
+    "epilogo": false,
+    "accion": "pista"
+   }
+  ]
+ },
+ "prototypeToken": {
+  "name": "Erik el cartógrafo",
+  "actorLink": true,
+  "disposition": 1,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/rol-cartografo.svg"
+  }
+ },
+ "_key": "!actors!FiU8zlydimaGJuti",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

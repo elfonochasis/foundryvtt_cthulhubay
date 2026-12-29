@@ -1,0 +1,26 @@
+{
+ "_id": "UwcgaOuQ6FJdaeLq",
+ "name": "Nasak",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-nasak.svg",
+ "system": {
+  "historia": "La Estela en el Hielo",
+  "descripcion": "<p>Una joven nativa, la primera en hacer el descubrimiento. Introvertida pero valiente. Estaba en su kayak con otros jóvenes pescadores cuando vio la estela. Si el Guía no está presente, habla un inglés comprensible.</p>",
+  "cita": "Allí estaba, una mancha negra en el blanco deslumbrante del iceberg. Nos acercamos, y orcas y narvales comenzaron a bloquearnos el paso, emitiendo sonidos muy fuertes. Nunca había visto nada igual."
+ },
+ "prototypeToken": {
+  "name": "Nasak",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-nasak.svg"
+  }
+ },
+ "_key": "!actors!UwcgaOuQ6FJdaeLq",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

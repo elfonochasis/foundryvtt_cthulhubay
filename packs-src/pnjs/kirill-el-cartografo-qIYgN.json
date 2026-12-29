@@ -1,0 +1,26 @@
+{
+ "_id": "qIYgNmEqO5AMtNFt",
+ "name": "Kirill, el cartógrafo",
+ "type": "pnj",
+ "img": "systems/cthulhubay/assets/iconos/pnj-kirill.svg",
+ "system": {
+  "historia": "La Sauna",
+  "descripcion": "<p>Ruso, ortodoxo. Un hombre alto y delgado con una barba negra larga y cuidada y una mirada que a veces parece distante, otras simplemente crítica. Hombre de pocas palabras y meticuloso hasta la obsesión, no oculta su inquietud con esta tarea. A veces se le puede ver dibujando el paisaje en su cuaderno.</p>",
+  "cita": "No entiendo cómo nuestras naciones pueden guerrear entre sí por estas tierras sucias e insalubres. Cuanto antes terminemos aquí, mejor para todos."
+ },
+ "prototypeToken": {
+  "name": "Kirill, el cartógrafo",
+  "actorLink": true,
+  "disposition": 0,
+  "displayName": 30,
+  "texture": {
+   "src": "systems/cthulhubay/assets/iconos/pnj-kirill.svg"
+  }
+ },
+ "_key": "!actors!qIYgNmEqO5AMtNFt",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

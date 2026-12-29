@@ -1,0 +1,17 @@
+{
+ "_id": "wCWeiWAmKpWA1xOD",
+ "name": "Instrumentos de tortura",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-instrumentos-de.svg",
+ "system": {
+  "historia": "El Monasterio",
+  "rol": "El inquisidor",
+  "descripcion": ""
+ },
+ "_key": "!items!wCWeiWAmKpWA1xOD",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}

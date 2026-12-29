@@ -1,0 +1,17 @@
+{
+ "_id": "KRAVw9wduQKVQwz8",
+ "name": "Kit tecnológico",
+ "type": "objeto",
+ "img": "systems/cthulhubay/assets/iconos/obj-kit-tecnologico.svg",
+ "system": {
+  "historia": "Planeta Desconocido",
+  "rol": "El técnico",
+  "descripcion": ""
+ },
+ "_key": "!items!KRAVw9wduQKVQwz8",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "cthulhubay"
+ }
+}
