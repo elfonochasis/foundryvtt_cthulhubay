@@ -66,7 +66,7 @@ export class HojaInvestigador extends Comun(ActorSheetV2) {
       editar() { this.editando = !this.editando; this.render(); }
     }
   };
-  static PARTS = { hoja: { template: `${RUTA}/templates/investigador.hbs`, scrollable: [".cb-pagina"] } };
+  static PARTS = { hoja: { template: `${RUTA}/templates/investigador.hbs`, scrollable: [""] } };
   editando = false;
 
   async _prepareContext(o) {
@@ -116,7 +116,7 @@ export class HojaPNJ extends Comun(ActorSheetV2) {
     classes: ["cb-pnj"], position: { width: 560, height: 640 }, window: { icon: "fa-solid fa-user" },
     actions: { decirCita() { ChatMessage.implementation.create({ speaker: ChatMessage.implementation.getSpeaker({ actor: this.document }), content: `<p>${esc(this.document.system.cita)}</p>` }); } }
   };
-  static PARTS = { hoja: { template: `${RUTA}/templates/pnj.hbs`, scrollable: [".cb-pagina"] } };
+  static PARTS = { hoja: { template: `${RUTA}/templates/pnj.hbs`, scrollable: [""] } };
   async _prepareContext(o) {
     const c = await super._prepareContext(o), s = this.document.system;
     return Object.assign(c, { actor: this.document, html: { descripcion: await enriquecer(s.descripcion, this.document), apuntes: await enriquecer(s.apuntes, this.document) } });
@@ -158,7 +158,7 @@ export class HojaHistoria extends Comun(ActorSheetV2) {
       }
     }
   };
-  static PARTS = { hoja: { template: `${RUTA}/templates/historia.hbs`, scrollable: [".cb-pagina"] } };
+  static PARTS = { hoja: { template: `${RUTA}/templates/historia.hbs`, scrollable: [""] } };
 
   async _prepareContext(o) {
     const c = await super._prepareContext(o), a = this.document, s = a.system, m = leer(), activa = m.historia === a.id;
@@ -219,7 +219,7 @@ export class HojaHistoria extends Comun(ActorSheetV2) {
 const TIPOS = { rol: "Rol", objeto: "Objeto", pista: "Pista", reaccion: "Reacción", localizacion: "Localización", efecto: "Efecto negativo" };
 export class HojaObjeto extends Comun(ItemSheetV2) {
   static DEFAULT_OPTIONS = { classes: ["cb-objeto"], position: { width: 560, height: 620 }, window: { icon: "fa-solid fa-note-sticky" } };
-  static PARTS = { hoja: { template: `${RUTA}/templates/objeto.hbs`, scrollable: [".cb-pagina"] } };
+  static PARTS = { hoja: { template: `${RUTA}/templates/objeto.hbs`, scrollable: [""] } };
   async _prepareContext(o) {
     const c = await super._prepareContext(o), i = this.document, s = i.system;
     const interruptores = { reaccion: { voluntario: "El Jugador decide si hace el Chequeo", desventaja: "El Chequeo es con Desventaja", pierdeObjeto: "El PJ pierde su Objeto", borraPista: "Se borra una Pista sin descubrir" }, efecto: { condicional: "Solo cuando la situación tenga que ver", siguiente: "Desaparece tras el siguiente Chequeo afectado" } }[i.type] ?? {};

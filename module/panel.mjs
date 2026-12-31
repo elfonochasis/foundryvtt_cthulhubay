@@ -34,7 +34,7 @@ class Mesa extends HandlebarsApplicationMixin(ApplicationV2) {
       historia: () => (historiaActiva() ? historiaActiva().sheet.render({ force: true }) : game.packs.get(`${ID}.historias`)?.render({ force: true }))
     }
   };
-  static PARTS = { mesa: { template: `${RUTA}/templates/mesa.hbs`, scrollable: [".cb-pagina"] } };
+  static PARTS = { mesa: { template: `${RUTA}/templates/mesa.hbs`, scrollable: [""] } };
 
   async _prepareContext() {
     const m = leer(), dj = game.user.isGM, nombre = id => game.actors.get(id)?.name ?? "";
