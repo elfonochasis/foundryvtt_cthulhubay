@@ -1,5 +1,7 @@
 # Cthulhu Bay para Foundry VTT
 
+> **No oficial.** Sistema hecho por un aficionado, sin relación con la editorial. *Cthulhu Bay* y sus textos pertenecen a sus autores y editoriales; para jugar necesitas los manuales originales. El sistema lo recuerda al iniciar un mundo.
+
 Sistema no oficial en español para **Cthulhu Bay**, el juego de investigación y terror de **Jack Gentile** (Nigredo Press, edición española de Devir). Para **Foundry VTT v14**, compatible con la **v13**.
 
 ![Hoja del investigador y tarjetas de chat](docs/capturas/portada.jpg)
