@@ -29,7 +29,7 @@
     <h2>{{nombre}} <small>{{items.length}}</small>{{#if @root.editable}}<button type="button" class="cb-mini" data-action="nuevoItem" data-tipo="{{tipo}}" aria-label="Añadir a {{nombre}}"><i class="fa-solid fa-plus"></i></button>{{/if}}</h2>
     {{#if nota}}<p class="cb-pie">{{nota}}</p>{{/if}}
     {{#each items}}
-    <details class="cb-entrada {{#if hecho}}hecha{{/if}}" data-item-id="{{id}}" draggable="true">
+    <details data-sync="i{{id}}" class="cb-entrada {{#if hecho}}hecha{{/if}}" data-item-id="{{id}}" draggable="true">
       <summary><img src="{{img}}" alt="" width="28" height="28"><b>{{name}}</b>{{#if hecho}}<em>{{hecho}}</em>{{/if}}</summary>
       <div class="cb-entrada-cuerpo">{{{cuerpo}}}
         <p class="cb-acciones">{{#if accion}}<button type="button" data-action="{{accion}}">{{accionTexto}}</button>{{/if}}{{#if @root.editable}}<button type="button" class="cb-enlace" data-action="abrirItem">Editar</button><button type="button" class="cb-enlace" data-action="borrarItem">Borrar</button>{{/if}}</p>
