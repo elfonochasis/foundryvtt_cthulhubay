@@ -306,3 +306,8 @@
 #cb-visor .cb-reloj { width: 40px; height: 40px; } #cb-visor b { font: 22px/1 var(--rotulo); } #cb-visor:hover { background: var(--faro); }
 
 @media (prefers-reduced-motion: reduce) { .cb-agua, .cb-reloj path, .cb-precio { transition: none; } .cb-tirar:hover:not(:disabled) .cb-precio { rotate: 0deg; } }
+
+/* Texto largo de un <prose-mirror toggled> cerrado: que crezca con la hoja en vez de quedarse en un recuadro con su propio scroll. */
+prose-mirror.inactive { height: auto; overflow: visible; }
+prose-mirror.inactive > .editor-content { position: relative; height: auto; overflow: visible; inset: auto; }
+prose-mirror.active { min-height: 260px; }
