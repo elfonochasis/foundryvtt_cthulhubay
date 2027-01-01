@@ -5,6 +5,7 @@ import { prepararPJ } from "./creacion.mjs";
 import { DJ, comoDJ, leer, nota } from "./mesa.mjs";
 import { t as tr, registraDatos } from "./i18n.mjs";
 
+import { delFormulario, enFila } from "./guardado.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2, ItemSheetV2 } = foundry.applications.sheets;
 const enriquecer = (t, doc) => foundry.applications.ux.TextEditor.implementation.enrichHTML(t ?? "", { relativeTo: doc, secrets: doc.isOwner });
@@ -13,6 +14,8 @@ const confirmar = async (titulo, texto) => foundry.applications.api.DialogV2.con
 
 /** Lo común a todas las hojas: listas de system que se editan campo a campo, objetos incrustados y permiso de edición. */
 const Comun = Base => class extends HandlebarsApplicationMixin(Base) {
+  /** Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar. */
+  _processFormData(ev, form, fd) { return delFormulario(this, super._processFormData(ev, form, fd)); }
   static DEFAULT_OPTIONS = {
     classes: [ID, "cb-hoja"], window: { resizable: true }, form: { submitOnChange: true, closeOnSubmit: false },
     actions: { abrirItem: Comun.abrirItem, borrarItem: Comun.borrarItem }
@@ -27,14 +30,17 @@ const Comun = Base => class extends HandlebarsApplicationMixin(Base) {
     this.element.dataset.cb = "1";
     this.element.addEventListener("change", ev => {
       const { lista, i, clave, pregunta } = ev.target.dataset, valor = ev.target.type === "checkbox" ? ev.target.checked : ev.target.value;
-      if (pregunta !== undefined) this.document.cambiarEnLista("system.preguntas", Number(pregunta), { respuesta: valor });
+      if (pregunta !== undefined) enFila(this.document, () => this.document.cambiarEnLista("system.preguntas", Number(pregunta), { respuesta: valor }));
       else if (lista) this.cambiarLista(lista, Number(i), clave ? { [clave]: valor } : valor);
     });
   }
+  /** En fila y leyendo dentro: dos cambios seguidos en la misma lista (o un cambio y un «añadir») no se pisan. */
   cambiarLista(ruta, i, dato) {
-    const l = foundry.utils.deepClone(foundry.utils.getProperty(this.document._source, ruta));
-    l[i] = typeof dato === "object" ? { ...l[i], ...dato } : dato;
-    return this.document.update({ [ruta]: l });
+    return enFila(this.document, () => {
+      const l = foundry.utils.deepClone(foundry.utils.getProperty(this.document._source, ruta)); if (i >= l.length) return;
+      l[i] = typeof dato === "object" ? { ...l[i], ...dato } : dato;
+      return this.document.update({ [ruta]: l });
+    });
   }
   async _onDropActor() {} // Un actor soltado aquí solo le interesa a la Historia.
 };
@@ -149,8 +155,8 @@ export class HojaHistoria extends Comun(ActorSheetV2) {
         const system = { historia, ...(t === "pista" ? { opciones: ["", "", ""] } : t === "rol" ? { objetos: ["", ""], preguntas: [{}, {}] } : {}) };
         this.document.createEmbeddedDocuments("Item", [{ name: NUEVO[t], type: t, system }], { renderSheet: true });
       },
-      nuevaPregunta() { this.document.update({ "system.preguntas": [...this.document.system.preguntas, ""] }); },
-      quitarPregunta(_ev, el) { this.document.update({ "system.preguntas": this.document.system.preguntas.filter((_, i) => i !== Number(el.dataset.i)) }); },
+      nuevaPregunta() { return enFila(this.document, () => this.document.update({ "system.preguntas": [...this.document._source.system.preguntas, ""] })); },
+      quitarPregunta(_ev, el) { const n = Number(el.dataset.i); return enFila(this.document, () => this.document.update({ "system.preguntas": this.document._source.system.preguntas.filter((_, i) => i !== n) })); },
       async abrirPNJ(_ev, el) { (await fromUuid(el.dataset.uuid))?.sheet.render({ force: true }); },
       quitarPNJ(_ev, el) { this.document.update({ "system.pnjs": this.document.system.pnjs.filter((_, i) => i !== Number(el.dataset.i)) }); },
       alternarTabla(_ev, el) {
