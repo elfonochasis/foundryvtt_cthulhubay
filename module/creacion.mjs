@@ -2,6 +2,7 @@
 import { ID, RECURSOS, REPARTO, RUTA } from "./config.mjs";
 import { dialogo } from "./chequeo.mjs";
 import { historiaActiva, leer } from "./mesa.mjs";
+import { t as tr } from "./i18n.mjs";
 
 async function rolesDisponibles() {
   const h = historiaActiva(), propios = h?.items.filter(i => i.type === "rol") ?? [];
@@ -24,8 +25,8 @@ export async function prepararPJ(actor) {
     }))
   };
   const content = await foundry.applications.handlebars.renderTemplate(`${RUTA}/templates/dialogo-creacion.hbs`, datos);
-  const fd = await dialogo("Preparar PJ", content, [{
-    action: "si", label: "Empezar", icon: "fa-solid fa-check", default: true,
+  const fd = await dialogo(tr("cthulhubay.UI.PrepararPj"), content, [{
+    action: "si", label: tr("cthulhubay.UI.Empezar"), icon: "fa-solid fa-check", default: true,
     callback: (_e, b) => {
       const f = b.form, i = Number(f.elements.rol?.value ?? -1), bloque = f.querySelector(`[data-rol="${i}"]`);
       return {

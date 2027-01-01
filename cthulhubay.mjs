@@ -6,11 +6,12 @@ import { abrirChequeo, abrirRecuperacion, activarReaccion, entregarPista, prepar
 import { HojaHistoria, HojaInvestigador, HojaObjeto, HojaPNJ } from "./module/hojas.mjs";
 import { abrirMesa, refrescar, reloj } from "./module/panel.mjs";
 import { registrarSoporte } from "./module/soporte.mjs";
+import { t as tr, D } from "./module/i18n.mjs";
 
-registrarSoporte({ id: ID, tipo: "system", titulo: "Cthulhu Bay", repo: "https://github.com/elfonochasis/foundryvtt_cthulhubay" });
+registrarSoporte({ id: ID, tipo: "system", titulo: D("cthulhubay.Datos._.CthulhuBay", "Cthulhu Bay"), repo: "https://github.com/elfonochasis/foundryvtt_cthulhubay" });
 
 Hooks.once("init", () => {
-  const conMiPJ = fn => (...args) => { const a = miPJ(); return a ? fn(a, ...args) : ui.notifications.warn("Selecciona el token de un PJ o asigna un personaje a tu usuario."); };
+  const conMiPJ = fn => (...args) => { const a = miPJ(); return a ? fn(a, ...args) : ui.notifications.warn(tr("cthulhubay.UI.SeleccionaElTokenDeUnPj")); };
   game.cthulhubay = { abrirMesa, entregarPista, activarReaccion, chequeo: conMiPJ(abrirChequeo), recuperacion: conMiPJ(abrirRecuperacion) };
 
   CONFIG.Actor.documentClass = CBActor;
@@ -22,12 +23,12 @@ Hooks.once("init", () => {
 
   const { DocumentSheetConfig } = foundry.applications.apps;
   const hoja = (doc, clase, types, label) => DocumentSheetConfig.registerSheet(doc, ID, clase, { types, makeDefault: true, label });
-  hoja(Actor, HojaInvestigador, ["investigador"], "Cthulhu Bay: investigador");
-  hoja(Actor, HojaPNJ, ["pnj"], "Cthulhu Bay: PNJ");
-  hoja(Actor, HojaHistoria, ["historia"], "Cthulhu Bay: Historia");
-  hoja(Item, HojaObjeto, Object.keys(ITEMS), "Cthulhu Bay: ficha");
+  hoja(Actor, HojaInvestigador, ["investigador"], tr("cthulhubay.UI.CthulhuBayInvestigador"));
+  hoja(Actor, HojaPNJ, ["pnj"], tr("cthulhubay.UI.CthulhuBayPnj"));
+  hoja(Actor, HojaHistoria, ["historia"], tr("cthulhubay.UI.CthulhuBayHistoria"));
+  hoja(Item, HojaObjeto, Object.keys(ITEMS), tr("cthulhubay.UI.CthulhuBayFicha"));
 
-  for (const [r, name] of [["fisico", "Sin Físico"], ["autocontrol", "Sin Autocontrol"]]) {
+  for (const [r, name] of [["fisico", tr("cthulhubay.UI.SinFisico")], ["autocontrol", tr("cthulhubay.UI.SinAutocontrol")]]) {
     const estado = { id: `${ID}-${r}`, name, img: icono(r === "fisico" ? "agotado" : "autocontrol") };
     if (Array.isArray(CONFIG.statusEffects)) CONFIG.statusEffects.push(estado); // v13
     else CONFIG.statusEffects[estado.id] = estado;
@@ -35,16 +36,16 @@ Hooks.once("init", () => {
 
   game.settings.register(ID, "mesa", { scope: "world", config: false, type: Object, default: VACIA, onChange: refrescar });
   game.settings.register(ID, "superarInicial", {
-    scope: "world", config: true, type: Boolean, default: false, name: "Recuperar por encima del dado asignado",
-    hint: "El manual no dice si una escena de recuperación puede subir un Recurso más allá del Tamaño con el que empezó. Desactivado, ese es el tope; activado, el tope es d8."
+    scope: "world", config: true, type: Boolean, default: false, name: tr("cthulhubay.UI.RecuperarPorEncimaDelDadoAsignado"),
+    hint: tr("cthulhubay.UI.ElManualNoDiceSiUna")
   });
-  game.settings.register(ID, "visor", { scope: "client", config: true, type: Boolean, default: true, name: "Reloj del Abismo a la vista", hint: "Muestra arriba el reloj, los PR y las Pistas mientras hay una Historia activa.", onChange: refrescar });
+  game.settings.register(ID, "visor", { scope: "client", config: true, type: Boolean, default: true, name: tr("cthulhubay.UI.RelojDelAbismoALaVista"), hint: tr("cthulhubay.UI.MuestraArribaElRelojLosPr"), onChange: refrescar });
 
-  game.keybindings.register(ID, "mesa", { name: "Abrir la mesa", hint: "Hoja de Pistas, Reloj del Abismo y Epílogo", editable: [{ key: "KeyM", modifiers: ["Shift"] }], onDown: () => { abrirMesa(); return true; } });
+  game.keybindings.register(ID, "mesa", { name: tr("cthulhubay.UI.AbrirLaMesa"), hint: tr("cthulhubay.UI.HojaDePistasRelojDelAbismo"), editable: [{ key: "KeyM", modifiers: ["Shift"] }], onDown: () => { abrirMesa(); return true; } });
 
   Handlebars.registerHelper("cbReloj", n => reloj(n));
   Handlebars.registerHelper("cbNulo", v => v === null || v === undefined);
-  Handlebars.registerHelper("cbLeer", k => (game.user.isGM ? `<button type="button" class="cb-enlace" data-action="leer" data-k="${k}">Leer en el chat</button>` : ""));
+  Handlebars.registerHelper("cbLeer", k => (game.user.isGM ? `<button type="button" class="cb-enlace" data-action="leer" data-k="${k}">${tr("cthulhubay.UI.LeerEnElChat")}</button>` : ""));
   return foundry.applications.handlebars.loadTemplates([`${RUTA}/templates/botones.hbs`]);
 });
 
@@ -54,5 +55,5 @@ for (const h of ["updateActor", "createActor", "deleteActor"]) Hooks.on(h, a => 
 
 Hooks.on("getSceneControlButtons", controles => {
   const t = controles.tokens?.tools;
-  if (t) t.cbMesa = { name: "cbMesa", title: "La mesa", icon: "fa-solid fa-folder-open", order: 90, button: true, visible: true, onChange: () => abrirMesa() };
+  if (t) t.cbMesa = { name: "cbMesa", title: tr("cthulhubay.UI.LaMesa"), icon: "fa-solid fa-folder-open", order: 90, button: true, visible: true, onChange: () => abrirMesa() };
 });

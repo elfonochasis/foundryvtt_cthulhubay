@@ -3,18 +3,19 @@ import { ID, RECURSOS, RUTA } from "./config.mjs";
 import { nombreRecurso, pjs } from "./documentos.mjs";
 import { abrirChequeo, activarReaccion, borrarPista, entregarPista } from "./chequeo.mjs";
 import { DJ, comoDJ, hayTension, historiaActiva, leer, pedir, puedeDesentranar, valorInvestigacion } from "./mesa.mjs";
+import { t } from "./i18n.mjs";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 
 /** El Reloj del Abismo dibujado: cuatro cuadrantes que se llenan de agua. */
 export function reloj(n = 0) {
   const c = ["M50 50V8A42 42 0 0 1 92 50Z", "M50 50H92A42 42 0 0 1 50 92Z", "M50 50V92A42 42 0 0 1 8 50Z", "M50 50H8A42 42 0 0 1 50 8Z"];
-  return `<svg class="cb-reloj" viewBox="0 0 100 100" role="img" aria-label="Reloj del Abismo: ${n} de 4">${c.map((d, i) => `<path d="${d}" class="${i < n ? "lleno" : ""}"/>`).join("")}<path class="cruz" d="M50 4 50.6 96M4 50.4 96 49.6"/><circle cx="50" cy="50" r="42.5"/><circle class="fino" cx="50" cy="50" r="46.5"/></svg>`;
+  return `<svg class="cb-reloj" viewBox="0 0 100 100" role="img" aria-label="${t("cthulhubay.UI.RelojDelAbismoNDe4", { n })}">${c.map((d, i) => `<path d="${d}" class="${i < n ? "lleno" : ""}"/>`).join("")}<path class="cruz" d="M50 4 50.6 96M4 50.4 96 49.6"/><circle cx="50" cy="50" r="42.5"/><circle class="fino" cx="50" cy="50" r="46.5"/></svg>`;
 }
 
 class Mesa extends HandlebarsApplicationMixin(ApplicationV2) {
   static DEFAULT_OPTIONS = {
-    id: "cb-mesa", classes: [ID, "cb-hoja", "cb-mesa"], tag: "div", window: { title: "La mesa", icon: "fa-solid fa-folder-open", resizable: true }, position: { width: 720, height: 780 },
+    id: "cb-mesa", classes: [ID, "cb-hoja", "cb-mesa"], tag: "div", window: { title: "cthulhubay.UI.LaMesa", icon: "fa-solid fa-folder-open", resizable: true }, position: { width: 720, height: 780 },
     actions: {
       desentranar: () => pedir("desentranar"),
       usar(_e, el) { pedir("usarPista", { id: el.dataset.id, usada: el.getAttribute("aria-pressed") !== "true" }); },
@@ -48,7 +49,7 @@ class Mesa extends HandlebarsApplicationMixin(ApplicationV2) {
       pistas: m.pistas.map((p, i) => ({ ...p, n: i + 1, deNombre: nombre(p.de), soloNombre: nombre(p.soloDe), puedeSolo: !!p.de && (dj || game.actors.get(p.de)?.isOwner), eliminable: m.pendiente.pistas > 0 && !p.tachada })),
       huecos: Array.from({ length: Math.max(0, Math.min(20, m.pistas.length ? m.pistas.length + 2 : 5) - m.pistas.length) }, (_, i) => m.pistas.length + i + 1),
       pagos: m.pendiente.pjs.map(id => game.actors.get(id)).filter(Boolean).map(a => ({ id: a.id, nombre: a.name, mio: a.isOwner, recursos: Object.keys(RECURSOS).filter(r => a.system.recursos[r].value).map(r => ({ r, nombre: nombreRecurso(r), dado: a.system.recursos[r].value })) })),
-      reparto: pjs().map(a => ({ id: a.id, nombre: a.name, img: a.img, rol: a.system.rol.nombre, creado: a.system.creado, recursos: Object.entries(RECURSOS).map(([k, r]) => ({ k, nombre: r.nombre, dado: a.system.recursos[k].value })), marcas: [a.system.rol.marcado && "rol", a.system.objeto.perdido ? "sin Objeto" : a.system.objeto.marcado && "Objeto"].filter(Boolean).join(", ") })),
+      reparto: pjs().map(a => ({ id: a.id, nombre: a.name, img: a.img, rol: a.system.rol.nombre, creado: a.system.creado, recursos: Object.entries(RECURSOS).map(([k, r]) => ({ k, nombre: r.nombre, dado: a.system.recursos[k].value })), marcas: [a.system.rol.marcado && "rol", a.system.objeto.perdido ? t("cthulhubay.UI.SinObjeto2") : a.system.objeto.marcado && "Objeto"].filter(Boolean).join(", ") })),
       epilogo: e && {
         exito: e.exito, decision: e.decision,
         filas: e.orden.map((id, i) => {
@@ -93,7 +94,7 @@ function pintarVisor() {
   }
   const vivas = m.pistas.filter(p => !p.tachada).length;
   el.innerHTML = `${reloj(m.reloj)}<span><b>${m.pr}</b> PR</span><span><b>${vivas}</b> ${vivas === 1 ? "Pista" : "Pistas"}</span>`;
-  el.dataset.tooltip = m.nombre ? `${foundry.utils.escapeHTML(m.nombre)}. Abrir la mesa` : "Abrir la mesa";
+  el.dataset.tooltip = m.nombre ? t("cthulhubay.UI.NombreAbrirLaMesa", { nombre: foundry.utils.escapeHTML(m.nombre) }) : t("cthulhubay.UI.AbrirLaMesa");
 }
 export function refrescar() {
   if (!game.ready) return;

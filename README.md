@@ -16,6 +16,8 @@ https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/s
 
 Cada commit en `main` publica una versión nueva y Foundry avisa de la actualización.
 
+La [wiki](https://github.com/elfonochasis/foundryvtt_cthulhubay/wiki) explica cómo se usa el sistema en Foundry: la hoja, las tiradas, las herramientas del director y los ajustes.
+
 ## Empezar una partida
 
 1. Importa una Historia del compendio **Historias** (arrástrala a la pestaña Actores) y pulsa **Activar esta Historia**.
@@ -78,6 +80,10 @@ game.cthulhubay.abrirMesa();
 - **Huir en el Epílogo:** si se acierta al Desentrañar y los PJs deciden huir, el manual no da resultados aparte. Se anota la decisión y se usan los del acierto.
 - **Chequeos del Epílogo:** solo deciden el destino; no bajan dados ni dan PR.
 - **Preguntas sin «una vez por Historia»:** se pueden usar más de una vez.
+
+## Traducir
+
+Todo el texto del sistema está en `lang/es.json`. Para traducirlo, copia ese archivo como `lang/xx.json` (con el código del idioma), traduce los textos sin tocar las claves ni lo que va entre llaves, como `{nombre}`, y añádelo a `languages` en `system.json`. Los pasos y detalles están en la [wiki](https://github.com/elfonochasis/foundryvtt_cthulhubay/wiki/Traducir). Las traducciones son bienvenidas como *pull request*.
 
 ## Soporte
 

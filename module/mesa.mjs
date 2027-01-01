@@ -4,6 +4,7 @@
  */
 import { EPILOGO, ID, MAX_PISTAS, PR_POR_COMPRA, RECURSOS, RUTA } from "./config.mjs";
 import { nombreRecurso, pjs } from "./documentos.mjs";
+import { t as tr } from "./i18n.mjs";
 
 export const VACIA = {
   historia: "", nombre: "", preguntas: [], conclusiones: [], fase: "investigacion", reloj: 0, avanceReaccion: false, pr: 0,
@@ -36,7 +37,7 @@ export async function repintar(mensaje, cambios) {
   const content = await foundry.applications.handlebars.renderTemplate(`${RUTA}/templates/chat-${tipo}.hbs`, nuevos);
   return mensaje.update({ content, [`flags.${ID}.datos`]: nuevos });
 }
-export const nota = (titulo, texto, { actor = null, alias = "Cthulhu Bay", ...extra } = {}) => crearTarjeta("nota", { titulo, texto, actor: actor?.id ?? "", ...extra }, { alias, actor });
+export const nota = (titulo, texto, { actor = null, alias = tr("cthulhubay.Datos._.CthulhuBay"), ...extra } = {}) => crearTarjeta("nota", { titulo, texto, actor: actor?.id ?? "", ...extra }, { alias, actor });
 
 /* ---------- Escritura (cliente del DJ) ---------- */
 
@@ -58,18 +59,18 @@ function avanzarReloj(m, avisos, motivo) {
   if (m.reloj >= 4) return;
   m.reloj++;
   const lleno = m.reloj === 4, cuadrante = m.reloj;
-  avisos.push(() => nota("El Reloj del Abismo avanza", motivo, {
-    reloj: cuadrante, detalle: lleno ? "El reloj se completa: hay que Desentrañar el misterio. No hace falta tirar: las conclusiones son correctas, pero ya es tarde." : `Cuadrante ${cuadrante} de 4.`
+  avisos.push(() => nota(tr("cthulhubay.UI.ElRelojDelAbismoAvanza"), motivo, {
+    reloj: cuadrante, detalle: lleno ? tr("cthulhubay.UI.ElRelojSeCompletaHayQue") : tr("cthulhubay.UI.CuadranteCuadranteDe4", { cuadrante })
   }));
 }
 
 function apuntarPista(m, avisos, p) {
-  if (m.pistas.length >= MAX_PISTAS) throw new Error("La Hoja de Pistas está completa: 20 es el máximo.");
+  if (m.pistas.length >= MAX_PISTAS) throw new Error(tr("cthulhubay.UI.LaHojaDePistasEstaCompleta"));
   m.pistas.push({ id: foundry.utils.randomID(), ref: "", nombre: "", pregunta: "", texto: "", notas: "", de: "", soloDe: "", usada: false, tachada: false, ...p });
   m.halladas++;
   if (m.halladas % 5 === 0) {
-    avanzarReloj(m, avisos, `Los PJs han obtenido ${m.halladas} Pistas.`);
-    avisos.push(() => nota("Cinco Pistas más", "El DJ activa una Reacción.", { dj: true, botones: [{ cb: "reaccion", texto: "Activar Reacción", para: "dj" }] }));
+    avanzarReloj(m, avisos, tr("cthulhubay.UI.LosPjsHanObtenidoHalladasPistas", { halladas: m.halladas }));
+    avisos.push(() => nota(tr("cthulhubay.UI.CincoPistasMas"), tr("cthulhubay.UI.ElDjActivaUnaReaccion"), { dj: true, botones: [{ cb: "reaccion", texto: tr("cthulhubay.UI.ActivarReaccion"), para: "dj" }] }));
   }
 }
 
@@ -80,21 +81,21 @@ function abrirEpilogo(m, avisos, exito) {
   // Empieza el PJ con menos puntuación en Recursos; los empates, al azar (pág. 13).
   const orden = pjs().map(a => ({ id: a.id, suma: puntos(a), azar: Math.random() })).sort((a, b) => a.suma - b.suma || a.azar - b.azar).map(x => x.id);
   m.epilogo = { exito, decision: "", orden, resultados: {}, sabotajes: [] };
-  avisos.push(() => nota("El Epílogo", exito
-    ? "El DJ da dos opciones: intervenir para detener lo que está sucediendo o huir en el último momento posible."
-    : "El DJ precipita los acontecimientos y ofrece una oportunidad de escapar por los pelos, pero no de cambiar el curso de las cosas: ya es tarde.",
-  { detalle: `Por turnos, cada PJ hace un Chequeo de autocontrol y otro de físico: ${orden.map(id => game.actors.get(id)?.name).join(", ")}.`, botones: [{ cb: "mesa", texto: "Abrir la mesa" }] }));
+  avisos.push(() => nota(tr("cthulhubay.UI.ElEpilogo"), exito
+    ? tr("cthulhubay.UI.ElDjDaDosOpcionesIntervenir")
+    : tr("cthulhubay.UI.ElDjPrecipitaLosAcontecimientosY"),
+  { detalle: tr("cthulhubay.UI.PorTurnosCadaPjHaceUn", { p: orden.map(id => game.actors.get(id)?.name).join(", ") }), botones: [{ cb: "mesa", texto: tr("cthulhubay.UI.AbrirLaMesa") }] }));
 }
 
 const actorDe = (id, usuario) => {
   const a = game.actors.get(id);
-  if (a?.type !== "investigador") throw new Error("Ese PJ no existe.");
-  if (usuario && !usuario.isGM && !a.testUserPermission(usuario, "OWNER")) throw new Error("Ese PJ no es tuyo.");
+  if (a?.type !== "investigador") throw new Error(tr("cthulhubay.UI.EsePjNoExiste"));
+  if (usuario && !usuario.isGM && !a.testUserPermission(usuario, "OWNER")) throw new Error(tr("cthulhubay.UI.EsePjNoEsTuyo"));
   return a;
 };
-const recursoValido = r => { if (!(r in RECURSOS)) throw new Error("Recurso desconocido."); return r; };
+const recursoValido = r => { if (!(r in RECURSOS)) throw new Error(tr("cthulhubay.UI.RecursoDesconocido")); return r; };
 const corto = (t, n = 2000) => String(t ?? "").slice(0, n);
-const pistaDe = (m, id) => { const p = m.pistas.find(p => p.id === id); if (!p) throw new Error("Esa Pista ya no está en la hoja."); return p; };
+const pistaDe = (m, id) => { const p = m.pistas.find(p => p.id === id); if (!p) throw new Error(tr("cthulhubay.UI.EsaPistaYaNoEstaEn")); return p; };
 
 /** Lo que puede pedir cualquiera de la mesa. El segundo argumento es quien lo pide; en v13 llega vacío y no se puede comprobar. */
 const PUBLICAS = {
@@ -104,9 +105,9 @@ const PUBLICAS = {
   /** El jugador elige una de las respuestas de la Pista que le ha dado el DJ. */
   async elegirPista({ mensaje, opcion }) {
     const msg = game.messages.get(mensaje), d = msg?.flags[ID]?.datos;
-    if (msg?.flags[ID]?.tipo !== "pista" || !d.opciones[opcion]) throw new Error("Esa Pista ya no está disponible.");
+    if (msg?.flags[ID]?.tipo !== "pista" || !d.opciones[opcion]) throw new Error(tr("cthulhubay.UI.EsaPistaYaNoEstaDisponible"));
     await cambiar((m, avisos) => {
-      if (game.messages.get(mensaje).flags[ID].datos.elegida !== null || m.pistas.some(p => p.mensaje === mensaje)) throw new Error("Esta Pista ya está anotada.");
+      if (game.messages.get(mensaje).flags[ID].datos.elegida !== null || m.pistas.some(p => p.mensaje === mensaje)) throw new Error(tr("cthulhubay.UI.EstaPistaYaEstaAnotada"));
       apuntarPista(m, avisos, { ref: d.ref, nombre: d.nombre, pregunta: d.pregunta, texto: d.opciones[opcion], de: d.actor, mensaje });
     });
     await repintar(msg, { elegida: opcion });
@@ -122,13 +123,13 @@ const PUBLICAS = {
     actorDe(actor, usuario);
     await cambiar(m => {
       const p = pistaDe(m, id);
-      if (p.soloDe !== actor) throw new Error("Esa Pista la conoce alguien más.");
+      if (p.soloDe !== actor) throw new Error(tr("cthulhubay.UI.EsaPistaLaConoceAlguienMas"));
       Object.assign(p, { tachada: true, usada: false });
     });
   },
   /** Tras fallar al Desentrañar hay que eliminar dos Pistas a elección de los Jugadores. */
   eliminarPista: ({ id }) => cambiar(m => {
-    if (!m.pendiente.pistas) throw new Error("No hay Pistas pendientes de eliminar.");
+    if (!m.pendiente.pistas) throw new Error(tr("cthulhubay.UI.NoHayPistasPendientesDeEliminar"));
     const p = pistaDe(m, id);
     if (p.tachada) return;
     Object.assign(p, { tachada: true, usada: false });
@@ -139,9 +140,9 @@ const PUBLICAS = {
     recursoValido(recurso);
     if (!a.system.recursos[recurso].value) throw new Error(`${a.name} ya tiene ${nombreRecurso(recurso)} a 0.`);
     await cambiar((m, avisos) => {
-      if (!m.pendiente.pjs.includes(actor)) throw new Error(`${a.name} no tiene nada pendiente.`);
+      if (!m.pendiente.pjs.includes(actor)) throw new Error(tr("cthulhubay.UI.NameNoTieneNadaPendiente", { name: a.name }));
       m.pendiente.pjs = m.pendiente.pjs.filter(x => x !== actor);
-      avisos.push(() => nota(a.name, `Reduce ${nombreRecurso(recurso)} en un Tamaño.`, { actor: a }));
+      avisos.push(() => nota(a.name, tr("cthulhubay.UI.ReduceRecursoEnUnTamano", { recurso: nombreRecurso(recurso) }), { actor: a }));
     });
     await a.perder(recurso);
   },
@@ -160,7 +161,7 @@ const PUBLICAS = {
     for (const [r, n] of Object.entries(veces)) {
       let v = a.system.recursos[r].value;
       for (let i = 0; i < n; i++) {
-        if (v >= a.tope(r)) throw new Error(`${nombreRecurso(r)} no puede subir más.`);
+        if (v >= a.tope(r)) throw new Error(tr("cthulhubay.UI.RNoPuedeSubirMas", { r: nombreRecurso(r) }));
         v = v === 0 ? 4 : v + 2;
       }
       cambios[`system.recursos.${r}.value`] = v;
@@ -168,12 +169,12 @@ const PUBLICAS = {
     }
     for (const id of quitar) hechos.push(`desaparece «${a.items.get(id).name}»`);
     await cambiar((m, avisos) => {
-      if (m.fase !== "investigacion") throw new Error("En el Epílogo ya no hay escenas de recuperación.");
-      if (m.pr < coste) throw new Error(`Hacen falta ${coste} PR y el fondo común tiene ${m.pr}.`);
+      if (m.fase !== "investigacion") throw new Error(tr("cthulhubay.UI.EnElEpilogoYaNoHay"));
+      if (m.pr < coste) throw new Error(tr("cthulhubay.UI.HacenFaltaCostePrYEl", { coste, pr: m.pr }));
       m.pr -= coste;
       const lista = new Intl.ListFormat("es", { type: "conjunction" }).format(hechos);
-      avisos.push(() => nota("Escena de recuperación", corto(relato), { actor: a, alias: a.name, detalle: `${lista ? `${lista[0].toUpperCase()}${lista.slice(1)}. ` : ""}Gasto: ${coste} PR.` }));
-      avanzarReloj(m, avisos, "Los PJs han jugado una escena de recuperación.");
+      avisos.push(() => nota(tr("cthulhubay.UI.EscenaDeRecuperacion"), corto(relato), { actor: a, alias: a.name, detalle: `${lista ? `${lista[0].toUpperCase()}${lista.slice(1)}. ` : ""}Gasto: ${coste} PR.` }));
+      avanzarReloj(m, avisos, tr("cthulhubay.UI.LosPjsHanJugadoUnaEscena"));
     });
     if (hechos.length) {
       await a.update(cambios);
@@ -184,34 +185,34 @@ const PUBLICAS = {
   /** Pregunta del médico herbolario: un Tamaño de Autocontrol propio por uno de Físico de otro PJ. */
   async sanar({ actor, objetivo }, usuario) {
     const a = actorDe(actor, usuario), b = actorDe(objetivo);
-    if (a === b || !a.system.preguntas.some(q => q.accion === "sanar")) throw new Error("No puedes hacer eso.");
-    if (!a.system.recursos.autocontrol.value) throw new Error("No te queda Autocontrol que perder.");
-    if (!b.recuperable("fisico")) throw new Error(`${b.name} no puede recuperar más Físico.`);
+    if (a === b || !a.system.preguntas.some(q => q.accion === "sanar")) throw new Error(tr("cthulhubay.UI.NoPuedesHacerEso"));
+    if (!a.system.recursos.autocontrol.value) throw new Error(tr("cthulhubay.UI.NoTeQuedaAutocontrolQuePerder"));
+    if (!b.recuperable("fisico")) throw new Error(tr("cthulhubay.UI.NameNoPuedeRecuperarMasFisico", { name: b.name }));
     await a.perder("autocontrol");
     await b.recuperar("fisico");
-    await nota(a.name, `Pierde un Tamaño de Autocontrol para que ${b.name} recupere un Tamaño de Físico.`, { actor: a });
+    await nota(a.name, tr("cthulhubay.UI.PierdeUnTamanoDeAutocontrolPara", { name: b.name }), { actor: a });
   },
 
   /** Durante el Epílogo, dar Desventaja a uno de los dos Chequeos de otro PJ. */
   async sabotaje({ actor, pregunta, objetivo, recurso }, usuario) {
     const a = actorDe(actor, usuario), b = actorDe(objetivo), q = a.system.preguntas[pregunta];
-    if (a === b || q?.accion !== "sabotaje" || !["fisico", "autocontrol"].includes(recurso)) throw new Error("No puedes hacer eso.");
+    if (a === b || q?.accion !== "sabotaje" || !["fisico", "autocontrol"].includes(recurso)) throw new Error(tr("cthulhubay.UI.NoPuedesHacerEso"));
     await cambiar((m, avisos) => {
-      if (m.fase !== "epilogo") throw new Error("Solo se puede durante el Epílogo.");
-      if (m.epilogo.sabotajes.some(s => s.de === actor)) throw new Error("Ya lo has usado en este Epílogo.");
+      if (m.fase !== "epilogo") throw new Error(tr("cthulhubay.UI.SoloSePuedeDuranteElEpilogo"));
+      if (m.epilogo.sabotajes.some(s => s.de === actor)) throw new Error(tr("cthulhubay.UI.YaLoHasUsadoEnEste"));
       if (m.epilogo.resultados[objetivo]?.[recurso] !== undefined) throw new Error(`${b.name} ya ha hecho ese Chequeo.`);
       m.epilogo.sabotajes.push({ de: actor, a: objetivo, recurso });
-      avisos.push(() => nota(a.name, `${b.name} hará su Chequeo de ${nombreRecurso(recurso)} con Desventaja.`, { actor: a }));
+      avisos.push(() => nota(a.name, tr("cthulhubay.UI.NameHaraSuChequeoDeRecurso", { name: b.name, recurso: nombreRecurso(recurso) }), { actor: a }));
     });
   },
 
   /** Apunta un Chequeo del Epílogo y, con los dos hechos, publica el destino del PJ. */
   async epilogo({ actor, recurso, exito }, usuario) {
     const a = actorDe(actor, usuario);
-    if (!["fisico", "autocontrol"].includes(recurso)) throw new Error("Chequeo desconocido.");
+    if (!["fisico", "autocontrol"].includes(recurso)) throw new Error(tr("cthulhubay.UI.ChequeoDesconocido"));
     await cambiar((m, avisos) => {
       const e = m.epilogo;
-      if (!e?.orden.includes(actor)) throw new Error(`${a.name} no participa en este Epílogo.`);
+      if (!e?.orden.includes(actor)) throw new Error(tr("cthulhubay.UI.NameNoParticipaEnEsteEpilogo", { name: a.name }));
       const r = e.resultados[actor] ??= {};
       if (r[recurso] !== undefined) return;
       r[recurso] = !!exito && a.system.recursos[recurso].value > 0;
@@ -220,31 +221,31 @@ const PUBLICAS = {
       const listos = e.orden.filter(id => e.resultados[id]?.fisico !== undefined && e.resultados[id]?.autocontrol !== undefined);
       const ultimo = listos.length === e.orden.length;
       const detalle = ultimo && aciertos ? textos.ultimo : "";
-      avisos.push(() => nota(`El destino de ${a.name}`, textos[aciertos].replace("{trauma}", r.fisico ? "psicológico" : "físico"), { actor: a, alias: a.name, detalle, imagen: a.img }));
-      if (ultimo) avisos.push(() => nota("Cierre del Epílogo", "", { lista: textos.cierre }));
+      avisos.push(() => nota(tr("cthulhubay.UI.ElDestinoDeName", { name: a.name }), textos[aciertos].replace("{trauma}", r.fisico ? "psicológico" : "físico"), { actor: a, alias: a.name, detalle, imagen: a.img }));
+      if (ultimo) avisos.push(() => nota(tr("cthulhubay.UI.CierreDelEpilogo"), "", { lista: textos.cierre }));
     });
   },
 
   /** Desentrañar el misterio: 1d20 por debajo del Valor de Investigación (pág. 11). */
   async desentranar() {
     await cambiar(async (m, avisos) => {
-      if (m.fase !== "investigacion") throw new Error("El misterio ya está Desentrañado.");
-      if (m.pendiente.pistas || m.pendiente.pjs.length) throw new Error("Antes hay que resolver las consecuencias del intento anterior.");
+      if (m.fase !== "investigacion") throw new Error(tr("cthulhubay.UI.ElMisterioYaEstaDesentranado"));
+      if (m.pendiente.pistas || m.pendiente.pjs.length) throw new Error(tr("cthulhubay.UI.AntesHayQueResolverLasConsecuencias"));
       const vi = valorInvestigacion(m);
       if (m.reloj >= 4) {
-        avisos.push(() => nota("Desentrañar el misterio", "El Reloj del Abismo está completo: las conclusiones son correctas, pero ya es tarde."));
+        avisos.push(() => nota(tr("cthulhubay.UI.DesentranarElMisterio"), tr("cthulhubay.UI.ElRelojDelAbismoEstaCompleto")));
         return abrirEpilogo(m, avisos, false);
       }
       const roll = await new Roll("1d20").evaluate();
       const exito = roll.total < vi;
-      let texto = "Vuestras suposiciones son correctas.";
-      if (!exito && m.unaSesion) texto = "Vuestras deducciones son correctas, pero las cosas se tuercen como si el Reloj del Abismo se hubiera completado.";
-      else if (!exito && m.reloj === 3) texto = "Vuestras suposiciones son correctas, pero la situación se vuelve sombría.";
-      else if (!exito) texto = "El DJ introduce un suceso relevante que permite a los PJs saber que están en el camino equivocado. Eliminad dos Pistas y reducid un Recurso en un Tamaño cada uno.";
-      avisos.push(() => crearTarjeta("desentranar", { total: roll.total, vi, exito, texto }, { rolls: [roll], alias: "Desentrañar el misterio" }));
+      let texto = tr("cthulhubay.UI.VuestrasSuposicionesSonCorrectas");
+      if (!exito && m.unaSesion) texto = tr("cthulhubay.UI.VuestrasDeduccionesSonCorrectasPeroLas");
+      else if (!exito && m.reloj === 3) texto = tr("cthulhubay.UI.VuestrasSuposicionesSonCorrectasPeroLa");
+      else if (!exito) texto = tr("cthulhubay.UI.ElDjIntroduceUnSucesoRelevante");
+      avisos.push(() => crearTarjeta("desentranar", { total: roll.total, vi, exito, texto }, { rolls: [roll], alias: tr("cthulhubay.UI.DesentranarElMisterio") }));
       if (exito) return abrirEpilogo(m, avisos, true);
       if (m.unaSesion) return abrirEpilogo(m, avisos, false);
-      avanzarReloj(m, avisos, "Los PJs han fracasado al Desentrañar el misterio.");
+      avanzarReloj(m, avisos, tr("cthulhubay.UI.LosPjsHanFracasadoAlDesentranar"));
       if (m.reloj >= 4) return abrirEpilogo(m, avisos, false);
       m.pendiente = {
         pistas: Math.min(2, m.pistas.filter(p => !p.tachada).length),
@@ -259,17 +260,17 @@ export const DJ = {
   ajustar: cambios => cambiar(m => Object.assign(m, cambios)),
   decision: decision => cambiar(m => { if (m.epilogo) m.epilogo.decision = decision; }),
   relojPorReaccion: () => cambiar((m, avisos) => {
-    if (m.avanceReaccion) throw new Error("Esta Reacción solo puede avanzar el Reloj una vez por Historia.");
-    if (m.reloj >= 3) throw new Error("Una Reacción no puede completar el último cuadrante.");
+    if (m.avanceReaccion) throw new Error(tr("cthulhubay.UI.EstaReaccionSoloPuedeAvanzarEl"));
+    if (m.reloj >= 3) throw new Error(tr("cthulhubay.UI.UnaReaccionNoPuedeCompletarEl"));
     m.avanceReaccion = true;
-    avanzarReloj(m, avisos, "El DJ usa una Reacción.");
+    avanzarReloj(m, avisos, tr("cthulhubay.UI.ElDjUsaUnaReaccion"));
   }),
   apuntarPista: p => cambiar((m, avisos) => apuntarPista(m, avisos, p)),
   quitarPista: id => cambiar(m => { m.pistas = m.pistas.filter(p => p.id !== id); }),
   alternarTachada: id => cambiar(m => { const p = pistaDe(m, id); p.tachada = !p.tachada; if (p.tachada) p.usada = false; }),
   borrarSinDescubrir: ref => cambiar((m, avisos) => {
     m.borradas.push(ref);
-    avisos.push(() => nota("Una Pista se pierde", "El DJ elimina una Pista que aún no se había descubierto."));
+    avisos.push(() => nota(tr("cthulhubay.UI.UnaPistaSePierde"), tr("cthulhubay.UI.ElDjEliminaUnaPistaQue")));
   }),
   reaccionUsada: id => cambiar(m => { if (id && !m.reacciones.includes(id)) m.reacciones.push(id); }),
   /** Vuelve a la investigación, por si el DJ quiere deshacer un paso. */
@@ -282,12 +283,12 @@ export const DJ = {
     if (limpiarPJs) {
       for (const a of pjs()) await a.update({ "system.rol.marcado": false, "system.objeto.marcado": false, "system.preguntas": a.system.toObject().preguntas.map(q => ({ ...q, usada: false })) });
     }
-    await nota(historia.name, historia.system.introduccion, { imagen: historia.img, detalle: historia.system.advertencias ? `Advertencias de contenido: ${historia.system.advertencias}.` : "", ancha: true });
+    await nota(historia.name, historia.system.introduccion, { imagen: historia.img, detalle: historia.system.advertencias ? tr("cthulhubay.UI.AdvertenciasDeContenidoAdvertencias", { advertencias: historia.system.advertencias }) : "", ancha: true });
   },
   /** El Objeto se marca una vez por sesión; el rol y las preguntas, una por Historia. */
   async nuevaSesion() {
     for (const a of pjs()) if (a.system.objeto.marcado) await a.update({ "system.objeto.marcado": false });
-    await nota("Nueva sesión", "Cada PJ puede volver a marcar su Objeto.");
+    await nota(tr("cthulhubay.UI.NuevaSesion"), tr("cthulhubay.UI.CadaPjPuedeVolverAMarcar2"));
   }
 };
 
@@ -295,7 +296,7 @@ export const DJ = {
 
 export async function atender({ accion, datos }, { user } = {}) {
   try {
-    if (!Object.hasOwn(PUBLICAS, accion)) throw new Error("Acción desconocida.");
+    if (!Object.hasOwn(PUBLICAS, accion)) throw new Error(tr("cthulhubay.UI.AccionDesconocida"));
     // shortcut: v13 no dice quién pregunta, así que allí se confía en la mesa; en v14 llega el usuario y se comprueba.
     await PUBLICAS[accion](datos ?? {}, user?.id ? user : null);
     return { ok: true };
@@ -307,12 +308,12 @@ export async function atender({ accion, datos }, { user } = {}) {
 /** Pide un cambio al DJ activo. Devuelve true si se ha aplicado y avisa si no. */
 export async function pedir(accion, datos = {}) {
   const dj = game.users.activeGM;
-  if (!dj) { ui.notifications.warn("Hace falta que el DJ esté conectado."); return false; }
+  if (!dj) { ui.notifications.warn(tr("cthulhubay.UI.HaceFaltaQueElDjEste")); return false; }
   let r;
   try {
     r = game.user === dj ? await atender({ accion, datos }, { user: game.user }) : await dj.query(`${ID}.mesa`, { accion, datos }, { timeout: 15000 });
-  } catch (e) { r = { ok: false, error: `El DJ no responde (${e.message}).` }; }
-  if (!r?.ok) ui.notifications.warn(r?.error ?? "No se ha podido hacer.");
+  } catch (e) { r = { ok: false, error: tr("cthulhubay.UI.ElDjNoRespondeMessage", { message: e.message }) }; }
+  if (!r?.ok) ui.notifications.warn(r?.error ?? tr("cthulhubay.UI.NoSeHaPodidoHacer"));
   return !!r?.ok;
 }
 /** Igual para las funciones del DJ: avisa del error en vez de lanzarlo. */

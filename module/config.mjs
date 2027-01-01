@@ -1,3 +1,4 @@
+import { registraDatos } from "./i18n.mjs";
 export const ID = "cthulhubay";
 export const RUTA = `systems/${ID}`;
 export const icono = n => `${RUTA}/assets/iconos/${n}.svg`;
@@ -77,3 +78,5 @@ export const EPILOGO = {
     cierre: ["El DJ describe una última imagen aterradora que los PJs supervivientes presencian antes de marcharse o algo que ocurre años más tarde relacionado con estos acontecimientos.", "Los PJs supervivientes representan una breve escena en la que describen algo extraño relacionado con los acontecimientos que les sucederán años más tarde."]
   }
 };
+
+registraDatos({ RECURSOS, AMBITOS, MODOS, ACCIONES_PREGUNTA, RESULTADOS, TABLAS, GENERICAS, EPILOGO });

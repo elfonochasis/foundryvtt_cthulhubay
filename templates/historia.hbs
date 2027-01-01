@@ -1,38 +1,38 @@
 <div class="cb-pagina">
   <header class="cb-portada">
     <img src="{{actor.img}}" alt="" data-action="editImage" data-edit="img">
-    <input class="cb-nombre" type="text" name="name" value="{{source.name}}" aria-label="Título de la Historia" {{disabled (not editable)}}>
-    <label class="cb-linea"><span>Una Historia de</span><input type="text" name="system.autor" value="{{system.autor}}" {{disabled (not editable)}}></label>
+    <input class="cb-nombre" type="text" name="name" value="{{source.name}}" aria-label="{{localize "cthulhubay.UI.TituloDeLaHistoria"}}" {{disabled (not editable)}}>
+    <label class="cb-linea"><span>{{localize "cthulhubay.UI.UnaHistoriaDe"}}</span><input type="text" name="system.autor" value="{{system.autor}}" {{disabled (not editable)}}></label>
   </header>
   <nav class="cb-indice">{{#each indice}}<button type="button" data-action="irA" data-seccion="{{id}}">{{nombre}}</button>{{/each}}</nav>
   {{#if (and esDJ editable)}}<section class="cb-preparar">
-    <p>{{#if activa}}Esta es la Historia activa.{{else}}Al activarla empieza una partida nueva: el Reloj, los PR y la Hoja de Pistas quedan a cero.{{/if}}</p>
-    <button type="button" data-action="empezar">{{#if activa}}Empezarla de nuevo{{else}}Activar esta Historia{{/if}}</button>
+    <p>{{#if activa}}{{localize "cthulhubay.UI.EstaEsLaHistoriaActiva"}}{{else}}{{localize "cthulhubay.UI.AlActivarlaEmpiezaUnaPartidaNueva"}}{{/if}}</p>
+    <button type="button" data-action="empezar">{{#if activa}}{{localize "cthulhubay.UI.EmpezarlaDeNuevo"}}{{else}}{{localize "cthulhubay.UI.ActivarEstaHistoria"}}{{/if}}</button>
   </section>{{/if}}
 
   <section data-seccion="portada" class="cb-dos">
-    <label class="cb-area"><span>Cita</span><textarea name="system.cita" rows="6" {{disabled (not editable)}}>{{system.cita}}</textarea><input type="text" name="system.citaFuente" value="{{system.citaFuente}}" aria-label="Fuente de la cita" {{disabled (not editable)}}></label>
-    <label class="cb-area"><span>Introducción</span><textarea name="system.introduccion" rows="6" {{disabled (not editable)}}>{{system.introduccion}}</textarea></label>
-    <label class="cb-area"><span>Advertencias de contenido {{{cbLeer "advertencias"}}}</span><textarea name="system.advertencias" rows="3" {{disabled (not editable)}}>{{system.advertencias}}</textarea></label>
-    <label class="cb-area"><span>Sugerencias</span><textarea name="system.sugerencias" rows="3" {{disabled (not editable)}}>{{system.sugerencias}}</textarea></label>
+    <label class="cb-area"><span>{{localize "cthulhubay.UI.Cita"}}</span><textarea name="system.cita" rows="6" {{disabled (not editable)}}>{{system.cita}}</textarea><input type="text" name="system.citaFuente" value="{{system.citaFuente}}" aria-label="{{localize "cthulhubay.UI.FuenteDeLaCita"}}" {{disabled (not editable)}}></label>
+    <label class="cb-area"><span>{{localize "cthulhubay.UI.Introduccion"}}</span><textarea name="system.introduccion" rows="6" {{disabled (not editable)}}>{{system.introduccion}}</textarea></label>
+    <label class="cb-area"><span>{{localize "cthulhubay.UI.AdvertenciasDeContenido"}} {{{cbLeer "advertencias"}}}</span><textarea name="system.advertencias" rows="3" {{disabled (not editable)}}>{{system.advertencias}}</textarea></label>
+    <label class="cb-area"><span>{{localize "cthulhubay.UI.Sugerencias"}}</span><textarea name="system.sugerencias" rows="3" {{disabled (not editable)}}>{{system.sugerencias}}</textarea></label>
   </section>
 
   <section data-seccion="jugadores">
-    <h2>Para los Jugadores (y el DJ)</h2>
-    <label class="cb-area"><span>¿Por qué estás aquí? {{{cbLeer "porque"}}}</span><textarea name="system.porque" rows="2" {{disabled (not editable)}}>{{system.porque}}</textarea></label>
-    <h3>Preguntas de la Historia {{#if editable}}<button type="button" class="cb-mini" data-action="nuevaPregunta" aria-label="Añadir pregunta"><i class="fa-solid fa-plus"></i></button>{{/if}}</h3>
-    <ol class="cb-lineas">{{#each system.preguntas}}<li><input type="text" data-lista="system.preguntas" data-i="{{@index}}" value="{{this}}" aria-label="Pregunta {{@index}}" {{disabled (not @root.editable)}}>{{#if @root.editable}}<button type="button" class="cb-mini" data-action="quitarPregunta" data-i="{{@index}}" aria-label="Quitar pregunta"><i class="fa-solid fa-xmark"></i></button>{{/if}}</li>{{/each}}</ol>
+    <h2>{{localize "cthulhubay.UI.ParaLosJugadoresYElDj"}}</h2>
+    <label class="cb-area"><span>{{localize "cthulhubay.UI.PorQueEstasAqui"}} {{{cbLeer "porque"}}}</span><textarea name="system.porque" rows="2" {{disabled (not editable)}}>{{system.porque}}</textarea></label>
+    <h3>{{localize "cthulhubay.UI.PreguntasDeLaHistoria"}} {{#if editable}}<button type="button" class="cb-mini" data-action="nuevaPregunta" aria-label="{{localize "cthulhubay.UI.AnadirPregunta"}}"><i class="fa-solid fa-plus"></i></button>{{/if}}</h3>
+    <ol class="cb-lineas">{{#each system.preguntas}}<li><input type="text" data-lista="system.preguntas" data-i="{{@index}}" value="{{this}}" aria-label="{{localize "cthulhubay.UI.PreguntaIndex" index=@index}}" {{disabled (not @root.editable)}}>{{#if @root.editable}}<button type="button" class="cb-mini" data-action="quitarPregunta" data-i="{{@index}}" aria-label="{{localize "cthulhubay.UI.QuitarPregunta"}}"><i class="fa-solid fa-xmark"></i></button>{{/if}}</li>{{/each}}</ol>
   </section>
 
   {{#each grupos}}
   <section data-seccion="{{tipo}}" class="cb-grupo">
-    <h2>{{nombre}} <small>{{items.length}}</small>{{#if @root.editable}}<button type="button" class="cb-mini" data-action="nuevoItem" data-tipo="{{tipo}}" aria-label="Añadir a {{nombre}}"><i class="fa-solid fa-plus"></i></button>{{/if}}</h2>
+    <h2>{{nombre}} <small>{{items.length}}</small>{{#if @root.editable}}<button type="button" class="cb-mini" data-action="nuevoItem" data-tipo="{{tipo}}" aria-label="{{localize "cthulhubay.UI.AnadirANombre" nombre=nombre}}"><i class="fa-solid fa-plus"></i></button>{{/if}}</h2>
     {{#if nota}}<p class="cb-pie">{{nota}}</p>{{/if}}
     {{#each items}}
     <details data-sync="i{{id}}" class="cb-entrada {{#if hecho}}hecha{{/if}}" data-item-id="{{id}}" draggable="true">
       <summary><img src="{{img}}" alt="" width="28" height="28"><b>{{name}}</b>{{#if hecho}}<em>{{hecho}}</em>{{/if}}</summary>
       <div class="cb-entrada-cuerpo">{{{cuerpo}}}
-        <p class="cb-acciones">{{#if accion}}<button type="button" data-action="{{accion}}">{{accionTexto}}</button>{{/if}}{{#if @root.editable}}<button type="button" class="cb-enlace" data-action="abrirItem">Editar</button><button type="button" class="cb-enlace" data-action="borrarItem">Borrar</button>{{/if}}</p>
+        <p class="cb-acciones">{{#if accion}}<button type="button" data-action="{{accion}}">{{accionTexto}}</button>{{/if}}{{#if @root.editable}}<button type="button" class="cb-enlace" data-action="abrirItem">{{localize "cthulhubay.UI.Editar"}}</button><button type="button" class="cb-enlace" data-action="borrarItem">{{localize "cthulhubay.UI.Borrar"}}</button>{{/if}}</p>
       </div>
     </details>
     {{/each}}
@@ -40,25 +40,25 @@
   {{/each}}
 
   <section data-seccion="dj">
-    <h2>Para el DJ</h2>
-    <h3>Trasfondo {{{cbLeer "trasfondo"}}}</h3><prose-mirror name="system.trasfondo" value="{{system.trasfondo}}" document-uuid="{{actor.uuid}}" collaborate toggled {{disabled (not editable)}}>{{{html.trasfondo}}}</prose-mirror>
-    <h3>Primera escena {{{cbLeer "primeraEscena"}}}</h3><prose-mirror name="system.primeraEscena" value="{{system.primeraEscena}}" document-uuid="{{actor.uuid}}" collaborate toggled {{disabled (not editable)}}>{{{html.primeraEscena}}}</prose-mirror>
+    <h2>{{localize "cthulhubay.UI.ParaElDj"}}</h2>
+    <h3>{{localize "cthulhubay.UI.Trasfondo"}} {{{cbLeer "trasfondo"}}}</h3><prose-mirror name="system.trasfondo" value="{{system.trasfondo}}" document-uuid="{{actor.uuid}}" collaborate toggled {{disabled (not editable)}}>{{{html.trasfondo}}}</prose-mirror>
+    <h3>{{localize "cthulhubay.UI.PrimeraEscena"}} {{{cbLeer "primeraEscena"}}}</h3><prose-mirror name="system.primeraEscena" value="{{system.primeraEscena}}" document-uuid="{{actor.uuid}}" collaborate toggled {{disabled (not editable)}}>{{{html.primeraEscena}}}</prose-mirror>
   </section>
 
   <section data-seccion="pnjs">
-    <h2>PNJs <small>{{pnjs.length}}</small></h2>
-    <ul class="cb-reparto">{{#each pnjs}}<li><button type="button" data-action="abrirPNJ" data-uuid="{{uuid}}" draggable="true"><img src="{{img}}" alt="" width="44" height="44"><span><b>{{nombre}}</b></span></button>{{#if @root.editable}}<button type="button" class="cb-mini" data-action="quitarPNJ" data-i="{{i}}" aria-label="Quitar {{nombre}}"><i class="fa-solid fa-xmark"></i></button>{{/if}}</li>{{else}}<li class="cb-vacio">Arrastra aquí los PNJs de la Historia.</li>{{/each}}</ul>
+    <h2>{{localize "cthulhubay.UI.Pnjs"}} <small>{{pnjs.length}}</small></h2>
+    <ul class="cb-reparto">{{#each pnjs}}<li><button type="button" data-action="abrirPNJ" data-uuid="{{uuid}}" draggable="true"><img src="{{img}}" alt="" width="44" height="44"><span><b>{{nombre}}</b></span></button>{{#if @root.editable}}<button type="button" class="cb-mini" data-action="quitarPNJ" data-i="{{i}}" aria-label="{{localize "cthulhubay.UI.QuitarNombre" nombre=nombre}}"><i class="fa-solid fa-xmark"></i></button>{{/if}}</li>{{else}}<li class="cb-vacio">{{localize "cthulhubay.UI.ArrastraAquiLosPnjsDeLa"}}</li>{{/each}}</ul>
   </section>
 
-  <section data-seccion="contexto"><h2>Contexto</h2><prose-mirror name="system.contexto" value="{{system.contexto}}" document-uuid="{{actor.uuid}}" collaborate toggled {{disabled (not editable)}}>{{{html.contexto}}}</prose-mirror></section>
+  <section data-seccion="contexto"><h2>{{localize "cthulhubay.UI.Contexto"}}</h2><prose-mirror name="system.contexto" value="{{system.contexto}}" document-uuid="{{actor.uuid}}" collaborate toggled {{disabled (not editable)}}>{{{html.contexto}}}</prose-mirror></section>
 
   <section data-seccion="tablas">
-    <h2>Tablas propias</h2>
-    <p class="cb-pie">Algunas Historias cambian la Tabla de Heridas o la de conmoción. Vacías, se usan las del manual.</p>
+    <h2>{{localize "cthulhubay.UI.TablasPropias"}}</h2>
+    <p class="cb-pie">{{localize "cthulhubay.UI.AlgunasHistoriasCambianLaTablaDe"}}</p>
     {{#each tablas}}
-    <h3>{{nombre}} {{#if @root.editable}}<button type="button" class="cb-enlace" data-action="alternarTabla" data-tipo="{{tipo}}">{{#if filas.length}}Volver a la del manual{{else}}Partir de la del manual{{/if}}</button>{{/if}}</h3>
-    {{#if filas.length}}<ol class="cb-filas">{{#each filas}}<li><textarea rows="2" data-lista="system.tablas.{{../tipo}}" data-i="{{@index}}" data-clave="texto" aria-label="Resultado" {{disabled (not @root.editable)}}>{{texto}}</textarea><select data-lista="system.tablas.{{../tipo}}" data-i="{{@index}}" data-clave="accion" aria-label="Efecto automático" {{disabled (not @root.editable)}}>{{selectOptions @root.resultados selected=accion}}</select></li>{{/each}}</ol>{{/if}}
+    <h3>{{nombre}} {{#if @root.editable}}<button type="button" class="cb-enlace" data-action="alternarTabla" data-tipo="{{tipo}}">{{#if filas.length}}{{localize "cthulhubay.UI.VolverALaDelManual"}}{{else}}{{localize "cthulhubay.UI.PartirDeLaDelManual"}}{{/if}}</button>{{/if}}</h3>
+    {{#if filas.length}}<ol class="cb-filas">{{#each filas}}<li><textarea rows="2" data-lista="system.tablas.{{../tipo}}" data-i="{{@index}}" data-clave="texto" aria-label="{{localize "cthulhubay.UI.Resultado"}}" {{disabled (not @root.editable)}}>{{texto}}</textarea><select data-lista="system.tablas.{{../tipo}}" data-i="{{@index}}" data-clave="accion" aria-label="{{localize "cthulhubay.UI.EfectoAutomatico"}}" {{disabled (not @root.editable)}}>{{selectOptions @root.resultados selected=accion}}</select></li>{{/each}}</ol>{{/if}}
     {{/each}}
   </section>
-  <section data-seccion="notas"><h2>Notas</h2><label class="cb-area"><span>Reparto de las Pistas</span><textarea name="system.notaPistas" rows="2" {{disabled (not editable)}}>{{system.notaPistas}}</textarea></label><prose-mirror name="system.apuntes" value="{{system.apuntes}}" document-uuid="{{actor.uuid}}" collaborate toggled {{disabled (not editable)}}>{{{html.apuntes}}}</prose-mirror></section>
+  <section data-seccion="notas"><h2>{{localize "cthulhubay.UI.Notas"}}</h2><label class="cb-area"><span>{{localize "cthulhubay.UI.RepartoDeLasPistas"}}</span><textarea name="system.notaPistas" rows="2" {{disabled (not editable)}}>{{system.notaPistas}}</textarea></label><prose-mirror name="system.apuntes" value="{{system.apuntes}}" document-uuid="{{actor.uuid}}" collaborate toggled {{disabled (not editable)}}>{{{html.apuntes}}}</prose-mirror></section>
 </div>
