@@ -73,7 +73,7 @@ export class HojaInvestigador extends Comun(ActorSheetV2) {
       editar() { this.editando = !this.editando; this.render(); }
     }
   };
-  static PARTS = { hoja: { template: `${RUTA}/templates/investigador.hbs`, scrollable: [""] } };
+  static PARTS = { hoja: { template: `${RUTA}/templates/investigador.hbs`, scrollable: [".cb-pagina"] } };
   editando = false;
 
   async _prepareContext(o) {
