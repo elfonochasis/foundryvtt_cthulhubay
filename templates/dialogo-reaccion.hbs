@@ -1,11 +1,11 @@
-{{#if pjs.length}}<label class="cb-campo"><span>La sufre</span><select name="actor">{{#each pjs}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nombre}}</option>{{/each}}</select></label>{{/if}}
-<input type="search" data-buscar placeholder="Buscar una Reacción" aria-label="Buscar una Reacción">
+{{#if pjs.length}}<label class="cb-campo"><span>{{localize "cthulhubay.UI.LaSufre"}}</span><select name="actor">{{#each pjs}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nombre}}</option>{{/each}}</select></label>{{/if}}
+<input type="search" data-buscar placeholder="{{localize "cthulhubay.UI.BuscarUnaReaccion"}}" aria-label="{{localize "cthulhubay.UI.BuscarUnaReaccion"}}">
 <div class="cb-lista">
-  {{#if propias.length}}<h4>{{historia}}</h4>{{#each propias}}<label class="cb-fila {{#if usada}}usada{{/if}}" data-fila><input type="radio" name="reaccion" value="{{id}}"><div>{{texto}}{{#if usada}}<em>Ya usada</em>{{/if}}</div></label>{{/each}}{{/if}}
-  <h4>Genéricas</h4>{{#each genericas}}<label class="cb-fila {{#if cerrada}}cerrada{{/if}}" data-fila><input type="radio" name="reaccion" value="{{id}}" {{#if cerrada}}disabled{{/if}}><div>{{texto}}</div></label>{{/each}}
+  {{#if propias.length}}<h4>{{historia}}</h4>{{#each propias}}<label class="cb-fila {{#if usada}}usada{{/if}}" data-fila><input type="radio" name="reaccion" value="{{id}}"><div>{{texto}}{{#if usada}}<em>{{localize "cthulhubay.UI.YaUsada"}}</em>{{/if}}</div></label>{{/each}}{{/if}}
+  <h4>{{localize "cthulhubay.UI.Genericas"}}</h4>{{#each genericas}}<label class="cb-fila {{#if cerrada}}cerrada{{/if}}" data-fila><input type="radio" name="reaccion" value="{{id}}" {{#if cerrada}}disabled{{/if}}><div>{{texto}}</div></label>{{/each}}
 </div>
-<label class="cb-campo"><span>O una Reacción propia</span><input type="text" name="propia" autocomplete="off"></label>
+<label class="cb-campo"><span>{{localize "cthulhubay.UI.OUnaReaccionPropia"}}</span><input type="text" name="propia" autocomplete="off"></label>
 <div class="cb-pareja">
-  <label class="cb-campo"><span>Efecto mecánico</span><select name="mecanica">{{selectOptions mecanicas}}</select></label>
-  <label class="cb-campo"><span>Recurso afectado</span><select name="recurso">{{#each recursos}}<option value="{{@key}}">{{nombre}}</option>{{/each}}</select></label>
+  <label class="cb-campo"><span>{{localize "cthulhubay.UI.EfectoMecanico"}}</span><select name="mecanica">{{selectOptions mecanicas}}</select></label>
+  <label class="cb-campo"><span>{{localize "cthulhubay.UI.RecursoAfectado"}}</span><select name="recurso">{{#each recursos}}<option value="{{@key}}">{{nombre}}</option>{{/each}}</select></label>
 </div>

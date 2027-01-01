@@ -1,8 +1,8 @@
-<p>Habla de cómo curas tus heridas o tus traumas, calmas tu mente o reúnes tus fuerzas, y luego relata algo del pasado de tu PJ: un secreto inconfesable, un evento traumático, un encuentro con lo inexplicable.</p>
-<label class="cb-campo"><span>Tu relato</span><textarea name="relato" rows="3"></textarea></label>
-<fieldset class="cb-mods"><legend>Recuperar un Tamaño (3 PR cada uno)</legend>
-  <div class="cb-recs">{{#each recursos}}<label><span>{{nombre}} <b>{{#if dado}}d{{dado}}{{else}}0{{/if}}</b></span>{{#if puede}}<input type="number" name="r-{{k}}" value="0" min="0" max="{{max}}" step="1">{{else}}<em>Completo</em>{{/if}}</label>{{/each}}</div>
+<p>{{localize "cthulhubay.UI.HablaDeComoCurasTusHeridas"}}</p>
+<label class="cb-campo"><span>{{localize "cthulhubay.UI.TuRelato"}}</span><textarea name="relato" rows="3"></textarea></label>
+<fieldset class="cb-mods"><legend>{{localize "cthulhubay.UI.RecuperarUnTamano3PrCada"}}</legend>
+  <div class="cb-recs">{{#each recursos}}<label><span>{{nombre}} <b>{{#if dado}}d{{dado}}{{else}}0{{/if}}</b></span>{{#if puede}}<input type="number" name="r-{{k}}" value="0" min="0" max="{{max}}" step="1">{{else}}<em>{{localize "cthulhubay.UI.Completo"}}</em>{{/if}}</label>{{/each}}</div>
 </fieldset>
-{{#if efectos.length}}<fieldset class="cb-mods"><legend>Eliminar un efecto negativo (3 PR cada uno)</legend>{{#each efectos}}<label class="cb-check"><input type="checkbox" name="efecto" value="{{id}}"><span>{{nombre}}<small>{{origen}}</small></span></label>{{/each}}</fieldset>{{/if}}
-{{#if barato}}<label class="cb-check"><input type="checkbox" name="barato"><span>Relato cómo gestioné uno de mis exorcismos: un Tamaño de Autocontrol cuesta 2 PR</span></label>{{/if}}
-<p class="cb-coste-total"><b data-coste>0 PR</b> El Reloj del Abismo avanzará un cuadrante.</p>
+{{#if efectos.length}}<fieldset class="cb-mods"><legend>{{localize "cthulhubay.UI.EliminarUnEfectoNegativo3Pr"}}</legend>{{#each efectos}}<label class="cb-check"><input type="checkbox" name="efecto" value="{{id}}"><span>{{nombre}}<small>{{origen}}</small></span></label>{{/each}}</fieldset>{{/if}}
+{{#if barato}}<label class="cb-check"><input type="checkbox" name="barato"><span>{{localize "cthulhubay.UI.RelatoComoGestioneUnoDeMis"}}</span></label>{{/if}}
+<p class="cb-coste-total"><b data-coste>{{localize "cthulhubay.UI.N0Pr"}}</b> {{localize "cthulhubay.UI.ElRelojDelAbismoAvanzaraUn"}}</p>

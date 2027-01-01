@@ -1,9 +1,9 @@
 <div class="cb-dlg-cab cb-t-{{recurso}}"><h3 class="cb-rotulo">{{info.nombre}}</h3><p data-modo="normal" aria-live="polite">1d{{dado}}</p></div>
-<label class="cb-campo"><span>{{#if investiga}}Cómo buscas la Pista y qué quieres averiguar{{else}}Motivo{{/if}}</span><input type="text" name="motivo" value="{{motivo}}" autocomplete="off" autofocus></label>
+<label class="cb-campo"><span>{{#if investiga}}{{localize "cthulhubay.UI.ComoBuscasLaPistaYQue"}}{{else}}{{localize "cthulhubay.UI.Motivo"}}{{/if}}</span><input type="text" name="motivo" value="{{motivo}}" autocomplete="off" autofocus></label>
 {{#each grupos}}
 <fieldset class="cb-mods">
   <legend>{{titulo}}</legend>
   {{#each mods}}<label class="cb-check"><input type="checkbox" name="mod" value="{{id}}" data-modo="{{modo}}" {{#if fijo}}checked disabled{{else if marcado}}checked{{/if}}><span>{{nombre}}{{#if pista}}<small>{{pista}}</small>{{/if}}</span></label>{{/each}}
-  {{#if @first}}<label class="cb-check"><input type="checkbox" name="ventaja" data-modo="ventaja"><span>Otra circunstancia</span></label>{{else}}<label class="cb-check"><input type="checkbox" name="desventaja" data-modo="desventaja"><span>Otra circunstancia</span></label>{{/if}}
+  {{#if @first}}<label class="cb-check"><input type="checkbox" name="ventaja" data-modo="ventaja"><span>{{localize "cthulhubay.UI.OtraCircunstancia"}}</span></label>{{else}}<label class="cb-check"><input type="checkbox" name="desventaja" data-modo="desventaja"><span>{{localize "cthulhubay.UI.OtraCircunstancia"}}</span></label>{{/if}}
 </fieldset>
 {{/each}}

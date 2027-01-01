@@ -1,8 +1,8 @@
 <article class="cb-tarjeta cb-t-desentranar {{#if exito}}exito{{else}}fracaso{{/if}}">
-  <header><h3>Desentrañar el misterio</h3></header>
+  <header><h3>{{localize "cthulhubay.UI.DesentranarElMisterio"}}</h3></header>
   <div class="cb-tirada">
     <div class="cb-dados"><span class="cb-d d20">{{total}}</span></div>
-    <p>{{#if exito}}inferior al{{else}}no es inferior al{{/if}} Valor de Investigación, <b>{{vi}}</b></p>
+    <p>{{#if exito}}{{localize "cthulhubay.UI.InferiorAl"}}{{else}}{{localize "cthulhubay.UI.NoEsInferiorAl"}}{{/if}} {{localize "cthulhubay.UI.ValorDeInvestigacion"}} <b>{{vi}}</b></p>
   </div>
   <p>{{texto}}</p>
 </article>

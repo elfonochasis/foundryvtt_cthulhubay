@@ -1,9 +1,9 @@
-{{#unless borrar}}{{#if pjs.length}}<label class="cb-campo"><span>La encuentra</span><select name="actor">{{#each pjs}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nombre}}</option>{{/each}}</select></label>{{/if}}
+{{#unless borrar}}{{#if pjs.length}}<label class="cb-campo"><span>{{localize "cthulhubay.UI.LaEncuentra"}}</span><select name="actor">{{#each pjs}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nombre}}</option>{{/each}}</select></label>{{/if}}
 {{#if nota}}<p class="cb-pie">{{nota}}</p>{{/if}}{{/unless}}
 {{#if pistas.length}}
-<input type="search" data-buscar placeholder="Buscar entre {{pistas.length}} Pistas sin descubrir" aria-label="Buscar una Pista">
+<input type="search" data-buscar placeholder="{{localize "cthulhubay.UI.BuscarEntreLengthPistasSinDescubrir" length=pistas.length}}" aria-label="{{localize "cthulhubay.UI.BuscarUnaPista"}}">
 <div class="cb-lista">
   {{#each pistas}}<label class="cb-fila {{#if cerrada}}cerrada{{/if}}" data-fila><input type="radio" name="pista" value="{{id}}" {{#if cerrada}}disabled{{/if}}><div><b>{{nombre}}</b> {{pregunta}}{{#if restriccion}}<em>{{restriccion}}</em>{{/if}}<ol>{{#each opciones}}<li>{{this}}</li>{{/each}}</ol></div></label>{{/each}}
 </div>
-{{else}}<p class="cb-pie">{{#if historia}}No quedan Pistas sin descubrir en «{{historia}}».{{else}}No hay ninguna Historia activa. Actívala desde la mesa o escribe una Pista propia.{{/if}}</p>{{/if}}
-{{#unless borrar}}<label class="cb-campo"><span>O una Pista propia</span><input type="text" name="propia" autocomplete="off"></label>{{/unless}}
+{{else}}<p class="cb-pie">{{#if historia}}{{localize "cthulhubay.UI.NoQuedanPistasSinDescubrirEn" historia=historia}}{{else}}{{localize "cthulhubay.UI.NoHayNingunaHistoriaActivaActivala"}}{{/if}}</p>{{/if}}
+{{#unless borrar}}<label class="cb-campo"><span>{{localize "cthulhubay.UI.OUnaPistaPropia"}}</span><input type="text" name="propia" autocomplete="off"></label>{{/unless}}

@@ -1,0 +1,15 @@
+**[Cthulhu Bay](Home)**
+
+- [Instalación y primeros pasos](Instalacion)
+- [Empezar una partida](Empezar-una-partida)
+- [La hoja](La-hoja)
+- [Qué hace solo](Que-hace-solo)
+- [La mesa](La-mesa)
+- [Historias](Historias)
+- [Macros](Macros)
+- [Decisiones del sistema](Decisiones-del-sistema)
+- [Ajustes](Ajustes)
+- [Atajos de teclado](Atajos-de-teclado)
+- [Compendios](Compendios)
+- [Traducir](Traducir)
+- [Avisar de un error](Soporte)

@@ -1,11 +1,11 @@
 <article class="cb-tarjeta cb-t-pista">
   <header><h3>{{nombre}}</h3></header>
   {{#if pregunta}}<p class="cb-pregunta">{{pregunta}}</p>{{/if}}
-  {{#if chequeo}}<div class="cb-botones"><button type="button" data-cb="chequeoPista" data-r="{{chequeo}}">Chequeo de {{chequeoNombre}}</button></div>{{/if}}
+  {{#if chequeo}}<div class="cb-botones"><button type="button" data-cb="chequeoPista" data-r="{{chequeo}}">{{localize "cthulhubay.UI.ChequeoDeChequeonombre" chequeoNombre=chequeoNombre}}</button></div>{{/if}}
   {{#if (cbNulo elegida)}}
     <ol class="cb-opciones">{{#each opciones}}<li><button type="button" data-cb="opcion" data-n="{{@index}}">{{this}}</button></li>{{/each}}</ol>
   {{else}}
     <p class="cb-elegida">{{lookup opciones elegida}}</p>
-    <p class="cb-pie">Anotada en la Hoja de Pistas.</p>
+    <p class="cb-pie">{{localize "cthulhubay.UI.AnotadaEnLaHojaDePistas"}}</p>
   {{/if}}
 </article>
